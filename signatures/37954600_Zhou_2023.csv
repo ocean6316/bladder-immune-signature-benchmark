@@ -1,0 +1,4 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+37954600,NAMPT,NAMPT,,NR,risk,Figure 2B,"coefficient magnitude only in Figure 2B (LASSO coefficient path plot), not given as text/table value; direction inferred from text statement that NAMPT expression increases as risk score increases (Results, Figure 2F description)"
+37954600,ACAT1,ACAT1,,NR,risk,Figure 2B,"coefficient magnitude only in Figure 2B (LASSO coefficient path plot), not given as text/table value; direction inferred from text statement that ACAT1 expression increases as risk score increases (Results, Figure 2F description)"
+37954600,IDO1,IDO1,,NR,protective,Figure 2B,"coefficient magnitude only in Figure 2B (LASSO coefficient path plot), not given as text/table value; direction inferred from text statement that IDO1 expression decreases as risk score increases (Results, Figure 2F description)"

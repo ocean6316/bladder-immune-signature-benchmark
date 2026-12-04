@@ -1,0 +1,21 @@
+signature_id,pmid,tier,score_type,n_genes,sources
+Jiang_2020_32096345,32096345,complete,weighted_linear,9,literature/fulltext_md/32096345.md;literature/fulltext_supp/32096345/
+Qiu_2020_32117435,32117435,complete,weighted_linear,7,literature/fulltext_md/32117435.md;literature/fulltext_supp/32117435/;literature/fulltext_fig\32117435
+Liu_2020_32570217,32570217,complete,weighted_linear,16,literature/fulltext_md/32570217.md;literature/fulltext_supp/32570217/
+Tang_2020_32763782,32763782,complete,weighted_linear,10,literature/fulltext_pdf_txt_mupdf/32763782.txt;literature/fulltext_pdf_txt/32763782.txt
+Wang_2020_32841548,32841548,complete,weighted_linear,13,literature/fulltext_md/32841548.md;literature/fulltext_supp/32841548/
+Jiang_2020_32884943,32884943,complete,weighted_linear,10,literature/fulltext_md/32884943.md
+Luo_2020_33048468,33048468,complete,weighted_linear,6,literature/fulltext_md/33048468.md;literature/fulltext_supp/33048468/
+Xing_2020_33209669,33209669,complete,weighted_linear,10,literature/fulltext_md/33209669.md;literature/fulltext_supp/33209669/
+Li_2020_33323544,33323544,complete,weighted_linear,4,literature/fulltext_md/33323544.md;literature/fulltext_supp/33323544/
+Wu_2020_33391264,33391264,complete,weighted_linear,3,literature/fulltext_md/33391264.md;literature/fulltext_supp/33391264/
+Shen_2020_33456631,33456631,complete,weighted_linear,2,literature/fulltext_md/33456631.md;literature/fulltext_supp/33456631/
+Jin_2021_33465047,33465047,complete,weighted_linear,12,literature/fulltext_md/33465047.md;literature/fulltext_supp/33465047/
+Lv_2021_33711453,33711453,complete,weighted_linear,8,literature/fulltext_pdf_txt_mupdf/33711453.txt;literature/fulltext_pdf_txt/33711453.txt
+Deng_2021_33747201,33747201,complete,weighted_linear,9,literature/fulltext_md/33747201.md
+Li_2021_33816497,33816497,complete,weighted_linear,8,literature/fulltext_md/33816497.md;literature/fulltext_supp/33816497/
+Zhang_2021_33937319,33937319,complete,gene_pair,62,literature/fulltext_md/33937319.md;literature/fulltext_supp/33937319/
+Wang_2021_34112144,34112144,complete,weighted_linear,7,literature/fulltext_md/34112144.md;literature/fulltext_supp/34112144/
+Fu_2021_34266411,34266411,complete,gene_pair,30 (pairs; 28個不同IRG基因，摘要所述),literature/fulltext_md/34266411.md
+Xiong_2021_34354750,34354750,complete,gene_pair,37 (pairs),literature/fulltext_md/34354750.md;literature/fulltext_supp/34354750/
+Dong_2021_34512722,34512722,complete,weighted_linear,8,literature/fulltext_md/34512722.md;literature/fulltext_supp/34512722/

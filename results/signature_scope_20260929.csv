@@ -1,0 +1,65 @@
+signature_id,pmid,scope_claim,tier,primary_layers,evidence
+Wang_2021_34112144,34112144,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Xu_2022_35299749,35299749,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Jiang_2022_35646934,35646934,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Yao_2022_36147509,36147509,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Shen_2023_37965307,37965307,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Zhou_2022_36527532,36527532,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Li_2023_36973645,36973645,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Shi_2023_37244876,37244876,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Jiang_2023_37423913,37423913,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Lin_2023_37578544,37578544,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Yan_2024_38789872,38789872,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Guan_2025_40662745,40662745,all_BLCA,not_evaluable,MIBC;mixed,no MIBC restriction stated
+Huang_2026_41337795,41337795,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Chen_2023_37063886,37063886,all_BLCA,not_reproducible,MIBC;mixed,no MIBC restriction stated
+Wu_2024_38910160,38910160,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Chen_2024_39160525,39160525,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Zhang_2021_33937319,33937319,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Fu_2021_34266411,34266411,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Xiong_2021_34354750,34354750,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Zheng_2021_34899849,34899849,MIBC,complete,MIBC,title/training mentions MIBC
+Zhou_2022_35280438,35280438,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Zhou_2023_37379131,37379131,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Zhou_2024_38848880,38848880,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Yi_2022_35223828,35223828,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Zhou_2024_39430822,39430822,all_BLCA,not_reproducible,MIBC;mixed,no MIBC restriction stated
+Jiang_2020_32096345,32096345,MIBC,complete,MIBC,title/training mentions MIBC
+Qiu_2020_32117435,32117435,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Liu_2020_32570217,32570217,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Tang_2020_32763782,32763782,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Wang_2020_32841548,32841548,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Jiang_2020_32884943,32884943,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Luo_2020_33048468,33048468,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Xing_2020_33209669,33209669,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Li_2020_33323544,33323544,MIBC,complete,MIBC,title/training mentions MIBC
+Wu_2020_33391264,33391264,MIBC,complete,MIBC,title/training mentions MIBC
+Shen_2020_33456631,33456631,MIBC,complete,MIBC,title/training mentions MIBC
+Jin_2021_33465047,33465047,MIBC,complete,MIBC,title/training mentions MIBC
+Lv_2021_33711453,33711453,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Deng_2021_33747201,33747201,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Li_2021_33816497,33816497,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Dong_2021_34512722,34512722,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Zhang_2022_34530089,34530089,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Wang_2022_35169299,35169299,all_BLCA,not_evaluable,MIBC;mixed,no MIBC restriction stated
+Wang_2022_35251120,35251120,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Jiang_2022_35725413,35725413,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Zhang_2022_35958586,35958586,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Xing_2022_36030212,36030212,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Zou_2022_36267410,36267410,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Cheng_2022_36335813,36335813,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Zhang_2022_36421685,36421685,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Deng_2022_36685901,36685901,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Wang_2023_36902678,36902678,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Liu_2023_36978709,36978709,MIBC,approx,MIBC,title/training mentions MIBC
+Xu_2023_37301098,37301098,MIBC,complete,MIBC,title/training mentions MIBC
+Liu_2023_38073378,38073378,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Yin_2023_38229504,38229504,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Xiaoqin_2024_37740848,37740848,all_BLCA,approx,MIBC;mixed,no MIBC restriction stated
+Guo_2024_39816541,39816541,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Luo_2025_40249571,40249571,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Yu_2022_35023971,35023971,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Zhou_2023_37954600,37954600,all_BLCA,approx,MIBC;mixed,no MIBC restriction stated
+Guo_2025_40057601,40057601,all_BLCA,complete,MIBC;mixed,no MIBC restriction stated
+Zheng_2022_35309900,35309900,all_BLCA,approx,MIBC;mixed,no MIBC restriction stated
+Wang_2024_38216619,38216619,all_BLCA,approx,MIBC;mixed,no MIBC restriction stated

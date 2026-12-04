@@ -1,0 +1,5 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+38229504,GPR171,GPR171,,-0.3654,protective,text,LASSO Cox coefficient from risk-score formula in Results (正文)
+38229504,HOXB3,HOXB3,,-0.2885,protective,text,"LASSO Cox coefficient from risk-score formula in Results (正文); original text gives identical coefficient -0.2885 for both HOXB3 and HOXB5, possibly a typographical duplication error in the source paper - transcribed verbatim"
+38229504,HOXB5,HOXB5,,-0.2885,protective,text,"LASSO Cox coefficient from risk-score formula in Results (正文); original text gives identical coefficient -0.2885 for both HOXB3 and HOXB5, possibly a typographical duplication error in the source paper - transcribed verbatim"
+38229504,HOXB6,HOXB6,,0.3087,risk,text,LASSO Cox coefficient from risk-score formula in Results (正文)

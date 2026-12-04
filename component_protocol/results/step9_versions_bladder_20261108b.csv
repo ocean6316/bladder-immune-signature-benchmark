@@ -1,0 +1,19 @@
+cancer,version,label,hypotheses,in_robust_denominator,statistic,percentile,stratum,subset,n_applicable,n_denominator,n_layer_A,n_layer_B,observed,N5_p50,N5_p95,N5_p975,N5_max,N5_mean,N5_P_ge_obs,N5_supported,N4_p50,N4_p95,N4_p975,N4_max,N4_mean,N4_P_ge_obs,N4_supported,null_sets,null_inestimable,n_reused_sets,same_as_main_F_H1a,same_as_main_F_H1b
+bladder,main,主判定（重用 04、05 結果）,F-H1a;F-H1b,FALSE,opposing,0.95,all,all,,24,7,17,0,0,1,1,2,0.191,1,FALSE,0,1,1.02499999999998,3,0.217,1,FALSE,48000,0,,TRUE,TRUE
+bladder,6.1,只置中分數（基因層不除以標準差）,F-H1a;F-H1b,TRUE,opposing,0.95,all,all,24,24,7,17,0,0,1,1,4,0.194,1,FALSE,0,1,2,3,0.254,1,FALSE,48000,0,24,TRUE,TRUE
+bladder,6.2,具名成分最少基因數 3,F-H1a;F-H1b,TRUE,opposing,0.95,all,all,10,10,0,10,0,0,0,1,1,0.046,1,FALSE,0,1,1,2,0.06,1,FALSE,20000,0,5,TRUE,TRUE
+bladder,6.3,標記集歸屬（MCP-counter 加 meta-PCNA；只描述）,descriptive,FALSE,opposing,0.95,all,all,1,1,0,1,0,0,0,0,1,0.002,1,FALSE,0,0,0,1,0.005,1,FALSE,2000,0,0,TRUE,TRUE
+bladder,6.4,歸屬門檻 40%／0.5（池同步重建）,F-H1a;F-H1b,TRUE,opposing,0.95,all,all,26,26,15,11,0,0,1,2,4,0.27,1,FALSE,0,1,2,3,0.32,1,FALSE,52000,0,0,TRUE,TRUE
+bladder,6.5,歸屬門檻 60%／1.5（池同步重建）,F-H1a;F-H1b,TRUE,opposing,0.95,all,all,22,22,5,17,0,0,1,1,3,0.134,1,FALSE,0,1,1,3,0.186,1,FALSE,44000,0,0,TRUE,TRUE
+bladder,6.6,確認資料集歸屬（Gouin 2021；池同步重歸屬）,F-H1a;F-H1b,TRUE,opposing,0.95,all,all,7,7,0,7,0,0,0,1,1,0.037,1,FALSE,0,0,1,2,0.033,1,FALSE,14000,0,0,TRUE,TRUE
+bladder,6.7,增殖不優先（meta-PCNA 基因依單細胞歸屬；池同步）,F-H1a;F-H1b,TRUE,opposing,0.95,all,all,23,23,7,16,0,0,1,1,2,0.171,1,FALSE,0,1,1,3,0.206,1,FALSE,46000,0,0,TRUE,TRUE
+bladder,6.8,meta-PCNA 殘差化（S 與各成分在分析樣本內對增殖指數 OLS 殘差；隨機組同步）,F-H1a;F-H1b,TRUE,opposing,0.95,all,all,24,24,7,17,0,0,1,1,3,0.171,1,FALSE,0,1,1,3,0.191,1,FALSE,48000,0,24,TRUE,TRUE
+bladder,6.10,排除名義成分（有參考的具名成分未通過 3.2 效度者併入殘餘；層重判）,F-H1a;F-H1b,TRUE,opposing,0.95,all,all,19,19,3,16,0,0,1,1,1,0.127,1,FALSE,0,1,1,2,0.146,1,FALSE,38000,0,17,TRUE,TRUE
+bladder,6.11,未校正分期（樣本同主分析）,F-H1a;F-H1b,TRUE,opposing,0.95,all,all,24,24,7,17,0,0,2,2,4,0.555,1,FALSE,0,2,2,4,0.533,1,FALSE,48000,0,24,TRUE,TRUE
+bladder,6.12,膀胱只用 MIBC 層（GSE31684、GSE48075）,F-H1a;F-H1b,TRUE,opposing,0.95,all,all,24,24,7,17,0,0,1,1,3,0.159,1,FALSE,0,1,1,3,0.163,1,FALSE,48000,0,24,TRUE,TRUE
+bladder,6.13,判準第 1 項只要求方向相反（部分對立）,F-H1a;F-H1b,TRUE,partial_opposing,0.95,all,all,,24,7,17,2,2,4,5,7,2.003,0.613,FALSE,2,5,5,8,2.11,0.634,FALSE,48000,0,,TRUE,TRUE
+bladder,6.14,不套用第 4 項共線排除,F-H1a;F-H1b,TRUE,opposing_nocollin,0.95,all,all,,24,7,17,0,0,1,1,2,0.191,1,FALSE,0,1,1.02499999999998,3,0.217,1,FALSE,48000,0,,TRUE,TRUE
+bladder,6.15,Harrell C 取代 Uno C（只影響整體訊號分層）,stratification,FALSE,opposing,0.95,all,all,,24,7,17,0,0,1,1,2,0.191,1,FALSE,0,1,1.02499999999998,3,0.217,1,FALSE,48000,0,,TRUE,TRUE
+bladder,6.16,面板第 97.5 百分位,F-H1a;F-H1b,TRUE,opposing,0.975,all,all,,24,7,17,0,0,1,1,2,0.191,1,FALSE,0,1,1.02499999999998,3,0.217,1,FALSE,48000,0,,TRUE,TRUE
+bladder,6.17,全部具名成分皆同號的 signature 子集（殘餘不計）,F-H1b,TRUE,opposing,0.95,all,samesign,,13,0,13,0,0,1,1,1,0.071,1,FALSE,0,1,1,2,0.083,1,FALSE,26000,0,,,TRUE
+bladder,6.18,層 A 全部（非只有效子集）於 N4,F-H1b layer A (descriptive),FALSE,opposing,0.95,A,all,,7,7,0,0,0,1,1,2,0.091,1,FALSE,0,1,1,2,0.102,1,FALSE,48000,0,,TRUE,TRUE

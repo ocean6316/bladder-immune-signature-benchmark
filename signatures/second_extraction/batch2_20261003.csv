@@ -1,0 +1,169 @@
+pmid,term,coefficient,sign,direction_stated,location,confidence,note
+34530089,CALR,0.329631485,+,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,KLRC1,-0.569716267,−,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,SFTPA2,-0.263670357,−,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,PDGFRA,0.177557767,+,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,AHNAK,0.309276507,+,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,RAC3,0.168578508,+,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,NFATC1,0.302833652,+,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,CGA,0.139489395,+,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,FGF11,0.263645374,+,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,VEGFD,-0.315131929,−,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,NTF3,-0.671153127,−,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,PPY,0.449850996,+,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,IL22RA1,0.139223742,+,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,NR2F1,0.170423102,+,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34530089,SH3BP2,-0.374340222,−,,"Table 1 (multivariate Cox coefficients; risk score = sum coef*expr, Methods)",high,Table lists 15 genes with multivariate Cox coefficient
+34899849,CTSE|PTN,-0.19344,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,CTSE|TNFRSF14,-0.15899,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,MR1|PTGER4,0.255648,+,,Table 1 (LASSO coefficient),high,"gene pair IRG1|IRG2; score 1 if IRG1>IRG2; printed '0.255,648' (comma as thousands artifact)"
+34899849,ICAM1|IL20RA,0.077939,+,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,MICA|LTBP2,-0.18798,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,RFXANK|IRF3,0.400774,+,,Table 1 (LASSO coefficient),high,"gene pair IRG1|IRG2; score 1 if IRG1>IRG2; printed '0.400,774' (comma as thousands artifact)"
+34899849,CXCL16|CTGF,-0.06737,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,CXCL10|PTHLH,-0.11848,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,CXCL13|LTBP2,-0.13472,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,CXCL13|TNFRSF1B,-0.10722,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,IFNGR1|CDK4,-0.0343,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,A2M|PPARG,0.02953,+,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,APOBEC3G|CMTM8,-0.20014,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,FABP6|PDGFD,-0.04287,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,TLR2|PDK1,-0.29488,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,IL1B|PTX3,-0.10987,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,APOD|IRF9,0.080249,+,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,APOD|TNFSF13B,0.234724,+,,Table 1 (LASSO coefficient),high,"gene pair IRG1|IRG2; score 1 if IRG1>IRG2; printed '0.234,724' (comma as thousands artifact)"
+34899849,ISG20L2|TNFRSF14,0.177583,+,,Table 1 (LASSO coefficient),high,"gene pair IRG1|IRG2; score 1 if IRG1>IRG2; printed '0.177,583' (comma as thousands artifact)"
+34899849,LRP1|CD40,0.089685,+,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,LRP1|PLXNB1,0.007443,+,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,LRP1|SDC3,0.065861,+,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,VEGFA|LYN,-0.05791,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,VEGFA|CYR61,-0.2168,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,BPHL|BLNK,0.092328,+,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,DCK|GMFB,-0.31192,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,CSK|MAP2K1,-0.23761,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,IL18|EGFR,-0.06673,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,PLSCR1|LTBP2,-0.06836,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,BIRC5|EGFR,-0.43192,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,GBP2|NRAS,-0.06923,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,GBP2|NAMPT,-0.28197,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,OAS1|PTK2,-0.00763,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,OAS1|IFITM1,-0.21493,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,OAS1|BID,-0.13673,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,EDNRB|TNFSF15,0.286959,+,,Table 1 (LASSO coefficient),high,"gene pair IRG1|IRG2; score 1 if IRG1>IRG2; printed '0.286,959' (comma as thousands artifact)"
+34899849,CMTM7|CMTM8,-0.10406,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,JAG2|EGFR,-0.19259,−,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,KITLG|PRF1,0.03001,+,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,LTBP2|INSR,0.041443,+,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,PDGFD|LCK,0.107975,+,,Table 1 (LASSO coefficient),high,"gene pair IRG1|IRG2; score 1 if IRG1>IRG2; printed '0.107,975' (comma as thousands artifact)"
+34899849,APLNR|ICAM2,0.125295,+,,Table 1 (LASSO coefficient),high,"gene pair IRG1|IRG2; score 1 if IRG1>IRG2; printed '0.125,295' (comma as thousands artifact)"
+34899849,EGFR|MET,0.009461,+,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,KDR|MAP3K8,0.018456,+,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+34899849,FAS|GZMB,0.06645,+,,Table 1 (LASSO coefficient),high,gene pair IRG1|IRG2; score 1 if IRG1>IRG2
+35023971,JAK2,,−,protective,Fig 8A (bar plot of coef; no numeric values printed),low,Yellow 'Down' bar = negative coef; approx -2.8 by pixel reading of axis; gene label blurry
+35023971,GUK1,,−,protective,Fig 8A (bar plot of coef; no numeric values printed),low,Negative bar; approx -2.2 by pixel reading; label blurry
+35023971,BTN3A3,,−,protective,Fig 8A (bar plot of coef; no numeric values printed),low,"Negative bar; approx -1.75; label very blurry, inferred as BTN3A3 from text list"
+35023971,CCNL2,,−,protective,Fig 8A (bar plot of coef; no numeric values printed),low,"Negative bar; approx -1.65; label blurry, inferred from text list"
+35023971,PAPSS2,,+,risk,Fig 8A (bar plot of coef; no numeric values printed),low,Blue 'Up' bar = positive coef; approx +1.25
+35023971,SLFN11,,+,risk,Fig 8A (bar plot of coef; no numeric values printed),low,Blue 'Up' bar = positive coef; approx +1.3
+35223828,MHC-II protein binding gene set (ssGSEA/GSVA score),,−,protective,Methods + Supp Table S1,high,No coefficients: score = ssGSEA enrichment of the 6-gene set (equal-weight rank-based); high score = longer OS (HR 0.63 in IMvigor210 ICI cohort); gene-set-level model
+35223828,COL2A1,,NA,,Supp Table S1 (Table1.XLSX) gene list; Methods 'Immune Characteristic Analysis',high,Member of 6-gene MHC-II signature set; no individual coefficient/weight; ssGSEA-based
+35223828,FCRL6,,NA,,Supp Table S1 (Table1.XLSX) gene list; Methods 'Immune Characteristic Analysis',high,Member of 6-gene MHC-II signature set; no individual coefficient/weight; ssGSEA-based
+35223828,LAG3,,NA,,Supp Table S1 (Table1.XLSX) gene list; Methods 'Immune Characteristic Analysis',high,Member of 6-gene MHC-II signature set; no individual coefficient/weight; ssGSEA-based
+35223828,CD4,,NA,,Supp Table S1 (Table1.XLSX) gene list; Methods 'Immune Characteristic Analysis',high,Member of 6-gene MHC-II signature set; no individual coefficient/weight; ssGSEA-based
+35223828,CD74,,NA,,Supp Table S1 (Table1.XLSX) gene list; Methods 'Immune Characteristic Analysis',high,Member of 6-gene MHC-II signature set; no individual coefficient/weight; ssGSEA-based
+35223828,CD81,,NA,,Supp Table S1 (Table1.XLSX) gene list; Methods 'Immune Characteristic Analysis',high,Member of 6-gene MHC-II signature set; no individual coefficient/weight; ssGSEA-based
+35251120,AHNAK,,+,risk,Table 2 (multivariate Cox HR),medium,No numeric coefficient printed; only multivariate HR 1.46 (1.19-1.78); ln(HR)=0.378; RS formula not printed
+35251120,OAS1,,−,protective,Table 2 (multivariate Cox HR),medium,No numeric coefficient printed; only multivariate HR 0.86 (0.74-1.00); ln(HR)=-0.151; RS formula not printed
+35251120,NGF,,+,risk,Table 2 (multivariate Cox HR),medium,No numeric coefficient printed; only multivariate HR 1.23 (0.96-1.57); ln(HR)=0.207; RS formula not printed
+35251120,PPY,,+,risk,Table 2 (multivariate Cox HR),medium,No numeric coefficient printed; only multivariate HR 1.82 (1.37-2.41); ln(HR)=0.599; RS formula not printed
+35251120,SCG2,,+,risk,Table 2 (multivariate Cox HR),medium,No numeric coefficient printed; only multivariate HR 1.21 (1.05-1.39); ln(HR)=0.191; RS formula not printed
+35280438,EGFR|MAPK1,0.599,+,,Results 3.2 IRS formula (Eq. text),high,pair=1 if geneA>geneB. 
+35280438,TFRC|IRF1,0.579,+,,Results 3.2 IRS formula (Eq. text),high,pair=1 if geneA>geneB. 
+35280438,ADIPOR2|GBP2,0.376,+,,Results 3.2 IRS formula (Eq. text),high,pair=1 if geneA>geneB. 
+35280438,CTSS|THBS1,-0.305,−,,Results 3.2 IRS formula (Eq. text),high,pair=1 if geneA>geneB. en dash U+2013 printed as minus between terms
+35280438,GBP2|CCN2,-0.472,−,,Results 3.2 IRS formula (Eq. text),high,pair=1 if geneA>geneB. en dash printed as minus
+35280438,PSMD11|SRC,0.469,+,,Results 3.2 IRS formula (Eq. text),high,pair=1 if geneA>geneB. 
+35280438,KIR2DL4|NOX4,-0.645,−,,Results 3.2 IRS formula (Eq. text),high,pair=1 if geneA>geneB. en dash printed as minus
+35280438,MAP2K1|ELAVL1,0.495,+,,Results 3.2 IRS formula (Eq. text),high,pair=1 if geneA>geneB. 
+35299749,CABP4,-0.2823,−,,Results 3.2 RS equation (text),high,Printed as -(coef x gene) or +(coef x gene). 
+35299749,ZNF432,-0.2536,−,,Results 3.2 RS equation (text),high,Printed as -(coef x gene) or +(coef x gene). 
+35299749,BLOC1S3,-0.4745,−,,Results 3.2 RS equation (text),high,Printed as -(coef x gene) or +(coef x gene). 
+35299749,CXCL11,-0.1731,−,,Results 3.2 RS equation (text),high,Printed as -(coef x gene) or +(coef x gene). 
+35299749,ANO9,-0.2813,−,,Results 3.2 RS equation (text),high,Printed as -(coef x gene) or +(coef x gene). Formula prints 'AN09' (typo); Discussion lists ANO9
+35299749,OAS1,-0.2149,−,,Results 3.2 RS equation (text),high,Printed as -(coef x gene) or +(coef x gene). 
+35299749,FBN2,0.1846,+,,Results 3.2 RS equation (text),high,Printed as -(coef x gene) or +(coef x gene). 
+35299749,CEMIP,0.2785,+,,Results 3.2 RS equation (text),high,Printed as -(coef x gene) or +(coef x gene). 
+35309900,LDLR,,+,risk,Results 3.2 text (Fig 2E-G LASSO),high,"No numeric coefficient anywhere in text/supp (only direction by HR stated: protective PTGER4, RIPK2; risky LDLR, ROS1, MMP14, TNFAIP6, MYC); Riskscore=sum Coef*Exp formula without values; Fig 2 image not available"
+35309900,ROS1,,+,risk,Results 3.2 text (Fig 2E-G LASSO),high,"No numeric coefficient anywhere in text/supp (only direction by HR stated: protective PTGER4, RIPK2; risky LDLR, ROS1, MMP14, TNFAIP6, MYC); Riskscore=sum Coef*Exp formula without values; Fig 2 image not available"
+35309900,MMP14,,+,risk,Results 3.2 text (Fig 2E-G LASSO),high,"No numeric coefficient anywhere in text/supp (only direction by HR stated: protective PTGER4, RIPK2; risky LDLR, ROS1, MMP14, TNFAIP6, MYC); Riskscore=sum Coef*Exp formula without values; Fig 2 image not available"
+35309900,TNFAIP6,,+,risk,Results 3.2 text (Fig 2E-G LASSO),high,"No numeric coefficient anywhere in text/supp (only direction by HR stated: protective PTGER4, RIPK2; risky LDLR, ROS1, MMP14, TNFAIP6, MYC); Riskscore=sum Coef*Exp formula without values; Fig 2 image not available"
+35309900,MYC,,+,risk,Results 3.2 text (Fig 2E-G LASSO),high,"No numeric coefficient anywhere in text/supp (only direction by HR stated: protective PTGER4, RIPK2; risky LDLR, ROS1, MMP14, TNFAIP6, MYC); Riskscore=sum Coef*Exp formula without values; Fig 2 image not available"
+35309900,PTGER4,,−,protective,Results 3.2 text (Fig 2E-G LASSO),high,"No numeric coefficient anywhere in text/supp (only direction by HR stated: protective PTGER4, RIPK2; risky LDLR, ROS1, MMP14, TNFAIP6, MYC); Riskscore=sum Coef*Exp formula without values; Fig 2 image not available"
+35309900,RIPK2,,−,protective,Results 3.2 text (Fig 2E-G LASSO),high,"No numeric coefficient anywhere in text/supp (only direction by HR stated: protective PTGER4, RIPK2; risky LDLR, ROS1, MMP14, TNFAIP6, MYC); Riskscore=sum Coef*Exp formula without values; Fig 2 image not available"
+35646934,CD96,-0.23,−,,Supp Table S2 (Table1.DOCX; 'best prognostic genes identified by the multivariate Cox analysis'),medium,"Final 2-gene signature CD96+IBSP; multivariate Cox on 4 LASSO genes gave CD96 -0.23, IBSP 0.11 (also LINC01871 -0.1, PYHIN1 -0.024 not retained). Text never prints explicit RS formula. Alternative: LASSO coef in Supp Table S4: CD96 -0.187116431. HR 0.8 (0.64-0.99)"
+35646934,IBSP,0.11,+,,Supp Table S2,medium,Multivariate coef 0.11 (HR 1.1); LASSO coef in Supp Table S4: 0.084622408. Final RS formula not printed explicitly
+35725413,STAT3,0.30218322,+,,Methods 2 (IRPS score formula),high,IRPS = sum gene*coef. 
+35725413,TGFB1,0.16910315,+,,Methods 2 (IRPS score formula),high,IRPS = sum gene*coef. 
+35725413,CTSG,0.05205169,+,,Methods 2 (IRPS score formula),high,IRPS = sum gene*coef. 
+35725413,NFKB1,-0.34611795,−,,Methods 2 (IRPS score formula),high,IRPS = sum gene*coef. printed with em dash U+2014 as subtraction
+35725413,SNRPD2,-0.15818733,−,,Methods 2 (IRPS score formula),high,IRPS = sum gene*coef. em dash as subtraction
+35725413,PDCD1,-0.09569928,−,,Methods 2 (IRPS score formula),high,IRPS = sum gene*coef. printed as 'PD-1'; em dash as subtraction
+35725413,TAP1,-0.01611763,−,,Methods 2 (IRPS score formula),high,IRPS = sum gene*coef. em dash as subtraction
+35958586,AGER,-0.246,−,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,AHNAK,0.303,+,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,CALR,0.623,+,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,CD3D,-0.266,−,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,IFNGR1,-0.222,−,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,IRF5,-0.176,−,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,JAK2,-0.201,−,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,MICA,-0.366,−,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,NFATC1,0.415,+,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,OAS1,-0.191,−,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,PDGFD,0.226,+,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,RBP1,0.146,+,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,TCF7L2,-0.545,−,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+35958586,TFRC,-0.150,−,,Results 3.3 RS formula (text),high,Stepwise multivariate Cox coefficients as printed in RS formula
+36030212,RBP1,0.1601,+,,"Results (risk score formula, Fig 4)",high,LASSO risk score formula as printed
+36030212,OAS1,-0.2471,−,,"Results (risk score formula, Fig 4)",high,LASSO risk score formula as printed
+36030212,LRP1,0.2570,+,,"Results (risk score formula, Fig 4)",high,LASSO risk score formula as printed
+36030212,AGER,-0.4403,−,,"Results (risk score formula, Fig 4)",high,LASSO risk score formula as printed
+36147509,PFKFB4,0.156,+,,Results 3.2 risk score formula (text),high,Multivariate Cox coefficient as printed
+36147509,P4HB,0.370,+,,Results 3.2 risk score formula (text),high,Multivariate Cox coefficient as printed
+36147509,OR2B6,-0.528,−,,Results 3.2 risk score formula (text),high,Multivariate Cox coefficient as printed
+36147509,OCIAD2,-0.298,−,,Results 3.2 risk score formula (text),high,Multivariate Cox coefficient as printed
+36147509,OAS1,-0.226,−,,Results 3.2 risk score formula (text),high,Multivariate Cox coefficient as printed
+36147509,KCNJ15,-0.105,−,,Results 3.2 risk score formula (text),high,Multivariate Cox coefficient as printed
+36147509,AHNAK,0.210,+,,Results 3.2 risk score formula (text),high,Multivariate Cox coefficient as printed
+36147509,RAC3,0.223,+,,Results 3.2 risk score formula (text),high,Multivariate Cox coefficient as printed
+36147509,EMP1,0.150,+,,Results 3.2 risk score formula (text),high,Multivariate Cox coefficient as printed
+36147509,PRKY,-0.141,−,,Results 3.2 risk score formula (text),high,Multivariate Cox coefficient as printed
+36267410,EGFR,0.228279845567824,+,,Results 3.3 IRGRS formula (text),high,Multivariate Cox coef as printed (full precision)
+36267410,OAS1,-0.264868237274861,−,,Results 3.3 IRGRS formula (text),high,Multivariate Cox coef as printed (full precision)
+36267410,MST1R,-0.167523923476614,−,,Results 3.3 IRGRS formula (text),high,Multivariate Cox coef as printed (full precision)
+36335813,EMP1,0.1597,+,,Results 3.3 RiskScore formula (text),high,Multivariate Cox coef; minus sign printed with space '( -0.2137)'
+36335813,ATP2A3,-0.2137,−,,Results 3.3 RiskScore formula (text),high,Multivariate Cox coef; minus sign printed with space '( -0.2137)'
+36335813,TRAF5,-0.4585,−,,Results 3.3 RiskScore formula (text),high,Multivariate Cox coef; minus sign printed with space '( -0.2137)'
+36421685,CTSS,-0.207238438969665,−,,Supp Table S2 (PDF),high,LASSO Cox coefficient; model fitted on merged TCGA-BLCA + GSE13507 (batch corrected)
+36421685,S100A7,0.0135458074306028,+,,Supp Table S2 (PDF),high,LASSO Cox coefficient; model fitted on merged TCGA-BLCA + GSE13507 (batch corrected)
+36421685,PDGFRB,0.0637450037740906,+,,Supp Table S2 (PDF),high,LASSO Cox coefficient; model fitted on merged TCGA-BLCA + GSE13507 (batch corrected)
+36421685,NRP2,0.099640691165939,+,,Supp Table S2 (PDF),high,LASSO Cox coefficient; model fitted on merged TCGA-BLCA + GSE13507 (batch corrected)
+36421685,PDGFRA,0.116554628802348,+,,Supp Table S2 (PDF),high,LASSO Cox coefficient; model fitted on merged TCGA-BLCA + GSE13507 (batch corrected)
+36421685,S100A10,0.000282049731445765,+,,Supp Table S2 (PDF),high,LASSO Cox coefficient; model fitted on merged TCGA-BLCA + GSE13507 (batch corrected)
+36421685,S100A9,0.00828914769197644,+,,Supp Table S2 (PDF),high,LASSO Cox coefficient; model fitted on merged TCGA-BLCA + GSE13507 (batch corrected)
+36421685,FABP6,-0.047309990518725,−,,Supp Table S2 (PDF),high,LASSO Cox coefficient; model fitted on merged TCGA-BLCA + GSE13507 (batch corrected)
+36421685,S100A8,0.0386435659526242,+,,Supp Table S2 (PDF),high,LASSO Cox coefficient; model fitted on merged TCGA-BLCA + GSE13507 (batch corrected)
+36527532,GNG11,0.211,+,,"Results (BCSRS formula, text; mupdf text)",high,BCSRS = 0.211 x EXP(GNG11) - 0.097 x EXP(ID1); multivariate Cox
+36527532,ID1,-0.097,−,,Results (BCSRS formula),high,printed as '-0.097 x EXP(ID1)' (minus U+2212 in mupdf text)
+36685901,TNFAIP2,-0.0008,−,,Fig 2C (figure-read),low,"Value is approximate, READ FROM FIGURE (Fig 2C 'LASSO coefficient' bar plot, x axis ~1e-4 scale, all three bars negative); no numeric coefficient printed in text. Supplementary R code (code/5.R) shows final score = predict(multivariate Cox, type='risk') on LASSO genes, so final multivariate Cox coefficients are NOT printed anywhere. Paper states high score = worse OS, which conflicts with all-negative LASSO coefs"
+36685901,CXCL10,-0.00057,−,,Fig 2C (figure-read),low,"Value is approximate, READ FROM FIGURE (Fig 2C 'LASSO coefficient' bar plot, x axis ~1e-4 scale, all three bars negative); no numeric coefficient printed in text. Supplementary R code (code/5.R) shows final score = predict(multivariate Cox, type='risk') on LASSO genes, so final multivariate Cox coefficients are NOT printed anywhere. Paper states high score = worse OS, which conflicts with all-negative LASSO coefs"
+36685901,TAP1,-0.00035,−,,Fig 2C (figure-read),low,"Value is approximate, READ FROM FIGURE (Fig 2C 'LASSO coefficient' bar plot, x axis ~1e-4 scale, all three bars negative); no numeric coefficient printed in text. Supplementary R code (code/5.R) shows final score = predict(multivariate Cox, type='risk') on LASSO genes, so final multivariate Cox coefficients are NOT printed anywhere. Paper states high score = worse OS, which conflicts with all-negative LASSO coefs"
+36902678,NCAM1,0.523,+,,Results 3.4 IRGPI formula (text),high,Weights from multivariate Cox; as printed
+36902678,CNTN1,0.245,+,,Results 3.4 IRGPI formula (text),high,Weights from multivariate Cox; as printed
+36902678,PTGIS,0.218,+,,Results 3.4 IRGPI formula (text),high,Weights from multivariate Cox; as printed
+36902678,ADRB3,-1.035,−,,Results 3.4 IRGPI formula (text),high,Weights from multivariate Cox; as printed
+36902678,ANLN,0.250,+,,Results 3.4 IRGPI formula (text),high,Weights from multivariate Cox; as printed
+36973645,EFEMP1,0.141,+,,Results 3.3 risk score formula (text),high,U+2212 minus printed in XML; LASSO + multivariate Cox
+36973645,ANKRD44,-1.057,−,,Results 3.3 risk score formula (text),high,U+2212 minus printed in XML; LASSO + multivariate Cox
+36973645,IGF1,0.727,+,,Results 3.3 risk score formula (text),high,U+2212 minus printed in XML; LASSO + multivariate Cox
+36973645,ATP8B2,0.321,+,,Results 3.3 risk score formula (text),high,U+2212 minus printed in XML; LASSO + multivariate Cox
+36973645,SNAI3,-0.660,−,,Results 3.3 risk score formula (text),high,U+2212 minus printed in XML; LASSO + multivariate Cox

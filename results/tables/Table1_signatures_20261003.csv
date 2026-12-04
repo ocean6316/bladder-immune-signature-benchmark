@@ -1,0 +1,65 @@
+Signature,PMID,Journal,Category,Score type,Genes,Tier,Claimed scope,GSE31684,GSE48075,GSE32894,GSE13507,UROMOL,IMvigor210,GSE176307,TCGA Uno C,Fidelity flag,In H1/H2 denominator
+Jiang 2020 (32096345),32096345,Cancer Med,Immune genes,Weighted linear,9,Complete coefficients,MIBC,I,I,V,V,I,V,I,0.638,"",Yes
+Jiang 2020 (32884943),32884943,Biomed Res Int,Immune genes,Weighted linear,10,Complete coefficients,All BLCA,I,I,I,I,I,I,I,0.548,Yes,""
+Li 2020 (33323544),33323544,Aging (Albany NY),Immune genes,Weighted linear,4,Complete coefficients,MIBC,I,V,I,V,I,I,I,0.541,Yes,Yes
+Liu 2020 (32570217),32570217,Aging (Albany NY),Immune genes,Weighted linear,16,Complete coefficients,All BLCA,I,I,I,I,I,I,I,0.568,Yes,Yes
+Luo 2020 (33048468),33048468,J Cell Mol Med,Immune genes,Weighted linear,6,Complete coefficients,All BLCA,I,I,I,V,I,I,I,0.639,"",Yes
+Qiu 2020 (32117435),32117435,Front Genet,Immune genes,Weighted linear,7,Complete coefficients,All BLCA,I,I,I,V,I,I,I,0.607,Yes,Yes
+Shen 2020 (33456631),33456631,Dis Markers,Immune genes,Weighted linear,2,Complete coefficients,MIBC,I,I,I,I,I,I,I,0.546,Yes,Yes
+Tang 2020 (32763782),32763782,Int Immunopharmacol,Immune genes,Weighted linear,10,Complete coefficients,All BLCA,I,I,V,V,I,I,I,0.548,Yes,Yes
+Wang 2020 (32841548),32841548,Cancer Med,Immune genes,Weighted linear,13,Complete coefficients,All BLCA,V,I,V,V,I,V,I,0.648,"",Yes
+Wu 2020 (33391264),33391264,Front Immunol,Immune genes,Weighted linear,3,Complete coefficients,MIBC,I,V,V,I,I,I,I,0.603,"",Yes
+Xing 2020 (33209669),33209669,Transl Androl Urol,Immune genes,Weighted linear,10,Complete coefficients,All BLCA,I,I,I,I,I,I,I,0.571,Yes,Yes
+Deng 2021 (33747201),33747201,Oncol Lett,Immune genes,Weighted linear,9,Complete coefficients,All BLCA,I,I,I,I,I,V,V,0.629,Yes,Yes
+Dong 2021 (34512722),34512722,Front Genet,Immune genes,Weighted linear,8,Complete coefficients,All BLCA,V,I,V,I,I,V,V,0.628,"",Yes
+Fu 2021 (34266411),34266411,BMC Cancer,Immune gene pairs,Gene pairs,30 pairs,Complete coefficients,All BLCA,V,I,I,I,I,V,I,0.609,Yes,Yes
+Jin 2021 (33465047),33465047,Aging (Albany NY),Immune genes,Weighted linear,12,Complete coefficients,MIBC,I,I,I,V,I,I,I,0.515,Yes,Yes
+Li 2021 (33816497),33816497,Front Cell Dev Biol,Immune genes,Weighted linear,8,Complete coefficients,All BLCA,I,I,I,I,I,V,I,0.669,"",Yes
+Lv 2021 (33711453),33711453,Genomics,Immune genes,Weighted linear,8,Complete coefficients,All BLCA,V,I,I,I,I,V,I,0.558,Yes,Yes
+Wang 2021 (34112144),34112144,BMC Cancer,Tumour microenvironment,Weighted linear,7,Complete coefficients,All BLCA,V,I,I,I,I,I,I,0.599,"",Yes
+Xiong 2021 (34354750),34354750,J Oncol,Immune gene pairs,Gene pairs,37 pairs,Complete coefficients,All BLCA,I,I,I,V,I,I,I,0.643,Yes,Yes
+Zhang 2021 (33937319),33937319,Front Mol Biosci,Immune gene pairs,Gene pairs,62,Complete coefficients,All BLCA,T,I,I,T,I,V,I,0.597,Yes,Yes
+Zheng 2021 (34899849),34899849,Front Genet,Immune gene pairs,Gene pairs,45,Complete coefficients,MIBC,V,I,I,I,I,V,I,0.667,Yes,Yes
+Cheng 2022 (36335813),36335813,Comput Biol Med,Immune genes,Weighted linear,3,Complete coefficients,All BLCA,I,V,V,V,I,I,I,0.596,"",Yes
+Deng 2022 (36685901),36685901,Front Genet,Immune genes,Weighted linear,3,Complete coefficients,All BLCA,I,I,I,I,I,V,I,0.595,"",Yes
+Jiang 2022 (35725413),35725413,BMC Cancer,Immune genes,Weighted linear,7,Complete coefficients,All BLCA,I,I,I,I,V,I,I,0.586,"",Yes
+Jiang 2022 (35646934),35646934,Front Cell Dev Biol,Tumour microenvironment,Weighted linear,2,Complete coefficients,All BLCA,I,I,I,V,I,I,I,0.583,"",Yes
+Wang 2022 (35251120),35251120,Front Genet,Immune genes,Weighted linear,5,Complete coefficients,All BLCA,I,I,I,I,I,I,I,0.605,"",Yes
+Xing 2022 (36030212),36030212,BMC Cancer,Immune genes,Weighted linear,4,Complete coefficients,All BLCA,V,I,V,I,I,V,I,0.613,"",Yes
+Xu 2022 (35299749),35299749,Front Oncol,Tumour microenvironment,Weighted linear,8,Complete coefficients,All BLCA,V,I,I,I,I,V,I,0.638,Yes,Yes
+Yao 2022 (36147509),36147509,Front Genet,Tumour microenvironment,Weighted linear,10,Complete coefficients,All BLCA,I,I,I,V,I,V,I,0.673,"",Yes
+Yi 2022 (35223828),35223828,Front Cell Dev Biol,Immune gene-set score,Gene-set scores,6,Complete coefficients,All BLCA,I,I,I,I,I,T,V,0.499,Yes,Yes
+Yu 2022 (35023971),35023971,Cancer Manag Res,Immune hybrid,Weighted linear,6,Complete coefficients,All BLCA,I,I,I,T,I,V,I,0.598,"",Yes
+Zhang 2022 (36421685),36421685,Biomolecules,Immune genes,Weighted linear,9,Complete coefficients,All BLCA,I,I,I,T,I,I,I,0.626,"",Yes
+Zhang 2022 (34530089),34530089,Gene,Immune genes,Weighted linear,15,Complete coefficients,All BLCA,I,I,I,I,I,I,I,0.653,"",Yes
+Zhang 2022 (35958586),35958586,Front Immunol,Immune genes,Weighted linear,14,Complete coefficients,All BLCA,V,I,V,I,I,V,I,0.687,"",Yes
+Zhou 2022 (35280438),35280438,Dis Markers,Immune gene pairs,Gene pairs,8,Complete coefficients,All BLCA,I,I,V,V,I,V,I,0.646,"",Yes
+Zhou 2022 (36527532),36527532,Funct Integr Genomics,Immune-cell related,Weighted linear,2,Complete coefficients,All BLCA,V,I,V,V,I,V,I,0.552,"",Yes
+Zou 2022 (36267410),36267410,Front Genet,Immune genes,Weighted linear,3,Complete coefficients,All BLCA,I,T,I,I,I,V,I,0.625,"",Yes
+Jiang 2023 (37423913),37423913,Funct Integr Genomics,Immune-cell related,Weighted linear,3,Complete coefficients,All BLCA,V,I,V,V,I,V,I,0.571,"",Yes
+Li 2023 (36973645),36973645,BMC Bioinformatics,Immune-cell related,Weighted linear,5,Complete coefficients,All BLCA,I,I,I,V,I,I,I,0.602,"",Yes
+Lin 2023 (37578544),37578544,Inflamm Res,Immune-cell related,Weighted linear,4,Complete coefficients,All BLCA,I,V,I,I,I,V,I,0.609,Yes,Yes
+Liu 2023 (38073378),38073378,Cancer Biomark,Immune genes,Weighted linear,4,Complete coefficients,All BLCA,I,I,I,V,I,I,I,0.581,"",Yes
+Shen 2023 (37965307),37965307,Front Immunol,Tumour microenvironment,Weighted linear,9,Complete coefficients,All BLCA,T,V,V,T,I,V,V,0.657,"",""
+Shi 2023 (37244876),37244876,J Cancer Res Clin Oncol,Immune-cell related,Weighted linear,7,Complete coefficients,All BLCA,I,I,I,V,I,V,I,0.645,"",Yes
+Wang 2023 (36902678),36902678,J Clin Med,Immune genes,Weighted linear,5,Complete coefficients,All BLCA,I,I,I,V,I,I,I,0.555,"",Yes
+Xu 2023 (37301098),37301098,Comput Biol Med,Immune genes,Weighted linear,3,Complete coefficients,MIBC,V,V,I,V,I,I,I,0.625,"",""
+Yin 2023 (38229504),38229504,Zhejiang Da Xue Xue Bao Yi Xue Ban,Immune genes,Weighted linear,4,Complete coefficients,All BLCA,I,I,I,V,I,I,I,0.586,Yes,Yes
+Zhou 2023 (37379131),37379131,Aging (Albany NY),Immune gene pairs,Gene pairs,5,Complete coefficients,All BLCA,V,I,V,V,I,V,I,0.619,"",Yes
+Chen 2024 (39160525),39160525,BMC Cancer,Immune checkpoint genes,Weighted linear,9,Complete coefficients,All BLCA,T,I,I,T,I,I,I,0.653,"",Yes
+Guo 2024 (39816541),39816541,Transl Cancer Res,Immune genes,Weighted linear,11,Complete coefficients,All BLCA,I,I,I,I,I,V,I,0.560,Yes,Yes
+Wu 2024 (38910160),38910160,Sci Rep,Immune checkpoint genes,Weighted linear,9,Complete coefficients,All BLCA,I,I,V,V,I,V,I,0.642,"",Yes
+Yan 2024 (38789872),38789872,Int Urol Nephrol,Immune-cell related,Weighted linear,13,Complete coefficients,All BLCA,I,V,I,V,I,V,I,0.620,"",Yes
+Zhou 2024 (38848880),38848880,Gene,Immune gene pairs,Gene pairs,4,Complete coefficients,All BLCA,V,I,V,V,I,V,I,0.574,"",Yes
+Guo 2025 (40057601),40057601,Sci Rep,Immune hybrid,Weighted linear,8,Complete coefficients,All BLCA,I,I,V,I,I,V,I,0.646,"",Yes
+Luo 2025 (40249571),40249571,Discov Oncol,Immune genes (ML),Weighted linear,20,Complete coefficients,All BLCA,V,V,V,V,I,V,I,0.535,Yes,""
+Huang 2026 (41337795),41337795,Cytokine,Immune-cell related,Weighted linear,8,Complete coefficients,All BLCA,I,I,I,I,I,I,I,0.627,"",Yes
+Zheng 2022 (35309900),35309900,Front Cell Dev Biol,Inflammatory response,Weighted linear,7,Approximate (equal weight),All BLCA,I,I,V,I,I,I,I,0.592,"",""
+Liu 2023 (36978709),36978709,Bioengineering (Basel),Immune genes,Equal weight,5,Approximate (equal weight),MIBC,V,I,V,V,I,T,I,0.561,"",""
+Zhou 2023 (37954600),37954600,Front Immunol,Immune hybrid,Weighted linear,3,Approximate (equal weight),All BLCA,I,I,V,I,I,I,I,0.589,"",""
+Wang 2024 (38216619),38216619,Sci Rep,Inflammatory response,Weighted linear,6,Approximate (equal weight),All BLCA,I,I,V,I,I,V,I,0.603,"",""
+Xiaoqin 2024 (37740848),37740848,Int Urol Nephrol,Immune genes,Weighted linear,17 (1 lncRNA),Approximate (equal weight),All BLCA,I,I,I,I,I,I,I,0.627,"",""
+Chen 2023 (37063886),37063886,Front Immunol,Immune-cell related (ML),Other (non-linear),14,Not reproducible,All BLCA,V,V,V,V,I,V,V,"","",""
+Zhou 2024 (39430822),39430822,Transl Cancer Res,Immune gene-set score,Other (non-linear),7 gene sets,Not reproducible,All BLCA,I,I,I,V,I,I,I,"","",""
+Wang 2022 (35169299),35169299,Cancer Gene Ther,Immune genes,Not reported,17,Not evaluable,All BLCA,I,I,I,I,I,I,I,"","",""
+Guan 2025 (40662745),40662745,Comput Methods Biomech Biomed Engin,Immune-cell related,Weighted linear,6,Not evaluable,All BLCA,I,I,I,I,I,I,I,"","",""

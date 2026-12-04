@@ -1,0 +1,4 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+36267410,EGFR,EGFR,,0.228279845567824,risk,text,
+36267410,OAS1,OAS1,,-0.264868237274861,protective,text,
+36267410,MST1R,MST1R,,-0.167523923476614,protective,text,

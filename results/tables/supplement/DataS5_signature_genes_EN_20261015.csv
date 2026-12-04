@@ -1,0 +1,613 @@
+signature_id,pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+Jiang_2020_32096345,32096345,CCDC80,CCDC80,,0.07911684,risk,text,
+Jiang_2020_32096345,32096345,CD3D,CD3D,,-0.053773696,protective,text,
+Jiang_2020_32096345,32096345,CIITA,CIITA,,-0.088629069,protective,text,
+Jiang_2020_32096345,32096345,FN1,FN1,,0.069291126,risk,text,
+Jiang_2020_32096345,32096345,GBP4,GBP4,,-0.024126876,protective,text,
+Jiang_2020_32096345,32096345,GNLY,GNLY,,-0.085878795,protective,text,
+Jiang_2020_32096345,32096345,SPINK1,SPINK1,,-0.04982701,protective,text,
+Jiang_2020_32096345,32096345,UBD,UBD,,-0.030284238,protective,text,
+Jiang_2020_32096345,32096345,VIM,VIM,,0.030476199,risk,text,
+Qiu_2020_32117435,32117435,RBP7,RBP7,,0.0044,risk,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): Risk score = exp(RBP7*0.0044 + PDGFRA*0.0021 + AHNAK*0.0054 + OAS1*(-0.0021) + RAC3*0.0043 + EDNRA*0.0142 + SH3BP2*(-0.0019)); median cutoff = 0.24. These are the exact values from the paper, not values read from a figure or estimates. The earlier extraction record wrongly stated that the formula image was missing; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/32117435.xml). Fig 3A/B are only the LASSO coefficient path and CV curve plots, not the source of the formula."
+Qiu_2020_32117435,32117435,PDGFRA,PDGFRA,,0.0021,risk,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): Risk score = exp(RBP7*0.0044 + PDGFRA*0.0021 + AHNAK*0.0054 + OAS1*(-0.0021) + RAC3*0.0043 + EDNRA*0.0142 + SH3BP2*(-0.0019)); median cutoff = 0.24. These are the exact values from the paper, not values read from a figure or estimates. The earlier extraction record wrongly stated that the formula image was missing; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/32117435.xml). Fig 3A/B are only the LASSO coefficient path and CV curve plots, not the source of the formula."
+Qiu_2020_32117435,32117435,AHNAK,AHNAK,,0.0054,risk,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): Risk score = exp(RBP7*0.0044 + PDGFRA*0.0021 + AHNAK*0.0054 + OAS1*(-0.0021) + RAC3*0.0043 + EDNRA*0.0142 + SH3BP2*(-0.0019)); median cutoff = 0.24. These are the exact values from the paper, not values read from a figure or estimates. The earlier extraction record wrongly stated that the formula image was missing; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/32117435.xml). Fig 3A/B are only the LASSO coefficient path and CV curve plots, not the source of the formula."
+Qiu_2020_32117435,32117435,OAS1,OAS1,,-0.0021,protective,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): Risk score = exp(RBP7*0.0044 + PDGFRA*0.0021 + AHNAK*0.0054 + OAS1*(-0.0021) + RAC3*0.0043 + EDNRA*0.0142 + SH3BP2*(-0.0019)); median cutoff = 0.24. These are the exact values from the paper, not values read from a figure or estimates. The earlier extraction record wrongly stated that the formula image was missing; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/32117435.xml). Fig 3A/B are only the LASSO coefficient path and CV curve plots, not the source of the formula."
+Qiu_2020_32117435,32117435,RAC3,RAC3,,0.0043,risk,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): Risk score = exp(RBP7*0.0044 + PDGFRA*0.0021 + AHNAK*0.0054 + OAS1*(-0.0021) + RAC3*0.0043 + EDNRA*0.0142 + SH3BP2*(-0.0019)); median cutoff = 0.24. These are the exact values from the paper, not values read from a figure or estimates. The earlier extraction record wrongly stated that the formula image was missing; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/32117435.xml). Fig 3A/B are only the LASSO coefficient path and CV curve plots, not the source of the formula."
+Qiu_2020_32117435,32117435,EDNRA,EDNRA,,0.0142,risk,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): Risk score = exp(RBP7*0.0044 + PDGFRA*0.0021 + AHNAK*0.0054 + OAS1*(-0.0021) + RAC3*0.0043 + EDNRA*0.0142 + SH3BP2*(-0.0019)); median cutoff = 0.24. These are the exact values from the paper, not values read from a figure or estimates. The earlier extraction record wrongly stated that the formula image was missing; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/32117435.xml). Fig 3A/B are only the LASSO coefficient path and CV curve plots, not the source of the formula."
+Qiu_2020_32117435,32117435,SH3BP2,SH3BP2,,-0.0019,protective,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): Risk score = exp(RBP7*0.0044 + PDGFRA*0.0021 + AHNAK*0.0054 + OAS1*(-0.0021) + RAC3*0.0043 + EDNRA*0.0142 + SH3BP2*(-0.0019)); median cutoff = 0.24. These are the exact values from the paper, not values read from a figure or estimates. The earlier extraction record wrongly stated that the formula image was missing; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/32117435.xml). Fig 3A/B are only the LASSO coefficient path and CV curve plots, not the source of the formula."
+Liu_2020_32570217,32570217,CALR,CALR,,0.000964,risk,text,"formula in Results ""Clinical consequences assessment"""
+Liu_2020_32570217,32570217,MMP9,MMP9,,0.000387,risk,text,
+Liu_2020_32570217,32570217,PAEP,PAEP,,0.035026,risk,text,
+Liu_2020_32570217,32570217,RBP7,RBP7,,0.014213,risk,text,
+Liu_2020_32570217,32570217,STAT1,STAT1,,-0.00786,protective,text,
+Liu_2020_32570217,32570217,CACYBP,CACYBP,,0.019418,risk,text,
+Liu_2020_32570217,32570217,AHNAK,AHNAK,,0.016702,risk,text,abstract lists as ANHAK (typo); table/formula use AHNAK
+Liu_2020_32570217,32570217,RAC3,RAC3,,0.015394,risk,text,
+Liu_2020_32570217,32570217,SLIT2,SLIT2,,-0.20438,protective,text,
+Liu_2020_32570217,32570217,EDNRA,EDNRA,,0.098941,risk,text,
+Liu_2020_32570217,32570217,IGF1,IGF1,,0.264303,risk,text,
+Liu_2020_32570217,32570217,NAMPT,NAMPT,,0.013366,risk,text,
+Liu_2020_32570217,32570217,NTF3,NTF3,,-0.66003,protective,text,
+Liu_2020_32570217,32570217,PPY,PPY,,0.014214,risk,text,
+Liu_2020_32570217,32570217,ADRB2,ADRB2,,-0.13911,protective,text,
+Liu_2020_32570217,32570217,SH3BP2,SH3BP2,,-0.0922,protective,text,
+Tang_2020_32763782,32763782,MMP9,MMP9,,0.00036,risk,Table 1,
+Tang_2020_32763782,32763782,RBP7,RBP7,,0.00963,risk,Table 1,
+Tang_2020_32763782,32763782,PDGFRA,PDGFRA,,0.03991,risk,Table 1,
+Tang_2020_32763782,32763782,AHNAK,AHNAK,,0.01403,risk,Table 1,
+Tang_2020_32763782,32763782,OAS1,OAS1,,-0.00812,protective,Table 1,text formula in Results 3.6 gives -0.008112 (likely OCR/typo artifact); Table 1 value -0.00812 used
+Tang_2020_32763782,32763782,OLR1,OLR1,,0.00727,risk,Table 1,
+Tang_2020_32763782,32763782,RAC3,RAC3,,0.02973,risk,Table 1,
+Tang_2020_32763782,32763782,SLIT2,SLIT2,,-0.20944,protective,Table 1,
+Tang_2020_32763782,32763782,IGF1,IGF1,,0.26848,risk,Table 1,
+Tang_2020_32763782,32763782,AGTR1,AGTR1,,0.14162,risk,Table 1,
+Wang_2020_32841548,32841548,SULT1C2,SULT1C2,,-0.285729313,protective,Supplementary Table S1,
+Wang_2020_32841548,32841548,EGFL6,EGFL6,,-0.132834959,protective,Supplementary Table S1,
+Wang_2020_32841548,32841548,DUSP2,DUSP2,,-0.047080965,protective,Supplementary Table S1,
+Wang_2020_32841548,32841548,BLNK,BLNK,,-0.036593582,protective,Supplementary Table S1,
+Wang_2020_32841548,32841548,BATF,BATF,,-0.027054952,protective,Supplementary Table S1,
+Wang_2020_32841548,32841548,PPFIBP2,PPFIBP2,,-0.015812131,protective,Supplementary Table S1,
+Wang_2020_32841548,32841548,HES1,HES1,,-0.00830084,protective,Supplementary Table S1,
+Wang_2020_32841548,32841548,THBS4,THBS4,,0.011476589,risk,Supplementary Table S1,
+Wang_2020_32841548,32841548,CPA3,CPA3,,0.061002869,risk,Supplementary Table S1,
+Wang_2020_32841548,32841548,NEFL,NEFL,,0.069959198,risk,Supplementary Table S1,
+Wang_2020_32841548,32841548,VWF,VWF,,0.0806877,risk,Supplementary Table S1,
+Wang_2020_32841548,32841548,LRP8,LRP8,,0.09542848,risk,Supplementary Table S1,
+Wang_2020_32841548,32841548,PDGFD,PDGFD,,0.110454703,risk,Supplementary Table S1,
+Jiang_2020_32884943,32884943,MMP9,MMP9,,0.0003617,risk,"text (Results 3.2, risk score formula)",
+Jiang_2020_32884943,32884943,RBP7,RBP7,,0.0096326,risk,"text (Results 3.2, risk score formula)",
+Jiang_2020_32884943,32884943,PDGFRA,PDGFRA,,0.0399101,risk,"text (Results 3.2, risk score formula)",
+Jiang_2020_32884943,32884943,AHNAK,AHNAK,,0.014035,risk,"text (Results 3.2, risk score formula)",
+Jiang_2020_32884943,32884943,OAS1,OAS1,,-0.008116,protective,"text (Results 3.2, risk score formula)",
+Jiang_2020_32884943,32884943,OLR1,OLR1,,0.0072663,risk,"text (Results 3.2, risk score formula)",
+Jiang_2020_32884943,32884943,RAC3,RAC3,,0.0297334,risk,"text (Results 3.2, risk score formula)",
+Jiang_2020_32884943,32884943,SLIT2,SLIT2,,-0.209438,protective,"text (Results 3.2, risk score formula)",
+Jiang_2020_32884943,32884943,IGF1,IGF1,,0.2684786,risk,"text (Results 3.2, risk score formula)",
+Jiang_2020_32884943,32884943,AGTR1,AGTR1,,0.1416244,risk,"text (Results 3.2, risk score formula)",
+Luo_2020_33048468,33048468,AHNAK,AHNAK,,0.1036,risk,text,LASSO Cox coefficient from risk-score formula in Results
+Luo_2020_33048468,33048468,OAS1,OAS1,,-0.114,protective,text,LASSO Cox coefficient from risk-score formula in Results
+Luo_2020_33048468,33048468,APOBEC3H,APOBEC3H,,-0.0128,protective,text,LASSO Cox coefficient from risk-score formula in Results
+Luo_2020_33048468,33048468,SCG2,SCG2,,0.0073,risk,text,LASSO Cox coefficient from risk-score formula in Results
+Luo_2020_33048468,33048468,CTSE,CTSE,,-0.0081,protective,text,LASSO Cox coefficient from risk-score formula in Results
+Luo_2020_33048468,33048468,KIR2DS4,KIR2DS4,,-0.0614,protective,text,LASSO Cox coefficient from risk-score formula in Results
+Xing_2020_33209669,33209669,TAP1,TAP1,,-0.000823994,protective,Table 2,
+Xing_2020_33209669,33209669,RBP7,RBP7,,0.003969584,risk,Table 2,
+Xing_2020_33209669,33209669,STAT1,STAT1,,-3.11e-05,protective,Table 2,
+Xing_2020_33209669,33209669,PDGFRA,PDGFRA,,0.005626014,risk,Table 2,
+Xing_2020_33209669,33209669,AHNAK,AHNAK,,0.004692076,risk,Table 2,
+Xing_2020_33209669,33209669,OLR1,OLR1,,0.000290185,risk,Table 2,
+Xing_2020_33209669,33209669,RAC3,RAC3,,0.009472789,risk,Table 2,
+Xing_2020_33209669,33209669,EDNRA,EDNRA,,0.001881597,risk,Table 2,
+Xing_2020_33209669,33209669,IGF1,IGF1,,0.078174754,risk,Table 2,
+Xing_2020_33209669,33209669,SH3BP2,SH3BP2,,-0.009883798,protective,Table 2,
+Li_2020_33323544,33323544,CTSG,CTSG,,0.162,risk,text,"LASSO Cox coefficient from IPM risk-score formula in Results, selected by appearing >900/1000 LASSO bootstrap repetitions"
+Li_2020_33323544,33323544,TREML4,TREML4,,1.167,risk,text,"LASSO Cox coefficient from IPM risk-score formula in Results, selected by appearing >900/1000 LASSO bootstrap repetitions"
+Li_2020_33323544,33323544,KRT1,KRT1,,0.164,risk,text,"LASSO Cox coefficient from IPM risk-score formula in Results, selected by appearing >900/1000 LASSO bootstrap repetitions"
+Li_2020_33323544,33323544,PPBP,PPBP,,-0.326,protective,text,"LASSO Cox coefficient from IPM risk-score formula in Results, selected by appearing >900/1000 LASSO bootstrap repetitions"
+Wu_2020_33391264,33391264,ORM1,ORM1,,-0.42,protective,text,"final multivariate Cox coefficient (TIPS), after uniCox>LASSO(10-fold CV, lambda.1se)>multiCox"
+Wu_2020_33391264,33391264,PTHLH,PTHLH,,0.17,risk,text,"final multivariate Cox coefficient (TIPS), after uniCox>LASSO(10-fold CV, lambda.1se)>multiCox"
+Wu_2020_33391264,33391264,CTSE,CTSE,,-0.39,protective,text,"final multivariate Cox coefficient (TIPS), after uniCox>LASSO(10-fold CV, lambda.1se)>multiCox"
+Shen_2020_33456631,33456631,AHNAK,AHNAK,,0.0009,risk,"text (Results 3.2, risk score formula)",
+Shen_2020_33456631,33456631,NR2F6,NR2F6,,-0.006,protective,"text (Results 3.2, risk score formula)",
+Jin_2021_33465047,33465047,MMP9,MMP9,,0.0004,risk,"text (Evaluation of clinical outcomes, formula)",
+Jin_2021_33465047,33465047,RBP7,RBP7,,0.0094,risk,"text (Evaluation of clinical outcomes, formula)",
+Jin_2021_33465047,33465047,ADIPOQ,ADIPOQ,,0.08,risk,"text (Evaluation of clinical outcomes, formula)",
+Jin_2021_33465047,33465047,AHNAK,AHNAK,,0.0129,risk,"text (Evaluation of clinical outcomes, formula)",
+Jin_2021_33465047,33465047,OAS1,OAS1,,-0.0163,protective,"text (Evaluation of clinical outcomes, formula)",
+Jin_2021_33465047,33465047,RAC3,RAC3,,0.0266,risk,"text (Evaluation of clinical outcomes, formula)",
+Jin_2021_33465047,33465047,SLIT2,SLIT2,,-0.196,protective,"text (Evaluation of clinical outcomes, formula)",
+Jin_2021_33465047,33465047,EDNRA,EDNRA,,0.0829,risk,"text (Evaluation of clinical outcomes, formula)",
+Jin_2021_33465047,33465047,IL34,IL34,,0.029,risk,"text (Evaluation of clinical outcomes, formula)",
+Jin_2021_33465047,33465047,PDGFD,PDGFD,,0.0469,risk,"text (Evaluation of clinical outcomes, formula)",
+Jin_2021_33465047,33465047,PPY,PPY,,0.021,risk,"text (Evaluation of clinical outcomes, formula)",
+Jin_2021_33465047,33465047,IL17RD,IL17RD,,0.0228,risk,"text (Evaluation of clinical outcomes, formula)",
+Lv_2021_33711453,33711453,TAP2,TAP2,,-0.0426,protective,text (Results 3.4 formula),
+Lv_2021_33711453,33711453,ADIPOQ,ADIPOQ,,0.0915,risk,text (Results 3.4 formula),
+Lv_2021_33711453,33711453,AHNAK,AHNAK,,0.0219,risk,text (Results 3.4 formula),
+Lv_2021_33711453,33711453,RAC3,RAC3,,0.0273,risk,text (Results 3.4 formula),
+Lv_2021_33711453,33711453,CORT,CORT,,-0.9262,protective,text (Results 3.4 formula),
+Lv_2021_33711453,33711453,KITLG,KITLG,,0.0300,risk,text (Results 3.4 formula),
+Lv_2021_33711453,33711453,ADRB2,ADRB2,,-0.2138,protective,text (Results 3.4 formula),
+Lv_2021_33711453,33711453,AGTR1,AGTR1,,0.1153,risk,text (Results 3.4 formula),
+Deng_2021_33747201,33747201,CXCL13,CXCL13,,-0.128,protective,text,
+Deng_2021_33747201,33747201,PNOC,PNOC,,-0.129,protective,text,The formula in the main text uses the full name 'prepronociceptin'; the symbol PNOC is given in the Figure 7 legend
+Deng_2021_33747201,33747201,MAPT,MAPT,,0.248,risk,text,
+Deng_2021_33747201,33747201,MICB,MICB,,-0.268,protective,text,The formula in the main text reads 'major histocompatibility class (MHC) I polypeptide-related sequence B (MICB)'
+Deng_2021_33747201,33747201,PTGER3,PTGER3,,0.192,risk,text,
+Deng_2021_33747201,33747201,IL20RA,IL20RA,,-0.186,protective,text,
+Deng_2021_33747201,33747201,EREG,EREG,,0.0734,risk,text,The formula in the main text uses the full name 'proepiregulin'; the symbol EREG is given in the Figure 7 legend
+Deng_2021_33747201,33747201,EGR1,EGR1,,0.162,risk,text,The formula in the main text reads 'early growth response protein 1 (EGR1)'
+Deng_2021_33747201,33747201,FOSL1,FOSL1,,0.213,risk,text,
+Li_2021_33816497,33816497,ANXA1,ANXA1,,0.1444935,risk,Table 1,The formula in the main text also gives a version with more decimal places (0.144493498); this row uses the precision of Table 1
+Li_2021_33816497,33816497,IL22,IL22,,-0.3872357,protective,Table 1,The formula in the main text also gives a version with more decimal places (-0.387235675); this row uses the precision of Table 1
+Li_2021_33816497,33816497,IL9R,IL9R,,-0.1038636,protective,Table 1,The formula in the main text also gives a version with more decimal places (-0.103863619); this row uses the precision of Table 1
+Li_2021_33816497,33816497,KLRK1,KLRK1,,-0.2910349,protective,Table 1,The formula in the main text also gives a version with more decimal places (-0.291034924); this row uses the precision of Table 1
+Li_2021_33816497,33816497,LRP1,LRP1,,0.13726797,risk,Table 1,
+Li_2021_33816497,33816497,NRG3,NRG3,,0.09008937,risk,Table 1,
+Li_2021_33816497,33816497,SEMA6D,SEMA6D,,0.0918811,risk,Table 1,
+Li_2021_33816497,33816497,STAP2,STAP2,,-0.1380731,protective,Table 1,
+Zhang_2021_33937319,33937319,APOD,APOD,CD14,0.16,risk,Table 1,
+Zhang_2021_33937319,33937319,IL1B,IL1B,EDNRA,-0.15,protective,Table 1,
+Zhang_2021_33937319,33937319,APOD,APOD,FAM3C,-0.11,protective,Table 1,
+Zhang_2021_33937319,33937319,IL1B,IL1B,OASL,0.03,risk,Table 1,
+Zhang_2021_33937319,33937319,APOD,APOD,NR4A2,0.14,risk,Table 1,
+Zhang_2021_33937319,33937319,IL1B,IL1B,OLR1,0.09,risk,Table 1,
+Zhang_2021_33937319,33937319,BPHL,BPHL,BMP2,-0.04,protective,Table 1,
+Zhang_2021_33937319,33937319,IL20RA,IL20RA,ICAM2,-0.23,protective,Table 1,
+Zhang_2021_33937319,33937319,CCR7,CCR7,CLEC11A,0.21,risk,Table 1,
+Zhang_2021_33937319,33937319,IL20RA,IL20RA,PTGER4,0.06,risk,Table 1,
+Zhang_2021_33937319,33937319,CSF1R,CSF1R,IL20RA,-0.04,protective,Table 1,
+Zhang_2021_33937319,33937319,IRF1,IRF1,LYN,-0.24,protective,Table 1,
+Zhang_2021_33937319,33937319,CTSE,CTSE,FABP4,-0.07,protective,Table 1,
+Zhang_2021_33937319,33937319,ISG20,ISG20,CX3CL1,-0.15,protective,Table 1,
+Zhang_2021_33937319,33937319,CTSE,CTSE,HLA-DMB,0.03,risk,Table 1,
+Zhang_2021_33937319,33937319,LCN2,LCN2,BST2,0.2,risk,Table 1,
+Zhang_2021_33937319,33937319,CTSE,CTSE,LMBR1L,-0.52,protective,Table 1,
+Zhang_2021_33937319,33937319,LCN2,LCN2,S100A14,-0.17,protective,Table 1,
+Zhang_2021_33937319,33937319,CTSE,CTSE,NR2F1,-0.07,protective,Table 1,
+Zhang_2021_33937319,33937319,LYZ,LYZ,LTBP2,-0.2,protective,Table 1,
+Zhang_2021_33937319,33937319,CXCL10,CXCL10,NR2F1,0.25,risk,Table 1,
+Zhang_2021_33937319,33937319,MICA,MICA,ANGPTL4,-0.27,protective,Table 1,
+Zhang_2021_33937319,33937319,DEFB1,DEFB1,DKK1,-0.32,protective,Table 1,
+Zhang_2021_33937319,33937319,MMP12,MMP12,IRF7,-0.16,protective,Table 1,
+Zhang_2021_33937319,33937319,DKK1,DKK1,ANGPTL4,0.32,risk,Table 1,
+Zhang_2021_33937319,33937319,MMP12,MMP12,MMP9,-0.06,protective,Table 1,
+Zhang_2021_33937319,33937319,EDN1,EDN1,ANGPTL2,-0.02,protective,Table 1,
+Zhang_2021_33937319,33937319,MX1,MX1,GBP2,0.13,risk,Table 1,
+Zhang_2021_33937319,33937319,EDN1,EDN1,ICAM2,0.04,risk,Table 1,
+Zhang_2021_33937319,33937319,MX1,MX1,TGFBR3,0.33,risk,Table 1,
+Zhang_2021_33937319,33937319,F2RL1,F2RL1,ANGPTL4,0.06,risk,Table 1,
+Zhang_2021_33937319,33937319,NFKBIZ,NFKBIZ,PDGFRB,-0.15,protective,Table 1,
+Zhang_2021_33937319,33937319,FGR,FGR,DKK1,0.1,risk,Table 1,
+Zhang_2021_33937319,33937319,OASL,OASL,IL2RB,0.49,risk,Table 1,
+Zhang_2021_33937319,33937319,HLA-DMA,HLA-DMA,IL4R,0.07,risk,Table 1,
+Zhang_2021_33937319,33937319,OASL,OASL,STC1,-0.1,protective,Table 1,
+Zhang_2021_33937319,33937319,HLA-DMA,HLA-DMA,SEMA3F,-0.14,protective,Table 1,
+Zhang_2021_33937319,33937319,PDGFRB,PDGFRB,SPP1,0.0,neutral,Table 1,
+Zhang_2021_33937319,33937319,HLA-DPA1,HLA-DPA1,PSMD14,0.13,risk,Table 1,
+Zhang_2021_33937319,33937319,PLA2G2A,PLA2G2A,TUBB3,-0.02,protective,Table 1,
+Zhang_2021_33937319,33937319,HLA-DPA1,HLA-DPA1,SEMA4B,-0.48,protective,Table 1,
+Zhang_2021_33937319,33937319,PLAU,PLAU,RARRES3,-0.25,protective,Table 1,
+Zhang_2021_33937319,33937319,HLA-DQB1,HLA-DQB1,HSPA2,-0.09,protective,Table 1,
+Zhang_2021_33937319,33937319,PLSCR1,PLSCR1,PDGFRB,-0.64,protective,Table 1,
+Zhang_2021_33937319,33937319,HLA-F,HLA-F,CYR61,0.16,risk,Table 1,
+Zhang_2021_33937319,33937319,PTGS2,PTGS2,OAS1,-0.26,protective,Table 1,
+Zhang_2021_33937319,33937319,HLA-F,HLA-F,OAS1,0.36,risk,Table 1,
+Zhang_2021_33937319,33937319,PTGS2,PTGS2,SYK,0.24,risk,Table 1,
+Zhang_2021_33937319,33937319,HLA-F,HLA-F,PSMD3,-0.7,protective,Table 1,
+Zhang_2021_33937319,33937319,S100A14,S100A14,APOBEC3C,0.11,risk,Table 1,
+Zhang_2021_33937319,33937319,HLA-G,HLA-G,LCN2,-0.2,protective,Table 1,
+Zhang_2021_33937319,33937319,SYK,SYK,BMP2,-0.22,protective,Table 1,
+Zhang_2021_33937319,33937319,HMOX1,HMOX1,JAG2,0.44,risk,Table 1,
+Zhang_2021_33937319,33937319,TINAGL1,TINAGL1,PLTP,-0.37,protective,Table 1,
+Zhang_2021_33937319,33937319,HSPA2,HSPA2,F2RL1,-0.02,protective,Table 1,
+Zhang_2021_33937319,33937319,TNFSF10,TNFSF10,SEMA4B,0.1,risk,Table 1,
+Zhang_2021_33937319,33937319,HSPA2,HSPA2,NCK1,-0.36,protective,Table 1,
+Zhang_2021_33937319,33937319,ULBP2,ULBP2,IRF5,0.11,risk,Table 1,
+Zhang_2021_33937319,33937319,IL1A,IL1A,EDN1,-0.13,protective,Table 1,
+Zhang_2021_33937319,33937319,WFDC2,WFDC2,CCL2,-0.08,protective,Table 1,
+Zhang_2021_33937319,33937319,WNT5A,WNT5A,DCK,0.24,risk,Table 1,
+Zhang_2021_33937319,33937319,WFDC2,WFDC2,TGFA,-0.12,protective,Table 1,
+Wang_2021_34112144,34112144,ACAP1,ACAP1,,-0.0589,protective,text,
+Wang_2021_34112144,34112144,ADAMTS9,ADAMTS9,,0.0515,risk,text,
+Wang_2021_34112144,34112144,TAP1,TAP1,,-0.0022,protective,text,
+Wang_2021_34112144,34112144,IFIT3,IFIT3,,-0.001,protective,text,
+Wang_2021_34112144,34112144,FBN1,FBN1,,0.0184,risk,text,
+Wang_2021_34112144,34112144,FSTL1,FSTL1,,0.0029,risk,text,
+Wang_2021_34112144,34112144,COL6A2,COL6A2,,2.4572e-06,risk,text,
+Fu_2021_34266411,34266411,FCER1G,FCER1G,PLA2G2A,0.115,risk,Table 3,
+Fu_2021_34266411,34266411,FCER1G,FCER1G,SEMA5A,0.085,risk,Table 3,
+Fu_2021_34266411,34266411,ERAP2,ERAP2,CXCL13,0.025,risk,Table 3,
+Fu_2021_34266411,34266411,ERAP2,ERAP2,FAM3B,0.39,risk,Table 3,
+Fu_2021_34266411,34266411,CXCL9,CXCL9,PTN,-0.182,protective,Table 3,
+Fu_2021_34266411,34266411,CXCL11,CXCL11,MMP9,-0.334,protective,Table 3,
+Fu_2021_34266411,34266411,CXCL6,CXCL6,DES,-0.055,protective,Table 3,
+Fu_2021_34266411,34266411,CXCL12,CXCL12,IL18,0.21,risk,Table 3,
+Fu_2021_34266411,34266411,CXCL12,CXCL12,C5AR1,0.128,risk,Table 3,
+Fu_2021_34266411,34266411,CXCL13,CXCL13,DEFB1,-0.01,protective,Table 3,
+Fu_2021_34266411,34266411,CXCL13,CXCL13,CCL11,-0.087,protective,Table 3,
+Fu_2021_34266411,34266411,CXCL13,CXCL13,GREM1,-0.112,protective,Table 3,
+Fu_2021_34266411,34266411,CXCL13,CXCL13,PTN,-0.254,protective,Table 3,
+Fu_2021_34266411,34266411,DEFB1,DEFB1,TNFSF13B,0.183,risk,Table 3,
+Fu_2021_34266411,34266411,MMP9,MMP9,SEMA5A,0.164,risk,Table 3,
+Fu_2021_34266411,34266411,ISG20,ISG20,DKK1,-0.183,protective,Table 3,
+Fu_2021_34266411,34266411,DUOX2,DUOX2,DES,-0.09,protective,Table 3,
+Fu_2021_34266411,34266411,PLA2G2A,PLA2G2A,CD14,-0.221,protective,Table 3,
+Fu_2021_34266411,34266411,IL18,IL18,SEMA5A,0.066,risk,Table 3,
+Fu_2021_34266411,34266411,IL18,IL18,FAM3B,0.087,risk,Table 3,
+Fu_2021_34266411,34266411,IL18,IL18,GZMB,0.124,risk,Table 3,
+Fu_2021_34266411,34266411,PTX3,PTX3,IL10RA,0.173,risk,Table 3,
+Fu_2021_34266411,34266411,SEMA6A,SEMA6A,DKK1,-0.057,protective,Table 3,
+Fu_2021_34266411,34266411,C5AR1,C5AR1,GZMB,0.091,risk,Table 3,
+Fu_2021_34266411,34266411,DKK1,DKK1,TNFSF13B,0.084,risk,Table 3,
+Fu_2021_34266411,34266411,DKK1,DKK1,VIPR1,0.007,risk,Table 3,
+Fu_2021_34266411,34266411,DKK1,DKK1,GZMB,0.097,risk,Table 3,
+Fu_2021_34266411,34266411,GREM1,GREM1,GZMB,0.082,risk,Table 3,
+Fu_2021_34266411,34266411,IL33,IL33,GZMB,0.009,risk,Table 3,
+Fu_2021_34266411,34266411,CSF2RB,CSF2RB,GZMB,<0.001,NR,Table 3,"The paper shows the coefficient only as ""< 0.001"" without a sign; direction cannot be determined"
+Xiong_2021_34354750,34354750,FGF9,FGF9,MICB,0.2288,risk,Table 2,
+Xiong_2021_34354750,34354750,CMKLR1,CMKLR1,BIRC5,0.1965,risk,Table 2,
+Xiong_2021_34354750,34354750,VIPR2,VIPR2,GIPR,0.3493,risk,Table 2,
+Xiong_2021_34354750,34354750,ELANE,ELANE,IL9R,0.2896,risk,Table 2,
+Xiong_2021_34354750,34354750,GHR,GHR,FLT4,0.0652,risk,Table 2,
+Xiong_2021_34354750,34354750,ELANE,ELANE,ANGPTL6,0.0617,risk,Table 2,
+Xiong_2021_34354750,34354750,PCSK2,PCSK2,FGF1,0.0177,risk,Table 2,
+Xiong_2021_34354750,34354750,RORB,RORB,GALR2,0.2577,risk,Table 2,
+Xiong_2021_34354750,34354750,EDNRB,EDNRB,AGER,0.0772,risk,Table 2,
+Xiong_2021_34354750,34354750,LCN6,LCN6,TNFSF11,0.1041,risk,Table 2,
+Xiong_2021_34354750,34354750,MASP1,MASP1,CSF2,0.1981,risk,Table 2,
+Xiong_2021_34354750,34354750,AHNAK,AHNAK,PSMD8,0.2832,risk,Table 2,
+Xiong_2021_34354750,34354750,IL16,IL16,APOBEC3H,0.0421,risk,Table 2,
+Xiong_2021_34354750,34354750,PDGFRA,PDGFRA,VAV2,0.0141,risk,Table 2,
+Xiong_2021_34354750,34354750,FGF9,FGF9,CST4,0.084,risk,Table 2,
+Xiong_2021_34354750,34354750,GHR,GHR,LHB,0.0237,risk,Table 2,
+Xiong_2021_34354750,34354750,LCN6,LCN6,IL13RA2,0.3899,risk,Table 2,
+Xiong_2021_34354750,34354750,OGN,OGN,NOX4,0.0529,risk,Table 2,
+Xiong_2021_34354750,34354750,SFTPD,SFTPD,ESM1,0.3064,risk,Table 2,
+Xiong_2021_34354750,34354750,TNC,TNC,SPP1,0.2258,risk,Table 2,
+Xiong_2021_34354750,34354750,CMTM5,CMTM5,MPL,0.1306,risk,Table 2,
+Xiong_2021_34354750,34354750,LTBP4,LTBP4,VAV2,0.1395,risk,Table 2,
+Xiong_2021_34354750,34354750,FGF13,FGF13,CST4,0.0819,risk,Table 2,
+Xiong_2021_34354750,34354750,NR2F1,NR2F1,ESM1,0.0037,risk,Table 2,
+Xiong_2021_34354750,34354750,NR2F1,NR2F1,TCF7L2,0.1656,risk,Table 2,
+Xiong_2021_34354750,34354750,PIK3R3,PIK3R3,RAC3,-0.1612,protective,Table 2,
+Xiong_2021_34354750,34354750,BMP5,BMP5,OXTR,-0.2999,protective,Table 2,
+Xiong_2021_34354750,34354750,HLA-DOA,HLA-DOA,RAC3,-0.1058,protective,Table 2,
+Xiong_2021_34354750,34354750,NTF3,NTF3,NOX4,-0.1384,protective,Table 2,
+Xiong_2021_34354750,34354750,PRF1,PRF1,RAC3,-0.1295,protective,Table 2,
+Xiong_2021_34354750,34354750,IL10RA,IL10RA,TOR2A,-0.1601,protective,Table 2,
+Xiong_2021_34354750,34354750,LIFR,LIFR,CALCRL,-0.2448,protective,Table 2,
+Xiong_2021_34354750,34354750,JAK2,JAK2,RAC3,-0.3199,protective,Table 2,
+Xiong_2021_34354750,34354750,ROBO3,ROBO3,ESM1,-0.6215,protective,Table 2,
+Xiong_2021_34354750,34354750,PRKCB,PRKCB,DLL4,-0.2046,protective,Table 2,
+Xiong_2021_34354750,34354750,RBP4,RBP4,RAC3,-0.5189,protective,Table 2,
+Xiong_2021_34354750,34354750,PRKCB,PRKCB,FCGR3A,-0.242,protective,Table 2,
+Dong_2021_34512722,34512722,DCHS1,DCHS1,,-0.15744481,protective,Supplementary Table S1,"Figure 4C (legend and Results text) states that DCHS1 expression is higher in the high-risk-score group, which contradicts the coefficient direction here (protective); as in the original paper, not corrected"
+Dong_2021_34512722,34512722,PTGIS,PTGIS,,0.05310281,risk,Supplementary Table S1,
+Dong_2021_34512722,34512722,PTPN6,PTPN6,,-0.32469170,protective,Supplementary Table S1,
+Dong_2021_34512722,34512722,AIFM3,AIFM3,,-0.07170157,protective,Supplementary Table S1,
+Dong_2021_34512722,34512722,FLRT2,FLRT2,,0.11454092,risk,Supplementary Table S1,
+Dong_2021_34512722,34512722,PCSK5,PCSK5,,0.04565584,risk,Supplementary Table S1,
+Dong_2021_34512722,34512722,CLSTN2,CLSTN2,,0.15854682,risk,Supplementary Table S1,
+Dong_2021_34512722,34512722,HSH2D,HSH2D,,-0.11663360,protective,Supplementary Table S1,
+Zhang_2022_34530089,34530089,CALR,CALR,,0.329631485,risk,Table 1,
+Zhang_2022_34530089,34530089,KLRC1,KLRC1,,-0.569716267,protective,Table 1,sign reconstructed from HR=0.56568592 (coefficient sign lost in PDF text extraction); coef = ln(HR)
+Zhang_2022_34530089,34530089,SFTPA2,SFTPA2,,-0.263670357,protective,Table 1,sign reconstructed from HR=0.768226739 (coefficient sign lost in PDF text extraction)
+Zhang_2022_34530089,34530089,PDGFRA,PDGFRA,,0.177557767,risk,Table 1,
+Zhang_2022_34530089,34530089,AHNAK,AHNAK,,0.309276507,risk,Table 1,
+Zhang_2022_34530089,34530089,RAC3,RAC3,,0.168578508,risk,Table 1,
+Zhang_2022_34530089,34530089,NFATC1,NFATC1,,0.302833652,risk,Table 1,
+Zhang_2022_34530089,34530089,CGA,CGA,,0.139489395,risk,Table 1,
+Zhang_2022_34530089,34530089,FGF11,FGF11,,0.263645374,risk,Table 1,
+Zhang_2022_34530089,34530089,VEGFD,VEGFD,,-0.315131929,protective,Table 1,sign reconstructed from HR=0.7296926 (coefficient sign lost in PDF text extraction)
+Zhang_2022_34530089,34530089,NTF3,NTF3,,-0.671153127,protective,Table 1,sign reconstructed from HR=0.511118853 (coefficient sign lost in PDF text extraction)
+Zhang_2022_34530089,34530089,PPY,PPY,,0.449850996,risk,Table 1,
+Zhang_2022_34530089,34530089,IL22RA1,IL22RA1,,0.139223742,risk,Table 1,
+Zhang_2022_34530089,34530089,NR2F1,NR2F1,,0.170423102,risk,Table 1,
+Zhang_2022_34530089,34530089,SH3BP2,SH3BP2,,-0.374340222,protective,Table 1,sign reconstructed from HR=0.687742887 (coefficient sign lost in PDF text extraction)
+Zheng_2021_34899849,34899849,CTSE,CTSE,PTN,-0.19344,protective,Table 1,
+Zheng_2021_34899849,34899849,CTSE,CTSE,TNFRSF14,-0.15899,protective,Table 1,
+Zheng_2021_34899849,34899849,MR1,MR1,PTGER4,0.255648,risk,Table 1,
+Zheng_2021_34899849,34899849,ICAM1,ICAM1,IL20RA,0.077939,risk,Table 1,
+Zheng_2021_34899849,34899849,MICA,MICA,LTBP2,-0.18798,protective,Table 1,
+Zheng_2021_34899849,34899849,RFXANK,RFXANK,IRF3,0.400774,risk,Table 1,
+Zheng_2021_34899849,34899849,CXCL16,CXCL16,CTGF,-0.06737,protective,Table 1,
+Zheng_2021_34899849,34899849,CXCL10,CXCL10,PTHLH,-0.11848,protective,Table 1,
+Zheng_2021_34899849,34899849,CXCL13,CXCL13,LTBP2,-0.13472,protective,Table 1,
+Zheng_2021_34899849,34899849,CXCL13,CXCL13,TNFRSF1B,-0.10722,protective,Table 1,
+Zheng_2021_34899849,34899849,IFNGR1,IFNGR1,CDK4,-0.0343,protective,Table 1,
+Zheng_2021_34899849,34899849,A2M,A2M,PPARG,0.02953,risk,Table 1,
+Zheng_2021_34899849,34899849,APOBEC3G,APOBEC3G,CMTM8,-0.20014,protective,Table 1,
+Zheng_2021_34899849,34899849,FABP6,FABP6,PDGFD,-0.04287,protective,Table 1,
+Zheng_2021_34899849,34899849,TLR2,TLR2,PDK1,-0.29488,protective,Table 1,
+Zheng_2021_34899849,34899849,IL1B,IL1B,PTX3,-0.10987,protective,Table 1,
+Zheng_2021_34899849,34899849,APOD,APOD,IRF9,0.080249,risk,Table 1,
+Zheng_2021_34899849,34899849,APOD,APOD,TNFSF13B,0.234724,risk,Table 1,
+Zheng_2021_34899849,34899849,ISG20L2,ISG20L2,TNFRSF14,0.177583,risk,Table 1,
+Zheng_2021_34899849,34899849,LRP1,LRP1,CD40,0.089685,risk,Table 1,
+Zheng_2021_34899849,34899849,LRP1,LRP1,PLXNB1,0.007443,risk,Table 1,
+Zheng_2021_34899849,34899849,LRP1,LRP1,SDC3,0.065861,risk,Table 1,
+Zheng_2021_34899849,34899849,VEGFA,VEGFA,LYN,-0.05791,protective,Table 1,
+Zheng_2021_34899849,34899849,VEGFA,VEGFA,CYR61,-0.2168,protective,Table 1,
+Zheng_2021_34899849,34899849,BPHL,BPHL,BLNK,0.092328,risk,Table 1,
+Zheng_2021_34899849,34899849,DCK,DCK,GMFB,-0.31192,protective,Table 1,
+Zheng_2021_34899849,34899849,CSK,CSK,MAP2K1,-0.23761,protective,Table 1,
+Zheng_2021_34899849,34899849,IL18,IL18,EGFR,-0.06673,protective,Table 1,
+Zheng_2021_34899849,34899849,PLSCR1,PLSCR1,LTBP2,-0.06836,protective,Table 1,
+Zheng_2021_34899849,34899849,BIRC5,BIRC5,EGFR,-0.43192,protective,Table 1,
+Zheng_2021_34899849,34899849,GBP2,GBP2,NRAS,-0.06923,protective,Table 1,
+Zheng_2021_34899849,34899849,GBP2,GBP2,NAMPT,-0.28197,protective,Table 1,
+Zheng_2021_34899849,34899849,OAS1,OAS1,PTK2,-0.00763,protective,Table 1,
+Zheng_2021_34899849,34899849,OAS1,OAS1,IFITM1,-0.21493,protective,Table 1,
+Zheng_2021_34899849,34899849,OAS1,OAS1,BID,-0.13673,protective,Table 1,
+Zheng_2021_34899849,34899849,EDNRB,EDNRB,TNFSF15,0.286959,risk,Table 1,
+Zheng_2021_34899849,34899849,CMTM7,CMTM7,CMTM8,-0.10406,protective,Table 1,
+Zheng_2021_34899849,34899849,JAG2,JAG2,EGFR,-0.19259,protective,Table 1,
+Zheng_2021_34899849,34899849,KITLG,KITLG,PRF1,0.03001,risk,Table 1,
+Zheng_2021_34899849,34899849,LTBP2,LTBP2,INSR,0.041443,risk,Table 1,
+Zheng_2021_34899849,34899849,PDGFD,PDGFD,LCK,0.107975,risk,Table 1,
+Zheng_2021_34899849,34899849,APLNR,APLNR,ICAM2,0.125295,risk,Table 1,
+Zheng_2021_34899849,34899849,EGFR,EGFR,MET,0.009461,risk,Table 1,
+Zheng_2021_34899849,34899849,KDR,KDR,MAP3K8,0.018456,risk,Table 1,
+Zheng_2021_34899849,34899849,FAS,FAS,GZMB,0.06645,risk,Table 1,
+Yu_2022_35023971,35023971,SLFN11,SLFN11,,0.26,risk,Figure 8A (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"Coefficient read from Fig 8A (LASSO coefficient bar plot, coloured 'Regulate: Up/Down'); because the original resolution was too low, an image at about 8 times the resolution (6013x5610) was obtained by deep zoom in PMC tileshop and pixel positions were re-measured, converted linearly against the x-axis (coef) tick marks (-0.6/-0.4/-0.2/0.0/0.2), and estimated to the second decimal place"
+Yu_2022_35023971,35023971,GUK1,GUK1,,-0.44,protective,Figure 8A (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"Coefficient read from Fig 8A (LASSO coefficient bar plot, coloured 'Regulate: Up/Down'); because the original resolution was too low, an image at about 8 times the resolution (6013x5610) was obtained by deep zoom in PMC tileshop and pixel positions were re-measured, converted linearly against the x-axis (coef) tick marks (-0.6/-0.4/-0.2/0.0/0.2), and estimated to the second decimal place"
+Yu_2022_35023971,35023971,CCNL2,CCNL2,,-0.34,protective,Figure 8A (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"Coefficient read from Fig 8A (LASSO coefficient bar plot, coloured 'Regulate: Up/Down'); because the original resolution was too low, an image at about 8 times the resolution (6013x5610) was obtained by deep zoom in PMC tileshop and pixel positions were re-measured, converted linearly against the x-axis (coef) tick marks (-0.6/-0.4/-0.2/0.0/0.2), and estimated to the second decimal place"
+Yu_2022_35023971,35023971,BTN3A3,BTN3A3,,-0.36,protective,Figure 8A (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"Coefficient read from Fig 8A (LASSO coefficient bar plot, coloured 'Regulate: Up/Down'); because the original resolution was too low, an image at about 8 times the resolution (6013x5610) was obtained by deep zoom in PMC tileshop and pixel positions were re-measured, converted linearly against the x-axis (coef) tick marks (-0.6/-0.4/-0.2/0.0/0.2), and estimated to the second decimal place"
+Yu_2022_35023971,35023971,PAPSS2,PAPSS2,,0.25,risk,Figure 8A (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"Coefficient read from Fig 8A (LASSO coefficient bar plot, coloured 'Regulate: Up/Down'); because the original resolution was too low, an image at about 8 times the resolution (6013x5610) was obtained by deep zoom in PMC tileshop and pixel positions were re-measured, converted linearly against the x-axis (coef) tick marks (-0.6/-0.4/-0.2/0.0/0.2), and estimated to the second decimal place"
+Yu_2022_35023971,35023971,JAK2,JAK2,,-0.57,protective,Figure 8A (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"Coefficient read from Fig 8A (LASSO coefficient bar plot, coloured 'Regulate: Up/Down'); because the original resolution was too low, an image at about 8 times the resolution (6013x5610) was obtained by deep zoom in PMC tileshop and pixel positions were re-measured, converted linearly against the x-axis (coef) tick marks (-0.6/-0.4/-0.2/0.0/0.2), and estimated to the second decimal place"
+Yi_2022_35223828,35223828,COL2A1,COL2A1,,,NR,Supplementary Table S1,"Gene set score model (ssGSEA); coefficient not applicable, so NA is entered"
+Yi_2022_35223828,35223828,FCRL6,FCRL6,,,NR,Supplementary Table S1,"Gene set score model (ssGSEA); coefficient not applicable, so NA is entered"
+Yi_2022_35223828,35223828,LAG3,LAG3,,,NR,Supplementary Table S1,"Gene set score model (ssGSEA); coefficient not applicable, so NA is entered"
+Yi_2022_35223828,35223828,CD4,CD4,,,NR,Supplementary Table S1,"Gene set score model (ssGSEA); coefficient not applicable, so NA is entered"
+Yi_2022_35223828,35223828,CD74,CD74,,,NR,Supplementary Table S1,"Gene set score model (ssGSEA); coefficient not applicable, so NA is entered"
+Yi_2022_35223828,35223828,CD81,CD81,,,NR,Supplementary Table S1,"Gene set score model (ssGSEA); coefficient not applicable, so NA is entered"
+Wang_2022_35251120,35251120,AHNAK,AHNAK,,0.3784,risk,log_HR,"paper gives multivariate Cox HR=1.46 (Table 2, main text) but never writes an explicit risk-score formula/LASSO coefficients; coefficient = ln(HR) per protocol"
+Wang_2022_35251120,35251120,OAS1,OAS1,,-0.1508,protective,log_HR,"paper gives multivariate Cox HR=0.86 (Table 2, main text) but never writes an explicit risk-score formula/LASSO coefficients; coefficient = ln(HR) per protocol"
+Wang_2022_35251120,35251120,NGF,NGF,,0.207,risk,log_HR,"paper gives multivariate Cox HR=1.23 (Table 2, main text) but never writes an explicit risk-score formula/LASSO coefficients; coefficient = ln(HR) per protocol"
+Wang_2022_35251120,35251120,PPY,PPY,,0.5988,risk,log_HR,"paper gives multivariate Cox HR=1.82 (Table 2, main text) but never writes an explicit risk-score formula/LASSO coefficients; coefficient = ln(HR) per protocol"
+Wang_2022_35251120,35251120,SCG2,SCG2,,0.1906,risk,log_HR,"paper gives multivariate Cox HR=1.21 (Table 2, main text) but never writes an explicit risk-score formula/LASSO coefficients; coefficient = ln(HR) per protocol"
+Zhou_2022_35280438,35280438,EGFR,EGFR,MAPK1,0.599,risk,"text (Results 3.2, formula)",
+Zhou_2022_35280438,35280438,TFRC,TFRC,IRF1,0.579,risk,"text (Results 3.2, formula)",
+Zhou_2022_35280438,35280438,ADIPOR2,ADIPOR2,GBP2,0.376,risk,"text (Results 3.2, formula)",
+Zhou_2022_35280438,35280438,CTSS,CTSS,THBS1,-0.305,protective,"text (Results 3.2, formula)",
+Zhou_2022_35280438,35280438,GBP2,GBP2,CCN2,-0.472,protective,"text (Results 3.2, formula)",
+Zhou_2022_35280438,35280438,PSMD11,PSMD11,SRC,0.469,risk,"text (Results 3.2, formula)",
+Zhou_2022_35280438,35280438,KIR2DL4,KIR2DL4,NOX4,-0.645,protective,"text (Results 3.2, formula)",
+Zhou_2022_35280438,35280438,MAP2K1,MAP2K1,ELAVL1,0.495,risk,"text (Results 3.2, formula)",
+Xu_2022_35299749,35299749,CABP4,CABP4,,-0.2823,protective,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): RS = -(0.2823*CABP4) -(0.2536*ZNF432) -(0.4745*BLOC1S3) -(0.1731*CXCL11) -(0.2813*ANO9) -(0.2149*OAS1) +(0.1846*FBN2) +(0.2785*CEMIP). These are the exact values from the paper, not values read from a figure or estimates. The MathML in the original XML misprints ANO9 as ""AN09"" (the letter O written as the digit 0); corrected to ANO9 according to the paper's gene list. The earlier extraction record wrongly stated that the coefficients were given only in the Figure 3A image; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/35299749.xml)."
+Xu_2022_35299749,35299749,ZNF432,ZNF432,,-0.2536,protective,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): RS = -(0.2823*CABP4) -(0.2536*ZNF432) -(0.4745*BLOC1S3) -(0.1731*CXCL11) -(0.2813*ANO9) -(0.2149*OAS1) +(0.1846*FBN2) +(0.2785*CEMIP). These are the exact values from the paper, not values read from a figure or estimates. The MathML in the original XML misprints ANO9 as ""AN09"" (the letter O written as the digit 0); corrected to ANO9 according to the paper's gene list. The earlier extraction record wrongly stated that the coefficients were given only in the Figure 3A image; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/35299749.xml)."
+Xu_2022_35299749,35299749,BLOC1S3,BLOC1S3,,-0.4745,protective,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): RS = -(0.2823*CABP4) -(0.2536*ZNF432) -(0.4745*BLOC1S3) -(0.1731*CXCL11) -(0.2813*ANO9) -(0.2149*OAS1) +(0.1846*FBN2) +(0.2785*CEMIP). These are the exact values from the paper, not values read from a figure or estimates. The MathML in the original XML misprints ANO9 as ""AN09"" (the letter O written as the digit 0); corrected to ANO9 according to the paper's gene list. The earlier extraction record wrongly stated that the coefficients were given only in the Figure 3A image; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/35299749.xml)."
+Xu_2022_35299749,35299749,CXCL11,CXCL11,,-0.1731,protective,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): RS = -(0.2823*CABP4) -(0.2536*ZNF432) -(0.4745*BLOC1S3) -(0.1731*CXCL11) -(0.2813*ANO9) -(0.2149*OAS1) +(0.1846*FBN2) +(0.2785*CEMIP). These are the exact values from the paper, not values read from a figure or estimates. The MathML in the original XML misprints ANO9 as ""AN09"" (the letter O written as the digit 0); corrected to ANO9 according to the paper's gene list. The earlier extraction record wrongly stated that the coefficients were given only in the Figure 3A image; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/35299749.xml)."
+Xu_2022_35299749,35299749,ANO9,ANO9,,-0.2813,protective,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): RS = -(0.2823*CABP4) -(0.2536*ZNF432) -(0.4745*BLOC1S3) -(0.1731*CXCL11) -(0.2813*ANO9) -(0.2149*OAS1) +(0.1846*FBN2) +(0.2785*CEMIP). These are the exact values from the paper, not values read from a figure or estimates. The MathML in the original XML misprints ANO9 as ""AN09"" (the letter O written as the digit 0); corrected to ANO9 according to the paper's gene list. The earlier extraction record wrongly stated that the coefficients were given only in the Figure 3A image; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/35299749.xml)."
+Xu_2022_35299749,35299749,OAS1,OAS1,,-0.2149,protective,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): RS = -(0.2823*CABP4) -(0.2536*ZNF432) -(0.4745*BLOC1S3) -(0.1731*CXCL11) -(0.2813*ANO9) -(0.2149*OAS1) +(0.1846*FBN2) +(0.2785*CEMIP). These are the exact values from the paper, not values read from a figure or estimates. The MathML in the original XML misprints ANO9 as ""AN09"" (the letter O written as the digit 0); corrected to ANO9 according to the paper's gene list. The earlier extraction record wrongly stated that the coefficients were given only in the Figure 3A image; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/35299749.xml)."
+Xu_2022_35299749,35299749,FBN2,FBN2,,0.1846,risk,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): RS = -(0.2823*CABP4) -(0.2536*ZNF432) -(0.4745*BLOC1S3) -(0.1731*CXCL11) -(0.2813*ANO9) -(0.2149*OAS1) +(0.1846*FBN2) +(0.2785*CEMIP). These are the exact values from the paper, not values read from a figure or estimates. The MathML in the original XML misprints ANO9 as ""AN09"" (the letter O written as the digit 0); corrected to ANO9 according to the paper's gene list. The earlier extraction record wrongly stated that the coefficients were given only in the Figure 3A image; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/35299749.xml)."
+Xu_2022_35299749,35299749,CEMIP,CEMIP,,0.2785,risk,"Formula embedded in the Results text (disp-formula/MathML; not an image, not read from a figure)","The main text gives an exact risk score formula (MathML, not an image): RS = -(0.2823*CABP4) -(0.2536*ZNF432) -(0.4745*BLOC1S3) -(0.1731*CXCL11) -(0.2813*ANO9) -(0.2149*OAS1) +(0.1846*FBN2) +(0.2785*CEMIP). These are the exact values from the paper, not values read from a figure or estimates. The MathML in the original XML misprints ANO9 as ""AN09"" (the letter O written as the digit 0); corrected to ANO9 according to the paper's gene list. The earlier extraction record wrongly stated that the coefficients were given only in the Figure 3A image; in fact the markdown conversion (fulltext_md) had dropped the disp-formula content of the XML, and the full formula is visible in the original XML file (literature/fulltext/35299749.xml)."
+Zheng_2022_35309900,35309900,LDLR,LDLR,,NR,risk,text,"direction explicitly stated in Results ('gene set was divided into protective genes [PTGER4, RIPK2] and risky genes [LDLR, ROS1, MMP14, TNFAIP6, MYC] on the basis of HR'); no numeric LASSO/Cox coefficient given anywhere in main text, Table 2, or supplementary files (Table1.XLSX Table S4 = gene function descriptions only, no coefficients; DataSheet1.DOCX has no tables)"
+Zheng_2022_35309900,35309900,ROS1,ROS1,,NR,risk,text,"direction explicitly stated in Results ('gene set was divided into protective genes [PTGER4, RIPK2] and risky genes [LDLR, ROS1, MMP14, TNFAIP6, MYC] on the basis of HR'); no numeric LASSO/Cox coefficient given anywhere in main text, Table 2, or supplementary files (Table1.XLSX Table S4 = gene function descriptions only, no coefficients; DataSheet1.DOCX has no tables)"
+Zheng_2022_35309900,35309900,MMP14,MMP14,,NR,risk,text,"direction explicitly stated in Results ('gene set was divided into protective genes [PTGER4, RIPK2] and risky genes [LDLR, ROS1, MMP14, TNFAIP6, MYC] on the basis of HR'); no numeric LASSO/Cox coefficient given anywhere in main text, Table 2, or supplementary files (Table1.XLSX Table S4 = gene function descriptions only, no coefficients; DataSheet1.DOCX has no tables)"
+Zheng_2022_35309900,35309900,TNFAIP6,TNFAIP6,,NR,risk,text,"direction explicitly stated in Results ('gene set was divided into protective genes [PTGER4, RIPK2] and risky genes [LDLR, ROS1, MMP14, TNFAIP6, MYC] on the basis of HR'); no numeric LASSO/Cox coefficient given anywhere in main text, Table 2, or supplementary files (Table1.XLSX Table S4 = gene function descriptions only, no coefficients; DataSheet1.DOCX has no tables)"
+Zheng_2022_35309900,35309900,MYC,MYC,,NR,risk,text,"direction explicitly stated in Results ('gene set was divided into protective genes [PTGER4, RIPK2] and risky genes [LDLR, ROS1, MMP14, TNFAIP6, MYC] on the basis of HR'); no numeric LASSO/Cox coefficient given anywhere in main text, Table 2, or supplementary files (Table1.XLSX Table S4 = gene function descriptions only, no coefficients; DataSheet1.DOCX has no tables)"
+Zheng_2022_35309900,35309900,PTGER4,PTGER4,,NR,protective,text,"direction explicitly stated in Results ('gene set was divided into protective genes [PTGER4, RIPK2] and risky genes [LDLR, ROS1, MMP14, TNFAIP6, MYC] on the basis of HR'); no numeric LASSO/Cox coefficient given anywhere in main text, Table 2, or supplementary files (Table1.XLSX Table S4 = gene function descriptions only, no coefficients; DataSheet1.DOCX has no tables)"
+Zheng_2022_35309900,35309900,RIPK2,RIPK2,,NR,protective,text,"direction explicitly stated in Results ('gene set was divided into protective genes [PTGER4, RIPK2] and risky genes [LDLR, ROS1, MMP14, TNFAIP6, MYC] on the basis of HR'); no numeric LASSO/Cox coefficient given anywhere in main text, Table 2, or supplementary files (Table1.XLSX Table S4 = gene function descriptions only, no coefficients; DataSheet1.DOCX has no tables)"
+Jiang_2022_35646934,35646934,CD96,CD96,,-0.23,protective,Supplementary Table S2,"coefficient from Supplementary Table S2 (Table1.DOCX), multivariate Cox regression of the 4 LASSO-selected genes; main text reports slightly different rounded HRs (CD96 HR=0.83, IBSP HR=1.09) vs supplementary table (CD96 HR=0.8, IBSP HR=1.1) -- minor rounding discrepancy between main text and supp table, coefficient from supp table used as most precise available value"
+Jiang_2022_35646934,35646934,IBSP,IBSP,,0.11,risk,Supplementary Table S2,"coefficient from Supplementary Table S2 (Table1.DOCX), multivariate Cox regression of the 4 LASSO-selected genes; main text reports slightly different rounded HRs (CD96 HR=0.83, IBSP HR=1.09) vs supplementary table (CD96 HR=0.8, IBSP HR=1.1) -- minor rounding discrepancy between main text and supp table, coefficient from supp table used as most precise available value"
+Jiang_2022_35725413,35725413,STAT3,STAT3,,0.30218322,risk,text,
+Jiang_2022_35725413,35725413,TGFB1,TGFB1,,0.16910315,risk,text,
+Jiang_2022_35725413,35725413,CTSG,CTSG,,0.05205169,risk,text,The paper's text calls it Cathepsin G; Table 2 uses CTSG
+Jiang_2022_35725413,35725413,NFKB1,NFKB1,,-0.34611795,protective,text,The paper's text calls it NF-κB1; Table 2 uses NFKB1
+Jiang_2022_35725413,35725413,SNRPD2,SNRPD2,,-0.15818733,protective,text,
+Jiang_2022_35725413,35725413,PD-1,PDCD1,,-0.09569928,protective,text,The paper writes PD-1; Table 2 uses PDCD1; the current HGNC symbol is PDCD1
+Jiang_2022_35725413,35725413,TAP1,TAP1,,-0.01611763,protective,text,
+Zhang_2022_35958586,35958586,AGER,AGER,,-0.246,protective,text,
+Zhang_2022_35958586,35958586,AHNAK,AHNAK,,0.303,risk,text,
+Zhang_2022_35958586,35958586,CALR,CALR,,0.623,risk,text,
+Zhang_2022_35958586,35958586,CD3D,CD3D,,-0.266,protective,text,
+Zhang_2022_35958586,35958586,IFNGR1,IFNGR1,,-0.222,protective,text,
+Zhang_2022_35958586,35958586,IRF5,IRF5,,-0.176,protective,text,
+Zhang_2022_35958586,35958586,JAK2,JAK2,,-0.201,protective,text,
+Zhang_2022_35958586,35958586,MICA,MICA,,-0.366,protective,text,
+Zhang_2022_35958586,35958586,NFATC1,NFATC1,,0.415,risk,text,
+Zhang_2022_35958586,35958586,OAS1,OAS1,,-0.191,protective,text,
+Zhang_2022_35958586,35958586,PDGFD,PDGFD,,0.226,risk,text,
+Zhang_2022_35958586,35958586,RBP1,RBP1,,0.146,risk,text,
+Zhang_2022_35958586,35958586,TCF7L2,TCF7L2,,-0.545,protective,text,
+Zhang_2022_35958586,35958586,TFRC,TFRC,,-0.15,protective,text,
+Xing_2022_36030212,36030212,RBP1,RBP1,,0.1601,risk,text,
+Xing_2022_36030212,36030212,OAS1,OAS1,,-0.2471,protective,text,
+Xing_2022_36030212,36030212,LRP1,LRP1,,0.2570,risk,text,
+Xing_2022_36030212,36030212,AGER,AGER,,-0.4403,protective,text,
+Yao_2022_36147509,36147509,PFKFB4,PFKFB4,,0.156,risk,text,
+Yao_2022_36147509,36147509,P4HB,P4HB,,0.37,risk,text,
+Yao_2022_36147509,36147509,OR2B6,OR2B6,,-0.528,protective,text,
+Yao_2022_36147509,36147509,OCIAD2,OCIAD2,,-0.298,protective,text,
+Yao_2022_36147509,36147509,OAS1,OAS1,,-0.226,protective,text,
+Yao_2022_36147509,36147509,KCNJ15,KCNJ15,,-0.105,protective,text,
+Yao_2022_36147509,36147509,AHNAK,AHNAK,,0.21,risk,text,
+Yao_2022_36147509,36147509,RAC3,RAC3,,0.223,risk,text,
+Yao_2022_36147509,36147509,EMP1,EMP1,,0.15,risk,text,
+Yao_2022_36147509,36147509,PRKY,PRKY,,-0.141,protective,text,
+Zou_2022_36267410,36267410,EGFR,EGFR,,0.228279845567824,risk,text,
+Zou_2022_36267410,36267410,OAS1,OAS1,,-0.264868237274861,protective,text,
+Zou_2022_36267410,36267410,MST1R,MST1R,,-0.167523923476614,protective,text,
+Cheng_2022_36335813,36335813,EMP1,EMP1,,0.1597,risk,text (Results 3.3 formula),
+Cheng_2022_36335813,36335813,ATP2A3,ATP2A3,,-0.2137,protective,text (Results 3.3 formula),
+Cheng_2022_36335813,36335813,TRAF5,TRAF5,,-0.4585,protective,text (Results 3.3 formula),
+Zhang_2022_36421685,36421685,CTSS,CTSS,,-0.207238438969665,protective,Supplementary Table S2,
+Zhang_2022_36421685,36421685,S100A7,S100A7,,0.0135458074306028,risk,Supplementary Table S2,
+Zhang_2022_36421685,36421685,PDGFRB,PDGFRB,,0.0637450037740906,risk,Supplementary Table S2,
+Zhang_2022_36421685,36421685,NRP2,NRP2,,0.099640691165939,risk,Supplementary Table S2,
+Zhang_2022_36421685,36421685,PDGFRA,PDGFRA,,0.116554628802348,risk,Supplementary Table S2,
+Zhang_2022_36421685,36421685,S100A10,S100A10,,0.000282049731445765,risk,Supplementary Table S2,
+Zhang_2022_36421685,36421685,S100A9,S100A9,,0.00828914769197644,risk,Supplementary Table S2,
+Zhang_2022_36421685,36421685,FABP6,FABP6,,-0.047309990518725,protective,Supplementary Table S2,
+Zhang_2022_36421685,36421685,S100A8,S100A8,,0.0386435659526242,risk,Supplementary Table S2,
+Zhou_2022_36527532,36527532,GNG11,GNG11,,0.211,risk,text,"BCSRS formula, Results 'BCSRS construction' p.7 (PDF): BCSRS = 0.211*EXP(GNG11) - 0.097*EXP(ID1); GNG11 high expression associated with poor prognosis (Discussion p.12; also IHC/RT-qPCR local cohort Fig 6A,C)"
+Zhou_2022_36527532,36527532,ID1,ID1,,-0.097,protective,text,"Same formula as GNG11 row; ID1 low expression associated with poor prognosis (Discussion p.12; IHC/RT-qPCR local cohort Fig 6B,D)"
+Deng_2022_36685901,36685901,TNFAIP2,TNFAIP2,,-0.000789,protective,Figure 2C (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"Coefficient read from Figure 2C (LASSO/multivariate Cox coefficient bar plot); because the original resolution was too low, an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and pixel positions were re-measured and converted against the x-axis tick marks (LASSO Coeficient, order of 1e-4); estimated value (not a numerical value given in the text or a table); because the magnitude is small (~1e-4), the estimate is given to 3 significant figures rather than to the second decimal place"
+Deng_2022_36685901,36685901,CXCL10,CXCL10,,-0.000562,protective,Figure 2C (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"Coefficient read from Figure 2C (LASSO/multivariate Cox coefficient bar plot); because the original resolution was too low, an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and pixel positions were re-measured and converted against the x-axis tick marks (LASSO Coeficient, order of 1e-4); estimated value (not a numerical value given in the text or a table); because the magnitude is small (~1e-4), the estimate is given to 3 significant figures rather than to the second decimal place"
+Deng_2022_36685901,36685901,TAP1,TAP1,,-0.000341,protective,Figure 2C (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"Coefficient read from Figure 2C (LASSO/multivariate Cox coefficient bar plot); because the original resolution was too low, an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and pixel positions were re-measured and converted against the x-axis tick marks (LASSO Coeficient, order of 1e-4); estimated value (not a numerical value given in the text or a table); because the magnitude is small (~1e-4), the estimate is given to 3 significant figures rather than to the second decimal place"
+Wang_2023_36902678,36902678,NCAM1,NCAM1,,0.523,risk,text,
+Wang_2023_36902678,36902678,CNTN1,CNTN1,,0.245,risk,text,
+Wang_2023_36902678,36902678,PTGIS,PTGIS,,0.218,risk,text,
+Wang_2023_36902678,36902678,ADRB3,ADRB3,,-1.035,protective,text,paper explicitly states ADRB3 acted as a protective factor for survival (Discussion)
+Wang_2023_36902678,36902678,ANLN,ANLN,,0.250,risk,text,
+Li_2023_36973645,36973645,EFEMP1,EFEMP1,,0.141,risk,text,
+Li_2023_36973645,36973645,ANKRD44,ANKRD44,,-1.057,protective,text,
+Li_2023_36973645,36973645,IGF1,IGF1,,0.727,risk,text,
+Li_2023_36973645,36973645,ATP8B2,ATP8B2,,0.321,risk,text,
+Li_2023_36973645,36973645,SNAI3,SNAI3,,-0.66,protective,text,
+Liu_2023_36978709,36978709,CD3G,CD3G,,NR,protective,Figure 3D/E (TCGA and IMvigor210 KM survival curves; only the direction can be determined),"The formula is an equal-weight IPS = scale(sum(expr, genes with HR>1) - sum(expr, genes with HR<1)); neither the main text nor the supplementary material gives values or an explicit statement of which genes belong to the HR>1 or HR<1 group. The per-gene KM curves in Fig 3D (TCGA) and 3E (IMvigor210) (survival in high- vs low-expression groups) were read instead: all 5 genes (CD3G/CD8A/CTLA4/FAM3B/GNLY) consistently showed ""higher survival in the high-expression group"" in both TCGA and IMvigor210, so all 5 genes were assigned to the Y group of the IPS formula (HR<1, negative sign, protective); only the direction can be determined, no individual numerical coefficient can be given, coefficient=NR"
+Liu_2023_36978709,36978709,CD8A,CD8A,,NR,protective,Figure 3D/E (TCGA and IMvigor210 KM survival curves; only the direction can be determined),"The formula is an equal-weight IPS = scale(sum(expr, genes with HR>1) - sum(expr, genes with HR<1)); neither the main text nor the supplementary material gives values or an explicit statement of which genes belong to the HR>1 or HR<1 group. The per-gene KM curves in Fig 3D (TCGA) and 3E (IMvigor210) (survival in high- vs low-expression groups) were read instead: all 5 genes (CD3G/CD8A/CTLA4/FAM3B/GNLY) consistently showed ""higher survival in the high-expression group"" in both TCGA and IMvigor210, so all 5 genes were assigned to the Y group of the IPS formula (HR<1, negative sign, protective); only the direction can be determined, no individual numerical coefficient can be given, coefficient=NR"
+Liu_2023_36978709,36978709,CTLA4,CTLA4,,NR,protective,Figure 3D/E (TCGA and IMvigor210 KM survival curves; only the direction can be determined),"The formula is an equal-weight IPS = scale(sum(expr, genes with HR>1) - sum(expr, genes with HR<1)); neither the main text nor the supplementary material gives values or an explicit statement of which genes belong to the HR>1 or HR<1 group. The per-gene KM curves in Fig 3D (TCGA) and 3E (IMvigor210) (survival in high- vs low-expression groups) were read instead: all 5 genes (CD3G/CD8A/CTLA4/FAM3B/GNLY) consistently showed ""higher survival in the high-expression group"" in both TCGA and IMvigor210, so all 5 genes were assigned to the Y group of the IPS formula (HR<1, negative sign, protective); only the direction can be determined, no individual numerical coefficient can be given, coefficient=NR"
+Liu_2023_36978709,36978709,FAM3B,FAM3B,,NR,protective,Figure 3D/E (TCGA and IMvigor210 KM survival curves; only the direction can be determined),"The formula is an equal-weight IPS = scale(sum(expr, genes with HR>1) - sum(expr, genes with HR<1)); neither the main text nor the supplementary material gives values or an explicit statement of which genes belong to the HR>1 or HR<1 group. The per-gene KM curves in Fig 3D (TCGA) and 3E (IMvigor210) (survival in high- vs low-expression groups) were read instead: all 5 genes (CD3G/CD8A/CTLA4/FAM3B/GNLY) consistently showed ""higher survival in the high-expression group"" in both TCGA and IMvigor210, so all 5 genes were assigned to the Y group of the IPS formula (HR<1, negative sign, protective); only the direction can be determined, no individual numerical coefficient can be given, coefficient=NR"
+Liu_2023_36978709,36978709,GNLY,GNLY,,NR,protective,Figure 3D/E (TCGA and IMvigor210 KM survival curves; only the direction can be determined),"The formula is an equal-weight IPS = scale(sum(expr, genes with HR>1) - sum(expr, genes with HR<1)); neither the main text nor the supplementary material gives values or an explicit statement of which genes belong to the HR>1 or HR<1 group. The per-gene KM curves in Fig 3D (TCGA) and 3E (IMvigor210) (survival in high- vs low-expression groups) were read instead: all 5 genes (CD3G/CD8A/CTLA4/FAM3B/GNLY) consistently showed ""higher survival in the high-expression group"" in both TCGA and IMvigor210, so all 5 genes were assigned to the Y group of the IPS formula (HR<1, negative sign, protective); only the direction can be determined, no individual numerical coefficient can be given, coefficient=NR"
+Chen_2023_37063886,37063886,HLA-F,HLA-F,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,SIRPG,SIRPG,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,CTLA4,CTLA4,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,CEACAM21,CEACAM21,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,IRF1,IRF1,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,GAS1,GAS1,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,CSF2RA,CSF2RA,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,TNC,TNC,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,TNFAIP6,TNFAIP6,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,RGS2,RGS2,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,VIM,VIM,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,LRRC15,LRRC15,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,LOX,LOX,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Chen_2023_37063886,37063886,EFEMP1,EFEMP1,,NR,NR,"Figure 2B (read from the figure, gene names only; re-read at high resolution via tileshop)","The final 14-gene signature (StepCox[backward]+RSF, the combination with the best C-index among 101 machine-learning combinations) appears only in Fig 2B (Random Forest variable relative importance bar plot) and is not listed in text or tables in the main text or supplementary material; the originally downloaded image was not legible, so an image at about 2 times the resolution was obtained by deep zoom in PMC tileshop and the gene names were re-read. RSF (random survival forest) is a non-linear tree ensemble model without per-gene linear coefficients or directions, so coefficient and direction are both NR and only gene names can be provided"
+Shi_2023_37244876,37244876,LGALS1,LGALS1,,0.246,risk,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+Shi_2023_37244876,37244876,CTSS,CTSS,,-0.178,protective,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+Shi_2023_37244876,37244876,GZMA,GZMA,,-0.315,protective,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+Shi_2023_37244876,37244876,CDK2AP2,CDK2AP2,,-0.345,protective,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+Shi_2023_37244876,37244876,TALDO1,TALDO1,,0.411,risk,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+Shi_2023_37244876,37244876,ANXA1,ANXA1,,0.168,risk,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+Shi_2023_37244876,37244876,TSPO,TSPO,,-0.319,protective,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+Xu_2023_37301098,37301098,ANXA1,ANXA1,,0.36800,risk,text (Results 3.3 FIPS formula),
+Xu_2023_37301098,37301098,CLSTN2,CLSTN2,,0.21774,risk,text (Results 3.3 FIPS formula),
+Xu_2023_37301098,37301098,PLEKHG4B,PLEKHG4B,,0.22940,risk,text (Results 3.3 FIPS formula),
+Zhou_2023_37379131,37379131,ANXA1,ANXA1,BTG1,0.548,risk,"text (Results, BCRS formula)",
+Zhou_2023_37379131,37379131,ANXA1,ANXA1,MDK,0.294,risk,"text (Results, BCRS formula)",
+Zhou_2023_37379131,37379131,CALD1,CALD1,IL32,0.645,risk,"text (Results, BCRS formula)",
+Zhou_2023_37379131,37379131,EMP1,EMP1,ARPC5,0.461,risk,"text (Results, BCRS formula)",
+Zhou_2023_37379131,37379131,ABRACL,ABRACL,PSMD2,-0.334,protective,"text (Results, BCRS formula)",
+Jiang_2023_37423913,37423913,TGFB1I1,TGFB1I1,,0.0068,risk,text,"MSR Score formula, Results 'Construction of MSR-related signature and functional analyses' p.9-10 (PDF): MSR Score = 0.0068*(TGFB1I1) - 0.00023*(ID1) + 0.00092*(AKR1B1); TGFB1I1 higher protein expression in stage III-IV vs I-II by IHC (Fig 8A-B), consistent with risk direction"
+Jiang_2023_37423913,37423913,ID1,ID1,,-0.00023,protective,text,"Same formula as TGFB1I1 row; ID1 lower protein expression in stage III-IV (advanced) BCa by IHC (Fig 8A-B), consistent with protective direction"
+Jiang_2023_37423913,37423913,AKR1B1,AKR1B1,,0.00092,risk,text,"Same formula as TGFB1I1 row; AKR1B1 higher protein expression in stage III-IV vs I-II by IHC (Fig 8A-B), consistent with risk direction"
+Lin_2023_37578544,37578544,APOL6,APOL6,,-0.130609631967094,protective,text,"Risk score formula, Results 'Development and validation of a novel CD8+ T cell-related prognostic model' p.1671-1672 (PDF, immediately following univariate Cox Table 1): Risk score = (-0.130609631967094)*APOL6 + (-0.129505990332011)*ETV7 + (-0.343916176876858)*SH2D2A + (-0.00307068560350745)*CIITA; univariate Cox HR=0.708 (95% CI 0.587-0.855, P=0.00032, Table 1), consistent with protective direction"
+Lin_2023_37578544,37578544,ETV7,ETV7,,-0.129505990332011,protective,text,"Same formula as APOL6 row; univariate Cox HR=0.751 (95% CI 0.641-0.879, P=0.00036, Table 1), consistent with protective direction"
+Lin_2023_37578544,37578544,SH2D2A,SH2D2A,,-0.343916176876858,protective,text,"Same formula as APOL6 row; univariate Cox HR=0.680 (95% CI 0.562-0.823, P=7.57E-05, Table 1), consistent with protective direction; SH2D2A functionally validated in vitro (overexpression attenuates BCa cell proliferation, migration, invasion)"
+Lin_2023_37578544,37578544,CIITA,CIITA,,-0.00307068560350745,protective,text,"Same formula as APOL6 row; univariate Cox HR=0.747 (95% CI 0.603-0.925, P=0.00738, Table 1), consistent with protective direction"
+Xiaoqin_2024_37740848,37740848,NR2F1-AS1,NR2F1-AS1,,NR,NR,Fig. 4A; Fig. 4C,"non-coding (lncRNA); Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,DEFB133,DEFB133,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,RBP7,RBP7,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,PDGFRA,PDGFRA,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,CGB3,CGB3,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,PDGFD,PDGFD,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,SCG2,SCG2,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,ADCYAP1R1,ADCYAP1R1,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,OPRL1,OPRL1,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,PGR,PGR,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,PSMD1,PSMD1,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,TANK,TANK,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,PRDX1,PRDX1,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,ADIPOR2,ADIPOR2,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,S100A8,S100A8,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,AHNAK,AHNAK,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Xiaoqin_2024_37740848,37740848,EGFR,EGFR,,NR,NR,Fig. 4A; Fig. 4C,"Coefficients shown only in Fig. 4A (LASSO coefficient path) / Fig. 4C (Cox model plot), not given numerically in main text or tables; per task instruction figures were not read, so coefficient/direction left NR"
+Zhou_2023_37954600,37954600,NAMPT,NAMPT,,NR,risk,Figure 2B,"coefficient magnitude only in Figure 2B (LASSO coefficient path plot), not given as text/table value; direction inferred from text statement that NAMPT expression increases as risk score increases (Results, Figure 2F description)"
+Zhou_2023_37954600,37954600,ACAT1,ACAT1,,NR,risk,Figure 2B,"coefficient magnitude only in Figure 2B (LASSO coefficient path plot), not given as text/table value; direction inferred from text statement that ACAT1 expression increases as risk score increases (Results, Figure 2F description)"
+Zhou_2023_37954600,37954600,IDO1,IDO1,,NR,protective,Figure 2B,"coefficient magnitude only in Figure 2B (LASSO coefficient path plot), not given as text/table value; direction inferred from text statement that IDO1 expression decreases as risk score increases (Results, Figure 2F description)"
+Shen_2023_37965307,37965307,C3orf62,C3orf62,,-0.099662222260127,protective,text,
+Shen_2023_37965307,37965307,DPYSL2,DPYSL2,,0.106039015724471,risk,text,
+Shen_2023_37965307,37965307,GZMA,GZMA,,-0.25538986534307,protective,text,
+Shen_2023_37965307,37965307,SERPINB3,SERPINB3,,0.085706581025753,risk,text,
+Shen_2023_37965307,37965307,RHCG,RHCG,,0.0782409611222662,risk,text,
+Shen_2023_37965307,37965307,PTPRR,PTPRR,,-0.081618821104433,protective,text,
+Shen_2023_37965307,37965307,STMN3,STMN3,,0.102457210158663,risk,text,
+Shen_2023_37965307,37965307,TMPRSS4,TMPRSS4,,-0.1019226467793,protective,text,
+Shen_2023_37965307,37965307,COMP,COMP,,0.0712031406107373,risk,text,
+Liu_2023_38073378,38073378,PSMC1,PSMC1,,0.793,risk,text (Results 3.2 formula),gene with largest coefficient; selected for in vitro functional validation (knockdown assays)
+Liu_2023_38073378,38073378,RAC3,RAC3,,0.514,risk,text (Results 3.2 formula),
+Liu_2023_38073378,38073378,ROBO2,ROBO2,,0.456,risk,text (Results 3.2 formula),
+Liu_2023_38073378,38073378,ITGB3,ITGB3,,0.397,risk,text (Results 3.2 formula),
+Wang_2024_38216619,38216619,TNFRSF12A,TNFRSF12A,,NR,risk,Figure 2F,"direction explicitly stated in Results/Fig.2D; final LASSO risk-score coefficient only shown in Figure 2F (not converted to text/table), so coefficient left NR per protocol; gene not found in Supplementary Table S4's list of 113 univariate-significant genes (possible extraction/table inconsistency in source PDF)"
+Wang_2024_38216619,38216619,NR1H3,NR1H3,,NR,protective,Figure 2F,"direction explicitly stated in Results/Fig.2D; final LASSO risk-score coefficient only shown in Figure 2F (not converted to text/table), so coefficient left NR per protocol; Supplementary Table S4 gives a UNIVARIATE Cox beta of -0.234 for this gene (pre-LASSO, not the final model weight used in the risk-score formula) for reference only"
+Wang_2024_38216619,38216619,ITIH4,ITIH4,,NR,protective,Figure 2F,"direction explicitly stated in Results/Fig.2D; final LASSO risk-score coefficient only shown in Figure 2F (not converted to text/table), so coefficient left NR per protocol; Supplementary Table S4 gives a UNIVARIATE Cox beta of -0.276 for this gene (pre-LASSO, not the final model weight used in the risk-score formula) for reference only"
+Wang_2024_38216619,38216619,IL1R1,IL1R1,,NR,risk,Figure 2F,"direction explicitly stated in Results/Fig.2D; final LASSO risk-score coefficient only shown in Figure 2F (not converted to text/table), so coefficient left NR per protocol; Supplementary Table S4 gives a UNIVARIATE Cox beta of 0.328 for this gene (pre-LASSO, not the final model weight used in the risk-score formula) for reference only"
+Wang_2024_38216619,38216619,ELN,ELN,,NR,risk,Figure 2F,"direction explicitly stated in Results/Fig.2D; final LASSO risk-score coefficient only shown in Figure 2F (not converted to text/table), so coefficient left NR per protocol; Supplementary Table S4 gives a UNIVARIATE Cox beta of 0.197 for this gene (pre-LASSO, not the final model weight used in the risk-score formula) for reference only"
+Wang_2024_38216619,38216619,CYP26B1,CYP26B1,,NR,risk,Figure 2F,"direction explicitly stated in Results/Fig.2D; final LASSO risk-score coefficient only shown in Figure 2F (not converted to text/table), so coefficient left NR per protocol; Supplementary Table S4 gives a UNIVARIATE Cox beta of 0.197 for this gene (pre-LASSO, not the final model weight used in the risk-score formula) for reference only"
+Yin_2023_38229504,38229504,GPR171,GPR171,,-0.3654,protective,text,LASSO Cox coefficient from risk-score formula in Results (main text)
+Yin_2023_38229504,38229504,HOXB3,HOXB3,,-0.2885,protective,text,"LASSO Cox coefficient from risk-score formula in Results (main text); original text gives identical coefficient -0.2885 for both HOXB3 and HOXB5, possibly a typographical duplication error in the source paper - transcribed verbatim"
+Yin_2023_38229504,38229504,HOXB5,HOXB5,,-0.2885,protective,text,"LASSO Cox coefficient from risk-score formula in Results (main text); original text gives identical coefficient -0.2885 for both HOXB3 and HOXB5, possibly a typographical duplication error in the source paper - transcribed verbatim"
+Yin_2023_38229504,38229504,HOXB6,HOXB6,,0.3087,risk,text,LASSO Cox coefficient from risk-score formula in Results (main text)
+Yan_2024_38789872,38789872,ME1,ME1,,0.01229,risk,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Yan_2024_38789872,38789872,DCXR,DCXR,,0.00553,risk,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Yan_2024_38789872,38789872,SRPX,SRPX,,0.00566,risk,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Yan_2024_38789872,38789872,CALML3,CALML3,,0.01490,risk,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Yan_2024_38789872,38789872,EMP1,EMP1,,0.00086,risk,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Yan_2024_38789872,38789872,CASP1,CASP1,,-0.01667,protective,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Yan_2024_38789872,38789872,SETMAR,SETMAR,,-0.02404,protective,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Yan_2024_38789872,38789872,DOK7,DOK7,,-0.07671,protective,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Yan_2024_38789872,38789872,VPS18,VPS18,,0.02321,risk,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Yan_2024_38789872,38789872,SLC29A2,SLC29A2,,0.02329,risk,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Yan_2024_38789872,38789872,NBR2,NBR2,,-0.04907,protective,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Yan_2024_38789872,38789872,PAPPA,PAPPA,,0.05954,risk,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Yan_2024_38789872,38789872,PAQR6,PAQR6,,-0.02077,protective,text,"Risk score formula, Results 'Generation and verification of the T cell proliferation-related signature' p.3450-3451 (PDF): Risk score = (0.01229)*ExprME1 + (0.00553)*ExprDCXR + (0.00566)*ExprSRPX + (0.01490)*ExprCALML3 + (0.00086)*ExprEMP1 + (-0.01667)*ExprCASP1 + (-0.02404)*ExprSETMAR + (-0.07671)*ExprDOK7 + (0.02321)*ExprVPS18 + (0.02329)*ExprSLC29A2 + (-0.04907)*ExprNBR2 + (0.05954)*ExprPAPPA + (-0.02077)*ExprPAQR6"
+Zhou_2024_38848880,38848880,CD52|TUBB6,CD52,TUBB6,-0.461,protective,text,"BEXRS formula, Results 'Establishment of BEXRS' p.5 of PDF: BEXRS = -0.461*(CD52|TUBB6) + 0.381*(TGFBI|TINAGL1) - 0.239*(UBE2L6|CAV1) + 0.340*(TGFBI|IL32). Gene-pair value = 1 if expression of the first-listed gene > the second-listed gene, else 0 (cyclic gene-pairing strategy, Methods 2.5). The pypdf-generated fulltext_pdf_txt dropped the minus-sign glyph for the CD52|TUBB6 and UBE2L6|CAV1 terms (rendered as blank space/no visible sign); re-extraction of the original PDF with PyMuPDF confirms both are negative."
+Zhou_2024_38848880,38848880,TGFBI|TINAGL1,TGFBI,TINAGL1,0.381,risk,text,"BEXRS formula, Results 'Establishment of BEXRS' p.5 of PDF: BEXRS = -0.461*(CD52|TUBB6) + 0.381*(TGFBI|TINAGL1) - 0.239*(UBE2L6|CAV1) + 0.340*(TGFBI|IL32). Gene-pair value = 1 if expression of the first-listed gene > the second-listed gene, else 0 (cyclic gene-pairing strategy, Methods 2.5). The pypdf-generated fulltext_pdf_txt dropped the minus-sign glyph for the CD52|TUBB6 and UBE2L6|CAV1 terms (rendered as blank space/no visible sign); re-extraction of the original PDF with PyMuPDF confirms both are negative."
+Zhou_2024_38848880,38848880,UBE2L6|CAV1,UBE2L6,CAV1,-0.239,protective,text,"BEXRS formula, Results 'Establishment of BEXRS' p.5 of PDF: BEXRS = -0.461*(CD52|TUBB6) + 0.381*(TGFBI|TINAGL1) - 0.239*(UBE2L6|CAV1) + 0.340*(TGFBI|IL32). Gene-pair value = 1 if expression of the first-listed gene > the second-listed gene, else 0 (cyclic gene-pairing strategy, Methods 2.5). The pypdf-generated fulltext_pdf_txt dropped the minus-sign glyph for the CD52|TUBB6 and UBE2L6|CAV1 terms (rendered as blank space/no visible sign); re-extraction of the original PDF with PyMuPDF confirms both are negative."
+Zhou_2024_38848880,38848880,TGFBI|IL32,TGFBI,IL32,0.340,risk,text,"BEXRS formula, Results 'Establishment of BEXRS' p.5 of PDF: BEXRS = -0.461*(CD52|TUBB6) + 0.381*(TGFBI|TINAGL1) - 0.239*(UBE2L6|CAV1) + 0.340*(TGFBI|IL32). Gene-pair value = 1 if expression of the first-listed gene > the second-listed gene, else 0 (cyclic gene-pairing strategy, Methods 2.5). The pypdf-generated fulltext_pdf_txt dropped the minus-sign glyph for the CD52|TUBB6 and UBE2L6|CAV1 terms (rendered as blank space/no visible sign); re-extraction of the original PDF with PyMuPDF confirms both are negative."
+Wu_2024_38910160,38910160,FABP6,FABP6,,-0.09,protective,Figure 6H (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"One of the 9 genes in the multivariable Cox model; coefficient read from the Fig 6H bar plot (re-read at high resolution, pixel positions converted to values on the Coef axis), estimated to the second decimal place"
+Wu_2024_38910160,38910160,ITK,ITK,,-0.41,protective,Figure 6H (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"One of the 9 genes in the multivariable Cox model; coefficient read from the Fig 6H bar plot (re-read at high resolution, pixel positions converted to values on the Coef axis), estimated to the second decimal place"
+Wu_2024_38910160,38910160,PDGFRA,PDGFRA,,0.19,risk,Figure 6H (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"One of the 9 genes in the multivariable Cox model; coefficient read from the Fig 6H bar plot (re-read at high resolution, pixel positions converted to values on the Coef axis), estimated to the second decimal place"
+Wu_2024_38910160,38910160,NFATC,NFATC1,,0.51,risk,Figure 6H (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"One of the 9 genes in the multivariable Cox model; coefficient read from the Fig 6H bar plot (re-read at high resolution, pixel positions converted to values on the Coef axis), estimated to the second decimal place"
+Wu_2024_38910160,38910160,CTSE,CTSE,,-0.10,protective,Figure 6H (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"One of the 9 genes in the multivariable Cox model; coefficient read from the Fig 6H bar plot (re-read at high resolution, pixel positions converted to values on the Coef axis), estimated to the second decimal place"
+Wu_2024_38910160,38910160,GNLY,GNLY,,-0.22,protective,Figure 6H (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"One of the 9 genes in the multivariable Cox model; one of 4 genes missed in the original extraction; coefficient read from the Fig 6H bar plot (re-read at high resolution, pixel positions converted to values on the Coef axis), estimated to the second decimal place"
+Wu_2024_38910160,38910160,HLA-G,HLA-G,,-0.17,protective,Figure 6H (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"One of the 9 genes in the multivariable Cox model; one of 4 genes missed in the original extraction; coefficient read from the Fig 6H bar plot (re-read at high resolution, pixel positions converted to values on the Coef axis), estimated to the second decimal place"
+Wu_2024_38910160,38910160,PI3,PI3,,0.09,risk,Figure 6H (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"One of the 9 genes in the multivariable Cox model; one of 4 genes missed in the original extraction; coefficient read from the Fig 6H bar plot (re-read at high resolution, pixel positions converted to values on the Coef axis), estimated to the second decimal place"
+Wu_2024_38910160,38910160,CGB5,CGB5,,0.21,risk,Figure 6H (read from the figure; re-read at high resolution via tileshop; estimated by pixel measurement),"One of the 9 genes in the multivariable Cox model; one of 4 genes missed in the original extraction; coefficient read from the Fig 6H bar plot (re-read at high resolution, pixel positions converted to values on the Coef axis), estimated to the second decimal place"
+Chen_2024_39160525,39160525,TNFAIP6,TNFAIP6,,0.113,risk,Table 1,
+Chen_2024_39160525,39160525,CPVL,CPVL,,0.097,risk,Table 1,
+Chen_2024_39160525,39160525,CD3D,CD3D,,-0.278,protective,Table 1,
+Chen_2024_39160525,39160525,SLFN11,SLFN11,,0.11,risk,Table 1,
+Chen_2024_39160525,39160525,GBP4,GBP4,,-0.11,protective,Table 1,
+Chen_2024_39160525,39160525,PLEKHA6,PLEKHA6,,-0.166,protective,Table 1,
+Chen_2024_39160525,39160525,KRT23,KRT23,,0.063,risk,Table 1,
+Chen_2024_39160525,39160525,PPP1R3C,PPP1R3C,,-0.106,protective,Table 1,
+Chen_2024_39160525,39160525,SPRR3,SPRR3,,0.058,risk,Table 1,
+Zhou_2024_39430822,39430822,N_GSE1460_CD4_THYMOCYTE_VS_THYMIC_STROMAL_CELL_DN,NR,,9.4789547,risk,Table S3 (supplementary PDF),"This is a GSVA gene-set score, not a single gene; gene_symbol left as NR; it is actually an MSigDB C7/HALLMARK gene set name"
+Zhou_2024_39430822,39430822,N_GSE26488_WT_VS_HDAC7_DELTAP_TG_OT2_THYMOCYTE_WITH_PEPTIDE_INJECTION_DN,NR,,4.7435145,risk,Table S3 (supplementary PDF),"This is a GSVA gene-set score, not a single gene; gene_symbol left as NR; it is actually an MSigDB C7/HALLMARK gene set name"
+Zhou_2024_39430822,39430822,N_HALLMARK_APICAL_JUNCTION,NR,,-0.56884,protective,Table S3 (supplementary PDF),"This is a GSVA gene-set score, not a single gene; gene_symbol left as NR; it is actually an MSigDB C7/HALLMARK gene set name"
+Zhou_2024_39430822,39430822,N_GSE1432_6H_VS_24H_IFNG_MICROGLIA_UP,NR,,-5.037914,protective,Table S3 (supplementary PDF),"This is a GSVA gene-set score, not a single gene; gene_symbol left as NR; it is actually an MSigDB C7/HALLMARK gene set name"
+Zhou_2024_39430822,39430822,N_GSE43955_1H_VS_42H_ACT_CD4_TCELL_WITH_TGFB_IL6_DN,NR,,-2.133411,protective,Table S3 (supplementary PDF),"This is a GSVA gene-set score, not a single gene; gene_symbol left as NR; it is actually an MSigDB C7/HALLMARK gene set name"
+Zhou_2024_39430822,39430822,N_HALLMARK_HYPOXIA,NR,,-1.829146,protective,Table S3 (supplementary PDF),"This is a GSVA gene-set score, not a single gene; gene_symbol left as NR; it is actually an MSigDB C7/HALLMARK gene set name"
+Zhou_2024_39430822,39430822,T_GSE25088_WT_VS_STAT6_KO_MACROPHAGE_DN,NR,,3.0210103,risk,Table S3 (supplementary PDF),"This is a GSVA gene-set score, not a single gene; gene_symbol left as NR; it is actually an MSigDB C7/HALLMARK gene set name"
+Guo_2024_39816541,39816541,CXCL12,CXCL12,,-0.4595,protective,text,
+Guo_2024_39816541,39816541,LCN1,LCN1,,1.5529,risk,text,
+Guo_2024_39816541,39816541,FGF10,FGF10,,-2.6484,protective,text,
+Guo_2024_39816541,39816541,SEMA6D,SEMA6D,,0.8514,risk,text,
+Guo_2024_39816541,39816541,CORT,CORT,,-0.8561,protective,text,
+Guo_2024_39816541,39816541,NTF3,NTF3,,-1.4912,protective,text,
+Guo_2024_39816541,39816541,PGR,PGR,,0.7531,risk,text,
+Guo_2024_39816541,39816541,PTGER3,PTGER3,,0.588,risk,text,
+Guo_2024_39816541,39816541,USP2,USP2,,0.5979,risk,text,
+Guo_2024_39816541,39816541,JAM3,JAM3,,0.4599,risk,text,
+Guo_2024_39816541,39816541,C7,C7,,0.4272,risk,text,
+Guo_2025_40057601,40057601,ACKR3,ACKR3,,0.28286,risk,text,
+Guo_2025_40057601,40057601,MMP9,MMP9,,0.15249,risk,text,
+Guo_2025_40057601,40057601,PDGFD,PDGFD,,0.25586,risk,text,
+Guo_2025_40057601,40057601,PSMB8,PSMB8,,-0.3538,protective,text,
+Guo_2025_40057601,40057601,PTPN6,PTPN6,,-0.3424,protective,text,
+Guo_2025_40057601,40057601,SDC2,SDC2,,-0.20622,protective,text,
+Guo_2025_40057601,40057601,SRC,SRC,,-0.28076,protective,text,
+Guo_2025_40057601,40057601,TNFRSF12A,TNFRSF12A,,0.15415,risk,text,
+Luo_2025_40249571,40249571,PIK3R5,PIK3R5,,-0.0136,protective,text,
+Luo_2025_40249571,40249571,ROBO1,ROBO1,,0.1318,risk,text,
+Luo_2025_40249571,40249571,IL1RAP,IL1RAP,,0.0073,risk,text,
+Luo_2025_40249571,40249571,LTB4R,LTB4R,,0.0814,risk,text,
+Luo_2025_40249571,40249571,RSAD2,RSAD2,,0.1807,risk,text,
+Luo_2025_40249571,40249571,NLRX1,NLRX1,,0.1567,risk,text,
+Luo_2025_40249571,40249571,RBP4,RBP4,,0.1638,risk,text,
+Luo_2025_40249571,40249571,MASP1,MASP1,,0.1452,risk,text,
+Luo_2025_40249571,40249571,APOBEC3F,APOBEC3F,,-0.0666,protective,text,
+Luo_2025_40249571,40249571,SRC,SRC,,-0.0009,protective,text,
+Luo_2025_40249571,40249571,ACO1,ACO1,,0.0063,risk,text,
+Luo_2025_40249571,40249571,LBP,LBP,,0.142,risk,text,
+Luo_2025_40249571,40249571,CALCRL,CALCRL,,-0.0355,protective,text,
+Luo_2025_40249571,40249571,CBLC,CBLC,,-0.0994,protective,text,
+Luo_2025_40249571,40249571,CD22,CD22,,0.1323,risk,text,
+Luo_2025_40249571,40249571,BID,BID,,-0.03,protective,text,
+Luo_2025_40249571,40249571,LTBP4,LTBP4,,0.0204,risk,text,
+Luo_2025_40249571,40249571,VIM,VIM,,0.0741,risk,text,
+Luo_2025_40249571,40249571,FGF13,FGF13,,0.0633,risk,text,
+Luo_2025_40249571,40249571,HFG,HGF,,0.0549,risk,text,"reported as 'HFG' in formula (likely typo); text elsewhere and gene list refer to HGF, which is described as the top-contributing gene validated by knockdown experiments"
+Guan_2025_40662745,40662745,ACTN1,ACTN1,,NR,NR,NR,Only gene explicitly named in abstract (functionally validated via qRT-PCR/transwell/wound-healing/colony-formation/EDU assays); abstract states 'Six key MCDGs linked to prognosis were identified' but does not name the other 5; no full text available
+Huang_2026_41337795,41337795,IFNB1,IFNB1,,-1.102,protective,text,"Risk score formula, Results 'Construction of natural killer cell-related gene signature' section 3.2, p.3 of PDF: risk score = (-1.102*IFNB1) + (-0.900*KLRK1) + (-0.587*CLEC12B) + (-1.737*IL21) + (0.277*WIPF1) + (0.222*RAC3) + (0.319*MAP2K1) + (0.330*NFATC2). The pypdf-generated fulltext_pdf_txt rendered the minus sign of the first four terms as a blank space (e.g. '(   1.102 * IFNB1)'); re-extraction of the original PDF with PyMuPDF confirms all four are negative. Cross-validated against text: 'IFNB1, KLRK1, CLEC12B and IL21 were lowly expressed in the high-risk group, while WIPF1, RAC3, MAP2K1 and NFATC2 were highly expressed in the high-risk group' and univariate HRs (KLRK1 HR=0.56 [0.41-0.75] P<0.001 protective; MAP2K1 HR=1.40 [1.04-1.88] P=0.025 risk; RAC3 HR=1.36 [1.01-1.82] P=0.041 risk; Fig 4G-I)"
+Huang_2026_41337795,41337795,KLRK1,KLRK1,,-0.900,protective,text,"Risk score formula, Results 'Construction of natural killer cell-related gene signature' section 3.2, p.3 of PDF: risk score = (-1.102*IFNB1) + (-0.900*KLRK1) + (-0.587*CLEC12B) + (-1.737*IL21) + (0.277*WIPF1) + (0.222*RAC3) + (0.319*MAP2K1) + (0.330*NFATC2). The pypdf-generated fulltext_pdf_txt rendered the minus sign of the first four terms as a blank space (e.g. '(   1.102 * IFNB1)'); re-extraction of the original PDF with PyMuPDF confirms all four are negative. Cross-validated against text: 'IFNB1, KLRK1, CLEC12B and IL21 were lowly expressed in the high-risk group, while WIPF1, RAC3, MAP2K1 and NFATC2 were highly expressed in the high-risk group' and univariate HRs (KLRK1 HR=0.56 [0.41-0.75] P<0.001 protective; MAP2K1 HR=1.40 [1.04-1.88] P=0.025 risk; RAC3 HR=1.36 [1.01-1.82] P=0.041 risk; Fig 4G-I)"
+Huang_2026_41337795,41337795,CLEC12B,CLEC12B,,-0.587,protective,text,"Risk score formula, Results 'Construction of natural killer cell-related gene signature' section 3.2, p.3 of PDF: risk score = (-1.102*IFNB1) + (-0.900*KLRK1) + (-0.587*CLEC12B) + (-1.737*IL21) + (0.277*WIPF1) + (0.222*RAC3) + (0.319*MAP2K1) + (0.330*NFATC2). The pypdf-generated fulltext_pdf_txt rendered the minus sign of the first four terms as a blank space (e.g. '(   1.102 * IFNB1)'); re-extraction of the original PDF with PyMuPDF confirms all four are negative. Cross-validated against text: 'IFNB1, KLRK1, CLEC12B and IL21 were lowly expressed in the high-risk group, while WIPF1, RAC3, MAP2K1 and NFATC2 were highly expressed in the high-risk group' and univariate HRs (KLRK1 HR=0.56 [0.41-0.75] P<0.001 protective; MAP2K1 HR=1.40 [1.04-1.88] P=0.025 risk; RAC3 HR=1.36 [1.01-1.82] P=0.041 risk; Fig 4G-I)"
+Huang_2026_41337795,41337795,IL21,IL21,,-1.737,protective,text,"Risk score formula, Results 'Construction of natural killer cell-related gene signature' section 3.2, p.3 of PDF: risk score = (-1.102*IFNB1) + (-0.900*KLRK1) + (-0.587*CLEC12B) + (-1.737*IL21) + (0.277*WIPF1) + (0.222*RAC3) + (0.319*MAP2K1) + (0.330*NFATC2). The pypdf-generated fulltext_pdf_txt rendered the minus sign of the first four terms as a blank space (e.g. '(   1.102 * IFNB1)'); re-extraction of the original PDF with PyMuPDF confirms all four are negative. Cross-validated against text: 'IFNB1, KLRK1, CLEC12B and IL21 were lowly expressed in the high-risk group, while WIPF1, RAC3, MAP2K1 and NFATC2 were highly expressed in the high-risk group' and univariate HRs (KLRK1 HR=0.56 [0.41-0.75] P<0.001 protective; MAP2K1 HR=1.40 [1.04-1.88] P=0.025 risk; RAC3 HR=1.36 [1.01-1.82] P=0.041 risk; Fig 4G-I)"
+Huang_2026_41337795,41337795,WIPF1,WIPF1,,0.277,risk,text,"Risk score formula, Results 'Construction of natural killer cell-related gene signature' section 3.2, p.3 of PDF: risk score = (-1.102*IFNB1) + (-0.900*KLRK1) + (-0.587*CLEC12B) + (-1.737*IL21) + (0.277*WIPF1) + (0.222*RAC3) + (0.319*MAP2K1) + (0.330*NFATC2). The pypdf-generated fulltext_pdf_txt rendered the minus sign of the first four terms as a blank space (e.g. '(   1.102 * IFNB1)'); re-extraction of the original PDF with PyMuPDF confirms all four are negative. Cross-validated against text: 'IFNB1, KLRK1, CLEC12B and IL21 were lowly expressed in the high-risk group, while WIPF1, RAC3, MAP2K1 and NFATC2 were highly expressed in the high-risk group' and univariate HRs (KLRK1 HR=0.56 [0.41-0.75] P<0.001 protective; MAP2K1 HR=1.40 [1.04-1.88] P=0.025 risk; RAC3 HR=1.36 [1.01-1.82] P=0.041 risk; Fig 4G-I)"
+Huang_2026_41337795,41337795,RAC3,RAC3,,0.222,risk,text,"Risk score formula, Results 'Construction of natural killer cell-related gene signature' section 3.2, p.3 of PDF: risk score = (-1.102*IFNB1) + (-0.900*KLRK1) + (-0.587*CLEC12B) + (-1.737*IL21) + (0.277*WIPF1) + (0.222*RAC3) + (0.319*MAP2K1) + (0.330*NFATC2). The pypdf-generated fulltext_pdf_txt rendered the minus sign of the first four terms as a blank space (e.g. '(   1.102 * IFNB1)'); re-extraction of the original PDF with PyMuPDF confirms all four are negative. Cross-validated against text: 'IFNB1, KLRK1, CLEC12B and IL21 were lowly expressed in the high-risk group, while WIPF1, RAC3, MAP2K1 and NFATC2 were highly expressed in the high-risk group' and univariate HRs (KLRK1 HR=0.56 [0.41-0.75] P<0.001 protective; MAP2K1 HR=1.40 [1.04-1.88] P=0.025 risk; RAC3 HR=1.36 [1.01-1.82] P=0.041 risk; Fig 4G-I)"
+Huang_2026_41337795,41337795,MAP2K1,MAP2K1,,0.319,risk,text,"Risk score formula, Results 'Construction of natural killer cell-related gene signature' section 3.2, p.3 of PDF: risk score = (-1.102*IFNB1) + (-0.900*KLRK1) + (-0.587*CLEC12B) + (-1.737*IL21) + (0.277*WIPF1) + (0.222*RAC3) + (0.319*MAP2K1) + (0.330*NFATC2). The pypdf-generated fulltext_pdf_txt rendered the minus sign of the first four terms as a blank space (e.g. '(   1.102 * IFNB1)'); re-extraction of the original PDF with PyMuPDF confirms all four are negative. Cross-validated against text: 'IFNB1, KLRK1, CLEC12B and IL21 were lowly expressed in the high-risk group, while WIPF1, RAC3, MAP2K1 and NFATC2 were highly expressed in the high-risk group' and univariate HRs (KLRK1 HR=0.56 [0.41-0.75] P<0.001 protective; MAP2K1 HR=1.40 [1.04-1.88] P=0.025 risk; RAC3 HR=1.36 [1.01-1.82] P=0.041 risk; Fig 4G-I)"
+Huang_2026_41337795,41337795,NFATC2,NFATC2,,0.330,risk,text,"Risk score formula, Results 'Construction of natural killer cell-related gene signature' section 3.2, p.3 of PDF: risk score = (-1.102*IFNB1) + (-0.900*KLRK1) + (-0.587*CLEC12B) + (-1.737*IL21) + (0.277*WIPF1) + (0.222*RAC3) + (0.319*MAP2K1) + (0.330*NFATC2). The pypdf-generated fulltext_pdf_txt rendered the minus sign of the first four terms as a blank space (e.g. '(   1.102 * IFNB1)'); re-extraction of the original PDF with PyMuPDF confirms all four are negative. Cross-validated against text: 'IFNB1, KLRK1, CLEC12B and IL21 were lowly expressed in the high-risk group, while WIPF1, RAC3, MAP2K1 and NFATC2 were highly expressed in the high-risk group' and univariate HRs (KLRK1 HR=0.56 [0.41-0.75] P<0.001 protective; MAP2K1 HR=1.40 [1.04-1.88] P=0.025 risk; RAC3 HR=1.36 [1.01-1.82] P=0.041 risk; Fig 4G-I)"

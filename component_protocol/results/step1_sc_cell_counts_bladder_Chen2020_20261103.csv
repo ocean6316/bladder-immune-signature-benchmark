@@ -1,0 +1,14 @@
+"dataset","level","label","n_cells"
+"bladder_Chen2020","class","endothelial",7245
+"bladder_Chen2020","class","lymphoid",3936
+"bladder_Chen2020","class","myeloid",2398
+"bladder_Chen2020","class","stromal",7292
+"bladder_Chen2020","class","tumor_epithelial",31850
+"bladder_Chen2020","fine","B cell",2235
+"bladder_Chen2020","fine","Endothelial",7245
+"bladder_Chen2020","fine","Epithelial",31850
+"bladder_Chen2020","fine","iCAF",3662
+"bladder_Chen2020","fine","Mast cell",170
+"bladder_Chen2020","fine","mCAF",3630
+"bladder_Chen2020","fine","Myeloids",2228
+"bladder_Chen2020","fine","T cell",1701

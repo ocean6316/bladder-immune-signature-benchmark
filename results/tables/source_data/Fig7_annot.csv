@@ -1,0 +1,5 @@
+facet_label,n_pairs,n_signatures,median_diff,prop_reeval_lower,printed
+A. Same cohort: TCGA training,95,33,0.0595966457212693,0.926315789473684,"pairs 95, signatures 33; median (reported - re-evaluated) 0.060; re-evaluated lower 93%"
+A. Same cohort: original validation cohort,66,17,0.0470027693518702,0.787878787878788,"pairs 66, signatures 17; median (reported - re-evaluated) 0.047; re-evaluated lower 79%"
+B. New cohort vs reported training value,229,30,0.154886197803306,0.895196506550218,"pairs 229, signatures 30; median (reported - re-evaluated) 0.155; re-evaluated lower 90%"
+B. New cohort vs reported external median,109,15,0.0928646806324667,0.853211009174312,"pairs 109, signatures 15; median (reported - re-evaluated) 0.093; re-evaluated lower 85%"

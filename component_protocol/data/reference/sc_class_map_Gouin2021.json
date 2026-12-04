@@ -1,0 +1,18 @@
+{
+  "dataset": "bladder_Gouin2021",
+  "source": "GEO GSE169379 / Gouin KH 2021 Nat Commun, PMID 34385456; snRNA-seq of MIBC",
+  "file": "data/raw/bladder_Gouin2021/GSE169379_MIBC_snSeq.h5ad",
+  "use_raw": false,
+  "gene_name_col": "__index__",
+  "cell_filters": {},
+  "author_class_col": "celltype",
+  "class_map": {
+    "Lymphocyte": "lymphoid",
+    "Myeloid": "myeloid",
+    "Fibroblast": "stromal",
+    "Endothelial": "endothelial",
+    "Epithelial": "tumor_epithelial"
+  },
+  "fine_col": "subtype",
+  "note": "MIBC 檔全部為腫瘤樣本（hash 解多工後），X 為原始 UMI 計數（整數），無 raw 層；基因名在 var index。單核 RNA-seq，免疫細胞比例低，作為膀胱的確認資料集。"
+}

@@ -1,0 +1,8 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+35725413,STAT3,STAT3,,0.30218322,risk,text,
+35725413,TGFB1,TGFB1,,0.16910315,risk,text,
+35725413,CTSG,CTSG,,0.05205169,risk,text,原文內文稱 Cathepsin G，Table 2 用 CTSG
+35725413,NFKB1,NFKB1,,-0.34611795,protective,text,原文內文稱 NF-κB1，Table 2 用 NFKB1
+35725413,SNRPD2,SNRPD2,,-0.15818733,protective,text,
+35725413,PD-1,PDCD1,,-0.09569928,protective,text,原文寫 PD-1，Table 2 用 PDCD1；HGNC 現行符號為 PDCD1
+35725413,TAP1,TAP1,,-0.01611763,protective,text,

@@ -1,0 +1,2 @@
+cancer,n_signatures,median_genes,median_prop_assigned,n_prop_assigned_ge_0.3,n_two_or_more_classes,n_lymph_myeloid,n_lymph_stromal,n_with_proliferation_ge2
+bladder,63,7,0,1,0,0,0,0

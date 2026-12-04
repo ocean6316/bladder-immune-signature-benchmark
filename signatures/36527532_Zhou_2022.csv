@@ -1,0 +1,3 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+36527532,GNG11,GNG11,,0.211,risk,text,"BCSRS formula, Results 'BCSRS construction' p.7 (PDF): BCSRS = 0.211*EXP(GNG11) - 0.097*EXP(ID1); GNG11 high expression associated with poor prognosis (Discussion p.12; also IHC/RT-qPCR local cohort Fig 6A,C)"
+36527532,ID1,ID1,,-0.097,protective,text,"Same formula as GNG11 row; ID1 low expression associated with poor prognosis (Discussion p.12; IHC/RT-qPCR local cohort Fig 6B,D)"

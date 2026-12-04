@@ -1,0 +1,8 @@
+signature_id,n_cohorts_eval,n_genes,median_abs_r_best_ref,most_frequent_best_ref
+Wang_2020_32841548,7,2,0.277607529156555,r_ref_stromal
+Zhang_2021_33937319,7,16,0.32597440760826,r_ref_proliferation
+Fu_2021_34266411,7,5,0.217419939196814,r_ref_myeloid
+Zheng_2021_34899849,7,3,0.354776008885598,r_ref_proliferation
+Yan_2024_38789872,7,3,0.412461361934374,r_ref_proliferation
+Wu_2024_38910160,7,3,0.292395409929744,r_ref_proliferation
+Chen_2024_39160525,7,4,0.420709184235214,r_ref_proliferation

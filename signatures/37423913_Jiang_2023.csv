@@ -1,0 +1,4 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+37423913,TGFB1I1,TGFB1I1,,0.0068,risk,text,"MSR Score formula, Results 'Construction of MSR-related signature and functional analyses' p.9-10 (PDF): MSR Score = 0.0068*(TGFB1I1) - 0.00023*(ID1) + 0.00092*(AKR1B1); TGFB1I1 higher protein expression in stage III-IV vs I-II by IHC (Fig 8A-B), consistent with risk direction"
+37423913,ID1,ID1,,-0.00023,protective,text,"Same formula as TGFB1I1 row; ID1 lower protein expression in stage III-IV (advanced) BCa by IHC (Fig 8A-B), consistent with protective direction"
+37423913,AKR1B1,AKR1B1,,0.00092,risk,text,"Same formula as TGFB1I1 row; AKR1B1 higher protein expression in stage III-IV vs I-II by IHC (Fig 8A-B), consistent with risk direction"

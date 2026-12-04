@@ -1,0 +1,10 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+33747201,CXCL13,CXCL13,,-0.128,protective,text,
+33747201,PNOC,PNOC,,-0.129,protective,text,正文公式以全名'prepronociceptin'書寫，符號PNOC見Figure 7圖說
+33747201,MAPT,MAPT,,0.248,risk,text,
+33747201,MICB,MICB,,-0.268,protective,text,正文公式寫'major histocompatibility class (MHC) I polypeptide-related sequence B (MICB)'
+33747201,PTGER3,PTGER3,,0.192,risk,text,
+33747201,IL20RA,IL20RA,,-0.186,protective,text,
+33747201,EREG,EREG,,0.0734,risk,text,正文公式以全名'proepiregulin'書寫，符號EREG見Figure 7圖說
+33747201,EGR1,EGR1,,0.162,risk,text,正文公式寫'early growth response protein 1 (EGR1)'
+33747201,FOSL1,FOSL1,,0.213,risk,text,

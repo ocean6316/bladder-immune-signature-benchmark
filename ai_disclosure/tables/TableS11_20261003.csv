@@ -1,0 +1,21 @@
+Version,Comparison,Pairs,Signatures,Median reported,Median re-evaluated,Median difference,Re-evaluated lower
+Main,A: TCGA training,95,33,0.733,0.655,0.060,93%
+Main,A: original validation cohort,66,17,0.694,0.639,0.047,79%
+Main,B: new cohort vs reported external median,109,15,0.650,0.559,0.093,85%
+Main,B: new cohort vs reported training,229,30,0.733,0.569,0.155,90%
+Excluding fidelity-flagged,A: TCGA training,64,21,0.716,0.661,0.035,89%
+Excluding fidelity-flagged,A: original validation cohort,40,11,0.700,0.648,0.034,85%
+Excluding fidelity-flagged,B: new cohort vs reported external median,76,10,0.646,0.564,0.091,87%
+Excluding fidelity-flagged,B: new cohort vs reported training,154,19,0.714,0.578,0.109,88%
+Fidelity-flagged only,A: TCGA training,31,12,0.792,0.644,0.152,100%
+Fidelity-flagged only,A: original validation cohort,26,6,0.670,0.620,0.064,69%
+Fidelity-flagged only,B: new cohort vs reported external median,33,5,0.657,0.543,0.102,82%
+Fidelity-flagged only,B: new cohort vs reported training,75,11,0.792,0.527,0.247,93%
+Centring-only scoring,A: TCGA training,95,33,0.733,0.656,0.059,94%
+Centring-only scoring,A: original validation cohort,66,17,0.694,0.662,0.020,67%
+Centring-only scoring,B: new cohort vs reported external median,109,15,0.650,0.556,0.094,81%
+Centring-only scoring,B: new cohort vs reported training,229,30,0.733,0.566,0.156,90%
+Including nomogram values,A: TCGA training,95,33,0.733,0.655,0.060,93%
+Including nomogram values,A: original validation cohort,66,17,0.694,0.639,0.047,79%
+Including nomogram values,B: new cohort vs reported external median,121,15,0.657,0.553,0.099,87%
+Including nomogram values,B: new cohort vs reported training,229,30,0.733,0.569,0.155,90%

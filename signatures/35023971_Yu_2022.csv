@@ -1,0 +1,7 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+35023971,SLFN11,SLFN11,,0.26,risk,Figure 8A (圖上讀值，高解析度tileshop重讀，像素量測估值),係數為Fig 8A(LASSO coefficient bar plot，'Regulate: Up/Down'配色)圖上讀值；原始解析度過低改用PMC tileshop深縮放取得約8倍解析度(6013x5610)圖重新精確量測像素位置，對照x軸(coef)刻度線(-0.6/-0.4/-0.2/0.0/0.2)線性換算，估讀至小數第二位
+35023971,GUK1,GUK1,,-0.44,protective,Figure 8A (圖上讀值，高解析度tileshop重讀，像素量測估值),係數為Fig 8A(LASSO coefficient bar plot，'Regulate: Up/Down'配色)圖上讀值；原始解析度過低改用PMC tileshop深縮放取得約8倍解析度(6013x5610)圖重新精確量測像素位置，對照x軸(coef)刻度線(-0.6/-0.4/-0.2/0.0/0.2)線性換算，估讀至小數第二位
+35023971,CCNL2,CCNL2,,-0.34,protective,Figure 8A (圖上讀值，高解析度tileshop重讀，像素量測估值),係數為Fig 8A(LASSO coefficient bar plot，'Regulate: Up/Down'配色)圖上讀值；原始解析度過低改用PMC tileshop深縮放取得約8倍解析度(6013x5610)圖重新精確量測像素位置，對照x軸(coef)刻度線(-0.6/-0.4/-0.2/0.0/0.2)線性換算，估讀至小數第二位
+35023971,BTN3A3,BTN3A3,,-0.36,protective,Figure 8A (圖上讀值，高解析度tileshop重讀，像素量測估值),係數為Fig 8A(LASSO coefficient bar plot，'Regulate: Up/Down'配色)圖上讀值；原始解析度過低改用PMC tileshop深縮放取得約8倍解析度(6013x5610)圖重新精確量測像素位置，對照x軸(coef)刻度線(-0.6/-0.4/-0.2/0.0/0.2)線性換算，估讀至小數第二位
+35023971,PAPSS2,PAPSS2,,0.25,risk,Figure 8A (圖上讀值，高解析度tileshop重讀，像素量測估值),係數為Fig 8A(LASSO coefficient bar plot，'Regulate: Up/Down'配色)圖上讀值；原始解析度過低改用PMC tileshop深縮放取得約8倍解析度(6013x5610)圖重新精確量測像素位置，對照x軸(coef)刻度線(-0.6/-0.4/-0.2/0.0/0.2)線性換算，估讀至小數第二位
+35023971,JAK2,JAK2,,-0.57,protective,Figure 8A (圖上讀值，高解析度tileshop重讀，像素量測估值),係數為Fig 8A(LASSO coefficient bar plot，'Regulate: Up/Down'配色)圖上讀值；原始解析度過低改用PMC tileshop深縮放取得約8倍解析度(6013x5610)圖重新精確量測像素位置，對照x軸(coef)刻度線(-0.6/-0.4/-0.2/0.0/0.2)線性換算，估讀至小數第二位

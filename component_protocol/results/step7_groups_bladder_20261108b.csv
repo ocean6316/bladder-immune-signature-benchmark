@@ -1,0 +1,5 @@
+cancer,route_status,n,n_layer_A,n_opposing,prop_opposing,N4_expected_median,N4_expected_mean,N4_p95,K_median,K_min,K_max,pooled_c_median
+bladder,not_reproduced,21,6,0,0,0,0.19,1,2,2,4,0.536930872247962
+bladder,partial,2,1,0,0,0,0.012,0,2.5,2,3,0.615528050526926
+bladder,reproduced,1,0,0,0,0,0.015,0,2,2,2,0.704363239455532
+bladder,all,24,7,0,0,0,0.217,1,2,2,4,0.538523199568907

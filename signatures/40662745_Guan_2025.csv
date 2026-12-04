@@ -1,0 +1,2 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+40662745,ACTN1,ACTN1,,NR,NR,NR,Only gene explicitly named in abstract (functionally validated via qRT-PCR/transwell/wound-healing/colony-formation/EDU assays); abstract states 'Six key MCDGs linked to prognosis were identified' but does not name the other 5; no full text available

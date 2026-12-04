@@ -1,0 +1,16 @@
+file,column,description
+DataS1_step2_performance_all,variant,zscore (main) or center (centring-only) scoring
+DataS1_step2_performance_all,cohort / layer / endpoint,"evaluation cohort, its layer (MIBC, mixed, NMIBC) and survival endpoint (OS, DSS, CSS, PFS)"
+DataS1_step2_performance_all,"uno_c, uno_lo, uno_hi","Uno C with 1,000-bootstrap 95% CI"
+DataS1_step2_performance_all,harrell_c; auc12/36/60,"Harrell C; time-dependent AUC at 12, 36 and 60 months"
+DataS1_step2_performance_all,"hr_sd, hr_lo, hr_hi, hr_p",adjusted HR per 1 SD of score with 95% CI and p
+DataS1_step2_performance_all,covariates,covariates used; 'EPV<10' marks single-covariate models
+DataS1_step2_performance_all,independence,"independent, validated (used for validation in the original paper) or train"
+DataS1_step2_performance_all,scope_claim / tier,claimed scope (MIBC or all BLCA) and scoring tier (complete or approx)
+DataS1_step2_performance_all,in_primary_layer / eligible_main,scope-consistent cell; cell used in H1/H2
+DataS2_quality_scores,q1–q7,"reporting-quality items (1 = yes): coefficients, expression unit, prespecified cut-off, external validation, multivariable analysis, code, ICI cohort"
+DataS2_quality_scores,q*_adjudicated,TRUE when the final value came from adjudication
+DataS3_core_genes,"n_sig, n_risk, n_prot",number of signatures containing the gene and how many assign a risk or protective direction
+DataS3_core_genes,"expected, p_chance, p_bh","expected count from the starting gene pools, chance p and BH-adjusted p"
+DataS3_core_genes,ratio_obs_exp,observed / expected
+DataS4_step9_sensitivity,table,top10_pairs: concordance of top signatures by selection cohort; leave_cluster_out: core genes after removing related signatures; consensus_*: consensus score rank and independence

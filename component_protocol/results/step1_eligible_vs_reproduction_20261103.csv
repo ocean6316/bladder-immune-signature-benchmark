@@ -1,0 +1,13 @@
+layer,route_status,n,cancer
+A,not_reproduced,10,bladder
+B,not_reproduced,15,bladder
+All,not_reproduced,25,bladder
+A,partial,1,bladder
+B,partial,1,bladder
+All,partial,2,bladder
+A,reproduced,0,bladder
+B,reproduced,1,bladder
+All,reproduced,1,bladder
+A,All,11,bladder
+B,All,17,bladder
+All,All,28,bladder

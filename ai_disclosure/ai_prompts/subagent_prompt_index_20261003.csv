@@ -1,0 +1,32 @@
+n,timestamp,session,description,requested_model,main_model,prompt_chars
+1,2026-09-20T08:23:51.636Z,05885a0b,Extract signatures batch 1,inherit,claude-fable-5-1,2000
+2,2026-09-20T08:24:03.581Z,05885a0b,Extract signatures batch 2,inherit,claude-fable-5-1,2021
+3,2026-09-20T08:24:16.380Z,05885a0b,Extract signatures batch 3,inherit,claude-fable-5-1,2026
+4,2026-09-20T09:51:07.528Z,05885a0b,Extract signatures batch 1,sonnet,claude-fable-5-1,2297
+5,2026-09-20T09:51:21.464Z,05885a0b,Extract signatures batch 2,sonnet,claude-fable-5-1,2318
+6,2026-09-20T09:51:36.095Z,05885a0b,Extract signatures batch 3,sonnet,claude-fable-5-1,2320
+7,2026-09-20T09:51:52.842Z,05885a0b,Extract signatures batch 4,sonnet,claude-fable-5-1,2517
+8,2026-09-20T09:52:06.795Z,05885a0b,Extract signatures batch 5,sonnet,claude-fable-5-1,2265
+9,2026-09-20T10:04:19.836Z,05885a0b,Read coefficients from figures,sonnet,claude-fable-5-1,1793
+10,2026-09-22T10:01:06.863Z,05885a0b,Re-extract 7 papers from PDFs,sonnet,claude-opus-5,1994
+11,2026-09-22T10:01:20.369Z,05885a0b,Re-extract 6 papers from PDFs,sonnet,claude-opus-5,2034
+12,2026-09-29T06:03:04.459Z,05885a0b,Independent review of study design,sonnet,claude-fable-5-1,1263
+13,2026-09-29T06:20:02.890Z,05885a0b,Re-review design v2 quickly,sonnet,claude-fable-5-1,642
+14,2026-09-29T12:07:50.246Z,ec2ef0f8,Independent review of Step 3 report,sonnet,claude-opus-5-5,1327
+15,2026-09-29T13:20:18.760Z,ec2ef0f8,Independent review of Step 4/4b report,sonnet,claude-opus-5-5,1285
+16,2026-09-29T13:41:33.771Z,ec2ef0f8,Independent review of Step 5 report,sonnet,claude-opus-5-5,1231
+17,2026-09-29T13:53:01.938Z,ec2ef0f8,Independent review of Step 6 report,sonnet,claude-opus-5-5,1235
+18,2026-09-29T14:11:15.968Z,ec2ef0f8,Parse reported validation metrics,sonnet,claude-opus-5-5,1521
+19,2026-09-29T14:16:24.047Z,ec2ef0f8,Independent review of Step 7 report,sonnet,claude-opus-5-5,1280
+20,2026-10-03T04:24:44.005Z,ec2ef0f8,Gather blinded evidence for adjudication,sonnet,claude-opus-5-5,1847
+21,2026-10-03T04:39:56.429Z,ec2ef0f8,Independent review of Step 8 report,sonnet,claude-opus-5-5,1703
+22,2026-10-03T05:09:44.728Z,ec2ef0f8,Independent review of Step 9 report,sonnet,claude-opus-5-5,1277
+23,2026-10-03T06:31:00.835Z,ec2ef0f8,Independent review of Step 10 report,sonnet,claude-opus-5-5,1088
+24,2026-10-03T06:46:43.795Z,ec2ef0f8,Independent review of Step 11 report,sonnet,claude-opus-5-5,1324
+25,2026-10-03T09:36:07.053Z,ec2ef0f8,Independent review of figures/tables,inherit,claude-opus-5-5,2775
+26,2026-10-03T09:53:16.575Z,ec2ef0f8,Review plain-language summary,inherit,claude-opus-5-5,1448
+27,2026-10-03T10:44:03.054Z,ec2ef0f8,Review supplementary tables/figures,inherit,claude-opus-5-5,1865
+28,2026-10-03T11:05:59.232Z,ec2ef0f8,Blind second extraction batch 1,sonnet,claude-opus-5-5,2439
+29,2026-10-03T11:06:05.993Z,ec2ef0f8,Blind second extraction batch 2,sonnet,claude-opus-5-5,2439
+30,2026-10-03T11:06:12.584Z,ec2ef0f8,Blind second extraction batch 3,sonnet,claude-opus-5-5,2439
+31,2026-10-03T11:32:39.120Z,ec2ef0f8,Review Methods draft,inherit,claude-opus-5-5,2636

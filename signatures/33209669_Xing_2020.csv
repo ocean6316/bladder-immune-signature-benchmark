@@ -1,0 +1,11 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note,gene_set_name
+33209669,TAP1,TAP1,,-0.000823994,protective,Table 2,,
+33209669,RBP7,RBP7,,0.003969584,risk,Table 2,,
+33209669,STAT1,STAT1,,-3.11e-05,protective,Table 2,,
+33209669,PDGFRA,PDGFRA,,0.005626014,risk,Table 2,,
+33209669,AHNAK,AHNAK,,0.004692076,risk,Table 2,,
+33209669,OLR1,OLR1,,0.000290185,risk,Table 2,,
+33209669,RAC3,RAC3,,0.009472789,risk,Table 2,,
+33209669,EDNRA,EDNRA,,0.001881597,risk,Table 2,,
+33209669,IGF1,IGF1,,0.078174754,risk,Table 2,,
+33209669,SH3BP2,SH3BP2,,-0.009883798,protective,Table 2,,

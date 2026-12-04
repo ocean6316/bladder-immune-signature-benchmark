@@ -1,0 +1,10 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+36421685,CTSS,CTSS,,-0.207238438969665,protective,Supplementary Table S2,
+36421685,S100A7,S100A7,,0.0135458074306028,risk,Supplementary Table S2,
+36421685,PDGFRB,PDGFRB,,0.0637450037740906,risk,Supplementary Table S2,
+36421685,NRP2,NRP2,,0.099640691165939,risk,Supplementary Table S2,
+36421685,PDGFRA,PDGFRA,,0.116554628802348,risk,Supplementary Table S2,
+36421685,S100A10,S100A10,,0.000282049731445765,risk,Supplementary Table S2,
+36421685,S100A9,S100A9,,0.00828914769197644,risk,Supplementary Table S2,
+36421685,FABP6,FABP6,,-0.047309990518725,protective,Supplementary Table S2,
+36421685,S100A8,S100A8,,0.0386435659526242,risk,Supplementary Table S2,

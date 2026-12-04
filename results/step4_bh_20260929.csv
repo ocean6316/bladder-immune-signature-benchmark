@@ -1,0 +1,9 @@
+variant,cohort,n_combo,n_gt_p95,n_bh05,bh_signatures
+center,GSE32894,27,8,0,""
+zscore,GSE32894,27,6,0,""
+center,GSE48075,45,5,0,""
+zscore,GSE48075,45,5,0,""
+center,GSE31684,36,10,1,Jiang_2020_32096345
+zscore,GSE31684,36,7,2,Jiang_2020_32096345;Li_2021_33816497
+center,GSE13507_all,21,0,0,""
+zscore,GSE13507_all,21,0,0,""

@@ -1,0 +1,4 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+33391264,ORM1,ORM1,,-0.42,protective,text,"final multivariate Cox coefficient (TIPS), after uniCox>LASSO(10-fold CV, lambda.1se)>multiCox"
+33391264,PTHLH,PTHLH,,0.17,risk,text,"final multivariate Cox coefficient (TIPS), after uniCox>LASSO(10-fold CV, lambda.1se)>multiCox"
+33391264,CTSE,CTSE,,-0.39,protective,text,"final multivariate Cox coefficient (TIPS), after uniCox>LASSO(10-fold CV, lambda.1se)>multiCox"

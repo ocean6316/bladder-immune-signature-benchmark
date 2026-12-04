@@ -1,0 +1,57 @@
+Scores,Scoring,Outcome,Subset,n,Any reproduced,Spearman ρ,p,Median total
+"Final (human adjudication, consensus)",zscore,Reproduced cohorts,All,51,4,0.02,0.888,3
+"Final (human adjudication, consensus)",zscore,Reproduced cohorts,≥ 2 eligible cohorts,42,3,-0.08,0.608,3
+"Final (human adjudication, consensus)",zscore,Proportion of cohorts reproduced,All,51,4,0.03,0.835,3
+"Final (human adjudication, consensus)",zscore,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,3,-0.08,0.619,3
+"Final (human adjudication, consensus)",center,Reproduced cohorts,All,51,2,0.02,0.913,3
+"Final (human adjudication, consensus)",center,Reproduced cohorts,≥ 2 eligible cohorts,42,1,-0.19,0.235,3
+"Final (human adjudication, consensus)",center,Proportion of cohorts reproduced,All,51,2,0.02,0.882,3
+"Final (human adjudication, consensus)",center,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,1,-0.19,0.235,3
+Final with rater 2's values (not prespecified),zscore,Reproduced cohorts,All,51,4,0.00,0.973,4
+Final with rater 2's values (not prespecified),zscore,Reproduced cohorts,≥ 2 eligible cohorts,42,3,-0.10,0.525,3.5
+Final with rater 2's values (not prespecified),zscore,Proportion of cohorts reproduced,All,51,4,0.01,0.919,4
+Final with rater 2's values (not prespecified),zscore,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,3,-0.10,0.535,3.5
+Final with rater 2's values (not prespecified),center,Reproduced cohorts,All,51,2,0.01,0.952,4
+Final with rater 2's values (not prespecified),center,Reproduced cohorts,≥ 2 eligible cohorts,42,1,-0.19,0.219,3.5
+Final with rater 2's values (not prespecified),center,Proportion of cohorts reproduced,All,51,2,0.01,0.921,4
+Final with rater 2's values (not prespecified),center,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,1,-0.19,0.219,3.5
+Rater 1 only,zscore,Reproduced cohorts,All,51,4,0.01,0.963,4
+Rater 1 only,zscore,Reproduced cohorts,≥ 2 eligible cohorts,42,3,-0.04,0.806,3.5
+Rater 1 only,zscore,Proportion of cohorts reproduced,All,51,4,0.01,0.931,4
+Rater 1 only,zscore,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,3,-0.04,0.820,3.5
+Rater 1 only,center,Reproduced cohorts,All,51,2,0.00,0.975,4
+Rater 1 only,center,Reproduced cohorts,≥ 2 eligible cohorts,42,1,-0.09,0.578,3.5
+Rater 1 only,center,Proportion of cohorts reproduced,All,51,2,0.01,0.960,4
+Rater 1 only,center,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,1,-0.09,0.578,3.5
+Rater 3 only,zscore,Reproduced cohorts,All,51,4,0.01,0.942,4
+Rater 3 only,zscore,Reproduced cohorts,≥ 2 eligible cohorts,42,3,-0.08,0.610,3
+Rater 3 only,zscore,Proportion of cohorts reproduced,All,51,4,0.02,0.887,4
+Rater 3 only,zscore,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,3,-0.08,0.621,3
+Rater 3 only,center,Reproduced cohorts,All,51,2,0.02,0.892,4
+Rater 3 only,center,Reproduced cohorts,≥ 2 eligible cohorts,42,1,-0.18,0.253,3
+Rater 3 only,center,Proportion of cohorts reproduced,All,51,2,0.02,0.862,4
+Rater 3 only,center,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,1,-0.18,0.253,3
+Primary adjudicator only (not prespecified),zscore,Reproduced cohorts,All,51,4,0.03,0.860,3
+Primary adjudicator only (not prespecified),zscore,Reproduced cohorts,≥ 2 eligible cohorts,42,3,-0.08,0.624,3
+Primary adjudicator only (not prespecified),zscore,Proportion of cohorts reproduced,All,51,4,0.04,0.806,3
+Primary adjudicator only (not prespecified),zscore,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,3,-0.08,0.635,3
+Primary adjudicator only (not prespecified),center,Reproduced cohorts,All,51,2,0.02,0.893,3
+Primary adjudicator only (not prespecified),center,Reproduced cohorts,≥ 2 eligible cohorts,42,1,-0.19,0.232,3
+Primary adjudicator only (not prespecified),center,Proportion of cohorts reproduced,All,51,2,0.02,0.862,3
+Primary adjudicator only (not prespecified),center,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,1,-0.19,0.232,3
+Secondary adjudicator only (not prespecified),zscore,Reproduced cohorts,All,51,4,-0.00,0.972,4
+Secondary adjudicator only (not prespecified),zscore,Reproduced cohorts,≥ 2 eligible cohorts,42,3,-0.11,0.507,4
+Secondary adjudicator only (not prespecified),zscore,Proportion of cohorts reproduced,All,51,4,0.01,0.970,4
+Secondary adjudicator only (not prespecified),zscore,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,3,-0.10,0.518,4
+Secondary adjudicator only (not prespecified),center,Reproduced cohorts,All,51,2,0.02,0.912,4
+Secondary adjudicator only (not prespecified),center,Reproduced cohorts,≥ 2 eligible cohorts,42,1,-0.19,0.232,4
+Secondary adjudicator only (not prespecified),center,Proportion of cohorts reproduced,All,51,2,0.02,0.881,4
+Secondary adjudicator only (not prespecified),center,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,1,-0.19,0.232,4
+Earlier LLM adjudication (superseded),zscore,Reproduced cohorts,All,51,4,-0.03,0.832,3
+Earlier LLM adjudication (superseded),zscore,Reproduced cohorts,≥ 2 eligible cohorts,42,3,-0.08,0.623,3
+Earlier LLM adjudication (superseded),zscore,Proportion of cohorts reproduced,All,51,4,-0.02,0.867,3
+Earlier LLM adjudication (superseded),zscore,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,3,-0.08,0.635,3
+Earlier LLM adjudication (superseded),center,Reproduced cohorts,All,51,2,-0.07,0.650,3
+Earlier LLM adjudication (superseded),center,Reproduced cohorts,≥ 2 eligible cohorts,42,1,-0.19,0.217,3
+Earlier LLM adjudication (superseded),center,Proportion of cohorts reproduced,All,51,2,-0.06,0.671,3
+Earlier LLM adjudication (superseded),center,Proportion of cohorts reproduced,≥ 2 eligible cohorts,42,1,-0.19,0.217,3

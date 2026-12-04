@@ -1,0 +1,118 @@
+version,version_label,y_position_from_top,signature_id,signature_label,x_position,n_coh,n_rep,all_rep,all_beat,tile_status
+main,Main analysis,1,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+main,Main analysis,1,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+main,Main analysis,1,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,TRUE,Above null only
+main,Main analysis,1,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+main,Main analysis,1,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+main,Main analysis,1,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+main,Main analysis,1,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither
+thr_0.55,Uno C threshold 0.55,2,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+thr_0.55,Uno C threshold 0.55,2,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+thr_0.55,Uno C threshold 0.55,2,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,1,TRUE,TRUE,Reproduced
+thr_0.55,Uno C threshold 0.55,2,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+thr_0.55,Uno C threshold 0.55,2,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+thr_0.55,Uno C threshold 0.55,2,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+thr_0.55,Uno C threshold 0.55,2,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither
+thr_0.65,Uno C threshold 0.65,3,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+thr_0.65,Uno C threshold 0.65,3,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,0,FALSE,TRUE,Above null only
+thr_0.65,Uno C threshold 0.65,3,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,TRUE,Above null only
+thr_0.65,Uno C threshold 0.65,3,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,0,FALSE,FALSE,Neither
+thr_0.65,Uno C threshold 0.65,3,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+thr_0.65,Uno C threshold 0.65,3,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+thr_0.65,Uno C threshold 0.65,3,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither
+p97.5,Null 97.5th percentile,4,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+p97.5,Null 97.5th percentile,4,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+p97.5,Null 97.5th percentile,4,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,FALSE,Neither
+p97.5,Null 97.5th percentile,4,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+p97.5,Null 97.5th percentile,4,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+p97.5,Null 97.5th percentile,4,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+p97.5,Null 97.5th percentile,4,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither
+null_N1,Null N1 (equal weights),5,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+null_N1,Null N1 (equal weights),5,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+null_N1,Null N1 (equal weights),5,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,TRUE,Above null only
+null_N1,Null N1 (equal weights),5,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+null_N1,Null N1 (equal weights),5,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+null_N1,Null N1 (equal weights),5,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+null_N1,Null N1 (equal weights),5,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither
+null_N3,"Null N3 (immune pool, univariable Cox; N2 where not applicable)",6,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+null_N3,"Null N3 (immune pool, univariable Cox; N2 where not applicable)",6,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+null_N3,"Null N3 (immune pool, univariable Cox; N2 where not applicable)",6,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,TRUE,Above null only
+null_N3,"Null N3 (immune pool, univariable Cox; N2 where not applicable)",6,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+null_N3,"Null N3 (immune pool, univariable Cox; N2 where not applicable)",6,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+null_N3,"Null N3 (immune pool, univariable Cox; N2 where not applicable)",6,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+null_N3,"Null N3 (immune pool, univariable Cox; N2 where not applicable)",6,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither
+metapcna,meta-PCNA residualisation,7,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+metapcna,meta-PCNA residualisation,7,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+metapcna,meta-PCNA residualisation,7,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,FALSE,Neither
+metapcna,meta-PCNA residualisation,7,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,TRUE,Above null only
+metapcna,meta-PCNA residualisation,7,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+metapcna,meta-PCNA residualisation,7,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,TRUE,Above null only
+metapcna,meta-PCNA residualisation,7,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,TRUE,Above null only
+all_cohorts,All cohorts incl. those used in the original paper,8,Chen_2024_39160525,Chen 2024 (39160525),1,3,2,FALSE,TRUE,Above null only
+all_cohorts,All cohorts incl. those used in the original paper,8,Zhou_2024_38848880,Zhou 2024 (38848880),2,4,1,FALSE,FALSE,Neither
+all_cohorts,All cohorts incl. those used in the original paper,8,Zhou_2023_37379131,Zhou 2023 (37379131),3,4,0,FALSE,FALSE,Neither
+all_cohorts,All cohorts incl. those used in the original paper,8,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+all_cohorts,All cohorts incl. those used in the original paper,8,Jiang_2022_35646934,Jiang 2022 (35646934),5,3,0,FALSE,FALSE,Neither
+all_cohorts,All cohorts incl. those used in the original paper,8,Jiang_2023_37423913,Jiang 2023 (37423913),6,4,0,FALSE,FALSE,Neither
+all_cohorts,All cohorts incl. those used in the original paper,8,Zheng_2021_34899849,Zheng 2021 (34899849),7,2,1,FALSE,FALSE,Neither
+missing_10,Missing-gene threshold 10%,9,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+missing_10,Missing-gene threshold 10%,9,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+missing_10,Missing-gene threshold 10%,9,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,TRUE,Above null only
+missing_10,Missing-gene threshold 10%,9,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+missing_10,Missing-gene threshold 10%,9,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+missing_10,Missing-gene threshold 10%,9,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+missing_30,Missing-gene threshold 30%,10,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+missing_30,Missing-gene threshold 30%,10,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+missing_30,Missing-gene threshold 30%,10,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,TRUE,Above null only
+missing_30,Missing-gene threshold 30%,10,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+missing_30,Missing-gene threshold 30%,10,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+missing_30,Missing-gene threshold 30%,10,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+missing_30,Missing-gene threshold 30%,10,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither
+incl_approx,Including approximate tier,11,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+incl_approx,Including approximate tier,11,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+incl_approx,Including approximate tier,11,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,TRUE,Above null only
+incl_approx,Including approximate tier,11,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+incl_approx,Including approximate tier,11,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+incl_approx,Including approximate tier,11,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+incl_approx,Including approximate tier,11,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither
+center,Centring-only scoring,12,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+center,Centring-only scoring,12,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+center,Centring-only scoring,12,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,TRUE,Above null only
+center,Centring-only scoring,12,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,0,FALSE,FALSE,Neither
+center,Centring-only scoring,12,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,TRUE,Above null only
+center,Centring-only scoring,12,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+center,Centring-only scoring,12,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither
+gse13507_os,GSE13507 with OS,13,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+gse13507_os,GSE13507 with OS,13,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+gse13507_os,GSE13507 with OS,13,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,TRUE,Above null only
+gse13507_os,GSE13507 with OS,13,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+gse13507_os,GSE13507 with OS,13,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+gse13507_os,GSE13507 with OS,13,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+gse13507_os,GSE13507 with OS,13,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither
+excl_flagged,Excluding fidelity-flagged signatures,14,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+excl_flagged,Excluding fidelity-flagged signatures,14,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+excl_flagged,Excluding fidelity-flagged signatures,14,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,TRUE,Above null only
+excl_flagged,Excluding fidelity-flagged signatures,14,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+excl_flagged,Excluding fidelity-flagged signatures,14,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+excl_flagged,Excluding fidelity-flagged signatures,14,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+harrell,Harrell C instead of Uno C,15,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+harrell,Harrell C instead of Uno C,15,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+harrell,Harrell C instead of Uno C,15,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,1,TRUE,TRUE,Reproduced
+harrell,Harrell C instead of Uno C,15,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+harrell,Harrell C instead of Uno C,15,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+harrell,Harrell C instead of Uno C,15,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+harrell,Harrell C instead of Uno C,15,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither
+dup_keep,Duplicate signature counted twice (not prespecified),16,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+dup_keep,Duplicate signature counted twice (not prespecified),16,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+dup_keep,Duplicate signature counted twice (not prespecified),16,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,TRUE,Above null only
+dup_keep,Duplicate signature counted twice (not prespecified),16,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+dup_keep,Duplicate signature counted twice (not prespecified),16,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+dup_keep,Duplicate signature counted twice (not prespecified),16,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+dup_keep,Duplicate signature counted twice (not prespecified),16,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither
+excl_figread,Excluding figure-read coefficients (not prespecified),17,Chen_2024_39160525,Chen 2024 (39160525),1,2,2,TRUE,TRUE,Reproduced
+excl_figread,Excluding figure-read coefficients (not prespecified),17,Zhou_2024_38848880,Zhou 2024 (38848880),2,1,1,TRUE,TRUE,Reproduced
+excl_figread,Excluding figure-read coefficients (not prespecified),17,Zhou_2023_37379131,Zhou 2023 (37379131),3,1,0,FALSE,TRUE,Above null only
+excl_figread,Excluding figure-read coefficients (not prespecified),17,Jiang_2020_32096345,Jiang 2020 (32096345),4,2,1,FALSE,FALSE,Neither
+excl_figread,Excluding figure-read coefficients (not prespecified),17,Jiang_2022_35646934,Jiang 2022 (35646934),5,2,0,FALSE,FALSE,Neither
+excl_figread,Excluding figure-read coefficients (not prespecified),17,Jiang_2023_37423913,Jiang 2023 (37423913),6,1,0,FALSE,FALSE,Neither
+excl_figread,Excluding figure-read coefficients (not prespecified),17,Zheng_2021_34899849,Zheng 2021 (34899849),7,1,0,FALSE,FALSE,Neither

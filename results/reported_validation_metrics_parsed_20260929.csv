@@ -1,0 +1,141 @@
+signature_id,cohort_raw,cohort_std,endpoint,metric,value,source_snippet,note
+Wang_2021_34112144,GSE31684,GSE31684,OS,auc_1y,0.64,"AUC (1-,3-,5-year) = 0.64/0.63/0.62",score alone
+Wang_2021_34112144,GSE31684,GSE31684,OS,auc_3y,0.63,"AUC (1-,3-,5-year) = 0.64/0.63/0.62",score alone
+Wang_2021_34112144,GSE31684,GSE31684,OS,auc_5y,0.62,"AUC (1-,3-,5-year) = 0.64/0.63/0.62",score alone
+Xu_2022_35299749,TCGA-BLCA testing subset,TCGA_internal_test,NR,auc_1y,0.761,1-year AUC ... = 0.761 / 0.664 / 0.589,"endpoint not stated in index text (paper Cox analyses refer to OS); 3-,5-y AUC only in figure"
+Xu_2022_35299749,entire TCGA-BLCA cohort,TCGA_entire,NR,auc_1y,0.664,1-year AUC ... = 0.761 / 0.664 / 0.589,"endpoint not stated in index text (paper Cox analyses refer to OS); 3-,5-y AUC only in figure"
+Xu_2022_35299749,GSE31684,GSE31684,NR,auc_1y,0.589,1-year AUC ... = 0.761 / 0.664 / 0.589,"endpoint not stated in index text (paper Cox analyses refer to OS); 3-,5-y AUC only in figure"
+Jiang_2022_35646934,GSE13507,GSE13507,OS,auc_1y,0.712,"AUC (1-,3-,5-year) = 0.712/0.614/0.608",endpoint inferred from KM OS statement
+Jiang_2022_35646934,GSE13507,GSE13507,OS,auc_3y,0.614,"AUC (1-,3-,5-year) = 0.712/0.614/0.608",endpoint inferred from KM OS statement
+Jiang_2022_35646934,GSE13507,GSE13507,OS,auc_5y,0.608,"AUC (1-,3-,5-year) = 0.712/0.614/0.608",endpoint inferred from KM OS statement
+Yao_2022_36147509,TCGA internal test (30%),TCGA_internal_test,NR,auc_1y,0.611,AUC 1y/3y/5y=0.611/0.613/0.664,endpoint not stated in index text; KM described as OS in paper
+Yao_2022_36147509,TCGA internal test (30%),TCGA_internal_test,NR,auc_3y,0.613,AUC 1y/3y/5y=0.611/0.613/0.664,endpoint not stated in index text; KM described as OS in paper
+Yao_2022_36147509,TCGA internal test (30%),TCGA_internal_test,NR,auc_5y,0.664,AUC 1y/3y/5y=0.611/0.613/0.664,endpoint not stated in index text; KM described as OS in paper
+Yao_2022_36147509,whole TCGA-BLCA,TCGA_entire,NR,auc_1y,0.741,AUC 1y/3y/5y=0.741/0.714/0.752,endpoint not stated in index text; KM described as OS in paper
+Yao_2022_36147509,whole TCGA-BLCA,TCGA_entire,NR,auc_3y,0.714,AUC 1y/3y/5y=0.741/0.714/0.752,endpoint not stated in index text; KM described as OS in paper
+Yao_2022_36147509,whole TCGA-BLCA,TCGA_entire,NR,auc_5y,0.752,AUC 1y/3y/5y=0.741/0.714/0.752,endpoint not stated in index text; KM described as OS in paper
+Yao_2022_36147509,GSE13507,GSE13507,NR,auc_1y,0.673,AUC 1y/3y/5y=0.673/0.625/0.594,endpoint not stated in index text; KM described as OS in paper
+Yao_2022_36147509,GSE13507,GSE13507,NR,auc_3y,0.625,AUC 1y/3y/5y=0.673/0.625/0.594,endpoint not stated in index text; KM described as OS in paper
+Yao_2022_36147509,GSE13507,GSE13507,NR,auc_5y,0.594,AUC 1y/3y/5y=0.673/0.625/0.594,endpoint not stated in index text; KM described as OS in paper
+Li_2023_36973645,TCGA testing,TCGA_internal_test,NR,auc_1y,0.706,AUC=0.706/0.661/0.668,endpoint and time points (1/3/5y assumed by convention) not stated in index text
+Li_2023_36973645,TCGA testing,TCGA_internal_test,NR,auc_3y,0.661,AUC=0.706/0.661/0.668,endpoint and time points (1/3/5y assumed by convention) not stated in index text
+Li_2023_36973645,TCGA testing,TCGA_internal_test,NR,auc_5y,0.668,AUC=0.706/0.661/0.668,endpoint and time points (1/3/5y assumed by convention) not stated in index text
+Li_2023_36973645,TCGA-all,TCGA_entire,NR,auc_1y,0.733,AUC=0.733/0.705/0.697,endpoint and time points (1/3/5y assumed by convention) not stated in index text
+Li_2023_36973645,TCGA-all,TCGA_entire,NR,auc_3y,0.705,AUC=0.733/0.705/0.697,endpoint and time points (1/3/5y assumed by convention) not stated in index text
+Li_2023_36973645,TCGA-all,TCGA_entire,NR,auc_5y,0.697,AUC=0.733/0.705/0.697,endpoint and time points (1/3/5y assumed by convention) not stated in index text
+Li_2023_36973645,GSE13507,GSE13507,NR,auc_1y,0.681,AUC=0.681/0.67/0.646,endpoint and time points (1/3/5y assumed by convention) not stated in index text
+Li_2023_36973645,GSE13507,GSE13507,NR,auc_3y,0.67,AUC=0.681/0.67/0.646,endpoint and time points (1/3/5y assumed by convention) not stated in index text
+Li_2023_36973645,GSE13507,GSE13507,NR,auc_5y,0.646,AUC=0.681/0.67/0.646,endpoint and time points (1/3/5y assumed by convention) not stated in index text
+Shi_2023_37244876,TCGA testing,TCGA_internal_test,NR,auc_1y,0.697,AUC 1/3/5y = 0.697/0.671/0.67,endpoint not stated in index text
+Shi_2023_37244876,TCGA testing,TCGA_internal_test,NR,auc_3y,0.671,AUC 1/3/5y = 0.697/0.671/0.67,endpoint not stated in index text
+Shi_2023_37244876,TCGA testing,TCGA_internal_test,NR,auc_5y,0.67,AUC 1/3/5y = 0.697/0.671/0.67,endpoint not stated in index text
+Shi_2023_37244876,GSE13507,GSE13507,NR,auc_1y,0.702,AUC 1/3/5y = 0.702/0.665/0.629,endpoint not stated in index text
+Shi_2023_37244876,GSE13507,GSE13507,NR,auc_3y,0.665,AUC 1/3/5y = 0.702/0.665/0.629,endpoint not stated in index text
+Shi_2023_37244876,GSE13507,GSE13507,NR,auc_5y,0.629,AUC 1/3/5y = 0.702/0.665/0.629,endpoint not stated in index text
+Lin_2023_37578544,TCGA-BLCA test cohort,TCGA_internal_test,OS,auc_other_time,0.725,8yr AUC=0.725,time point = 8 years
+Lin_2023_37578544,whole TCGA cohort,TCGA_entire,OS,auc_other_time,0.739,8yr AUC=0.739,time point = 8 years
+Lin_2023_37578544,GSE48276,other_GEO,OS,auc_other_time,0.658,8yr AUC=0.658,time point = 8 years; GSE48276 (n=116) not one of the standard cohorts
+Huang_2026_41337795,entire TCGA-BLCA cohort,TCGA_entire,NR,auc_1y,0.699,1/3/5-year time-dependent AUC = 0.699/0.700/0.759 (Fig 6E),"endpoint not stated (Fig 6C OS, 6D PFS shown for KM); entire cohort includes training samples"
+Huang_2026_41337795,entire TCGA-BLCA cohort,TCGA_entire,NR,auc_3y,0.7,1/3/5-year time-dependent AUC = 0.699/0.700/0.759 (Fig 6E),"endpoint not stated (Fig 6C OS, 6D PFS shown for KM); entire cohort includes training samples"
+Huang_2026_41337795,entire TCGA-BLCA cohort,TCGA_entire,NR,auc_5y,0.759,1/3/5-year time-dependent AUC = 0.699/0.700/0.759 (Fig 6E),"endpoint not stated (Fig 6C OS, 6D PFS shown for KM); entire cohort includes training samples"
+Huang_2026_41337795,entire TCGA-BLCA cohort,TCGA_entire,NR,auc_unspecified,0.759,"risk-score AUC=0.759 outperformed age (0.611), gender (0.502), grade (0.468), stage (0.686) (Fig 6F)",likely duplicates the 5-y AUC (0.759); comparator clinical-variable AUCs not recorded; time point unspecified
+Chen_2023_37063886,GSE32548,other_GEO,NR,c_index,0.743,C-index: GSE32548=0.743 (Table S5),endpoint not stated in index text; score alone
+Chen_2023_37063886,GSE32894,GSE32894,NR,c_index,0.768,C-index: GSE32894=0.768 (Table S5),endpoint not stated in index text; score alone
+Chen_2023_37063886,GSE13507,GSE13507,NR,c_index,0.643,C-index: GSE13507=0.643 (Table S5),endpoint not stated in index text; score alone
+Chen_2023_37063886,GSE31684,GSE31684,NR,c_index,0.703,C-index: GSE31684=0.703 (Table S5),endpoint not stated in index text; score alone
+Chen_2023_37063886,GSE48075,GSE48075,NR,c_index,0.667,C-index: GSE48075=0.667 (Table S5),endpoint not stated in index text; score alone
+Chen_2023_37063886,GSE48277,other_GEO,NR,c_index,0.685,C-index: GSE48277=0.685 (Table S5),endpoint not stated in index text; score alone
+Chen_2023_37063886,GSE69795,other_GEO,NR,c_index,0.644,C-index: GSE69795=0.644 (Table S5),endpoint not stated in index text; score alone
+Chen_2023_37063886,GSE70691,other_GEO,NR,c_index,0.654,C-index: GSE70691=0.654 (Table S5),endpoint not stated in index text; score alone
+Chen_2023_37063886,PUMCH_Uro in-house RNA-seq cohort (n=113),other,OS,auc_1y,0.82,time-dependent ROC AUC 1/3/5-yr OS = 0.82/0.74/0.9,in-house cohort; 5-y value written as 0.9
+Chen_2023_37063886,PUMCH_Uro in-house RNA-seq cohort (n=113),other,OS,auc_3y,0.74,time-dependent ROC AUC 1/3/5-yr OS = 0.82/0.74/0.9,in-house cohort; 5-y value written as 0.9
+Chen_2023_37063886,PUMCH_Uro in-house RNA-seq cohort (n=113),other,OS,auc_5y,0.9,time-dependent ROC AUC 1/3/5-yr OS = 0.82/0.74/0.9,in-house cohort; 5-y value written as 0.9
+Wu_2024_38910160,TCGA validation (internal test) set,TCGA_internal_test,OS,auc_1y,0.72,"AUCs for 1y, 3y and 5y OS were 0.72, 0.63 and 0.58","verified in fulltext (fulltext labels it ""TCGA training set"" but it is the test split; training values were 0.75/0.72/0.74)"
+Wu_2024_38910160,TCGA validation (internal test) set,TCGA_internal_test,OS,auc_3y,0.63,"AUCs for 1y, 3y and 5y OS were 0.72, 0.63 and 0.58","verified in fulltext (fulltext labels it ""TCGA training set"" but it is the test split; training values were 0.75/0.72/0.74)"
+Wu_2024_38910160,TCGA validation (internal test) set,TCGA_internal_test,OS,auc_5y,0.58,"AUCs for 1y, 3y and 5y OS were 0.72, 0.63 and 0.58","verified in fulltext (fulltext labels it ""TCGA training set"" but it is the test split; training values were 0.75/0.72/0.74)"
+Wu_2024_38910160,overall TCGA set,TCGA_entire,OS,auc_1y,0.74,"overall TCGA set AUCs 1y,3y,5y OS 0.74, 0.70 and 0.71",verified in fulltext
+Wu_2024_38910160,overall TCGA set,TCGA_entire,OS,auc_3y,0.7,"overall TCGA set AUCs 1y,3y,5y OS 0.74, 0.70 and 0.71",verified in fulltext
+Wu_2024_38910160,overall TCGA set,TCGA_entire,OS,auc_5y,0.71,"overall TCGA set AUCs 1y,3y,5y OS 0.74, 0.70 and 0.71",verified in fulltext
+Wu_2024_38910160,GSE13507+GSE32894 merged external validation set,other,OS,auc_1y,0.7,"external validation set AUCs 1y,3y,5y OS 0.70, 0.65 and 0.68",merged GEO cohort (GSE13507+GSE32894); verified in fulltext
+Wu_2024_38910160,GSE13507+GSE32894 merged external validation set,other,OS,auc_3y,0.65,"external validation set AUCs 1y,3y,5y OS 0.70, 0.65 and 0.68",merged GEO cohort (GSE13507+GSE32894); verified in fulltext
+Wu_2024_38910160,GSE13507+GSE32894 merged external validation set,other,OS,auc_5y,0.68,"external validation set AUCs 1y,3y,5y OS 0.70, 0.65 and 0.68",merged GEO cohort (GSE13507+GSE32894); verified in fulltext
+Fu_2021_34266411,GSE31684,GSE31684,NR,auc_1y,0.753,GSE31684: AUC1/3/5y=0.753/0.675/0.608,endpoint not stated in index text
+Fu_2021_34266411,GSE31684,GSE31684,NR,auc_3y,0.675,GSE31684: AUC1/3/5y=0.753/0.675/0.608,endpoint not stated in index text
+Fu_2021_34266411,GSE31684,GSE31684,NR,auc_5y,0.608,GSE31684: AUC1/3/5y=0.753/0.675/0.608,endpoint not stated in index text
+Xiong_2021_34354750,TCGA-testing,TCGA_internal_test,NR,auc_1y,0.713,TCGA-testing AUC1/3/5y=0.713/0.666/0.703,endpoint not stated in index text
+Xiong_2021_34354750,TCGA-testing,TCGA_internal_test,NR,auc_3y,0.666,TCGA-testing AUC1/3/5y=0.713/0.666/0.703,endpoint not stated in index text
+Xiong_2021_34354750,TCGA-testing,TCGA_internal_test,NR,auc_5y,0.703,TCGA-testing AUC1/3/5y=0.713/0.666/0.703,endpoint not stated in index text
+Xiong_2021_34354750,GSE13507 (OS),GSE13507,OS,auc_1y,0.673,GSE13507 OS: AUC1/3y=0.673/0.640,
+Xiong_2021_34354750,GSE13507 (OS),GSE13507,OS,auc_3y,0.64,GSE13507 OS: AUC1/3y=0.673/0.640,
+Xiong_2021_34354750,GSE13507 (DSS),GSE13507,DSS,auc_1y,0.644,GSE13507 DSS: AUC1/3/5y=0.644/0.668/0.668,
+Xiong_2021_34354750,GSE13507 (DSS),GSE13507,DSS,auc_3y,0.668,GSE13507 DSS: AUC1/3/5y=0.644/0.668/0.668,
+Xiong_2021_34354750,GSE13507 (DSS),GSE13507,DSS,auc_5y,0.668,GSE13507 DSS: AUC1/3/5y=0.644/0.668/0.668,
+Zhou_2024_39430822,GSE13507,GSE13507,NR,auc_1y,0.709,GSE13507: AUC1/3/5y=0.709/0.627/0.603,endpoint not stated in index text
+Zhou_2024_39430822,GSE13507,GSE13507,NR,auc_3y,0.627,GSE13507: AUC1/3/5y=0.709/0.627/0.603,endpoint not stated in index text
+Zhou_2024_39430822,GSE13507,GSE13507,NR,auc_5y,0.603,GSE13507: AUC1/3/5y=0.709/0.627/0.603,endpoint not stated in index text
+Qiu_2020_32117435,TCGA test (n=119),TCGA_internal_test,OS,auc_5y,0.68,AUC of 0.68 in predicting 5-year overall survival,verified in fulltext
+Qiu_2020_32117435,GSE13507 (OS),GSE13507,OS,auc_other_time,0.65,predict 65% of the overall survival ... at 1- and 3-year follow-up,"fulltext gives one rounded percentage for ""1- and 3-year"" (separate values only in figure); approximate; HR=73000 not collected"
+Qiu_2020_32117435,GSE13507 (CSS),GSE13507,CSS,auc_other_time,0.71,71% of the cancer specific survival at 1- and 3-year follow-up,one rounded value for 1- and 3-year; approximate
+Qiu_2020_32117435,GSE13507 (PFS),GSE13507,PFS,auc_other_time,0.71,71% of the progression-free survival at 1- and 3-year follow-up,one rounded value for 1- and 3-year; approximate
+Wu_2020_33391264,"GEO cohort GSE32894+GSE48075 (batch-corrected, n=124)",other,NR,auc_1y,0.65,AUC 1y/3y/5y=0.650/0.691/0.671,merged cohort; endpoint not stated in index text
+Wu_2020_33391264,"GEO cohort GSE32894+GSE48075 (batch-corrected, n=124)",other,NR,auc_3y,0.691,AUC 1y/3y/5y=0.650/0.691/0.671,merged cohort; endpoint not stated in index text
+Wu_2020_33391264,"GEO cohort GSE32894+GSE48075 (batch-corrected, n=124)",other,NR,auc_5y,0.671,AUC 1y/3y/5y=0.650/0.691/0.671,merged cohort; endpoint not stated in index text
+Wu_2020_33391264,"GEO cohort GSE32894+GSE48075 (batch-corrected, n=124)",other,NR,c_index,0.61,"C-index=0.61 (95%CI 0.55-0.67, P<0.0001)",merged cohort; endpoint not stated
+Lv_2021_33711453,"Test cohort (n=200, TCGA split)",TCGA_internal_test,NR,auc_3y,0.716,"Test cohort AUC 3y 0.716, 5y 0.729",endpoint not stated in index text
+Lv_2021_33711453,"Test cohort (n=200, TCGA split)",TCGA_internal_test,NR,auc_5y,0.729,"Test cohort AUC 3y 0.716, 5y 0.729",endpoint not stated in index text
+Lv_2021_33711453,entire TCGA cohort (n=401),TCGA_entire,NR,auc_3y,0.747,"entire TCGA cohort AUC 3y 0.747, 5y 0.755",endpoint not stated in index text
+Lv_2021_33711453,entire TCGA cohort (n=401),TCGA_entire,NR,auc_5y,0.755,"entire TCGA cohort AUC 3y 0.747, 5y 0.755",endpoint not stated in index text
+Lv_2021_33711453,GSE31684 (CSS),GSE31684,CSS,auc_3y,0.615,GSE31684: CSS AUC 3y 0.615/5y 0.649,
+Lv_2021_33711453,GSE31684 (CSS),GSE31684,CSS,auc_5y,0.649,GSE31684: CSS AUC 3y 0.615/5y 0.649,
+Lv_2021_33711453,GSE31684 (PFS),GSE31684,PFS,auc_3y,0.652,PFS AUC 3y 0.652/5y 0.666,
+Lv_2021_33711453,GSE31684 (PFS),GSE31684,PFS,auc_5y,0.666,PFS AUC 3y 0.652/5y 0.666,
+Dong_2021_34512722,TCGA internal testing set (n=121),TCGA_internal_test,NR,auc_1y,0.655,TCGA test set: AUC 1/3/5y 0.655/0.68/0.695 (Fig 7B),endpoint not stated in index text
+Dong_2021_34512722,TCGA internal testing set (n=121),TCGA_internal_test,NR,auc_3y,0.68,TCGA test set: AUC 1/3/5y 0.655/0.68/0.695 (Fig 7B),endpoint not stated in index text
+Dong_2021_34512722,TCGA internal testing set (n=121),TCGA_internal_test,NR,auc_5y,0.695,TCGA test set: AUC 1/3/5y 0.655/0.68/0.695 (Fig 7B),endpoint not stated in index text
+Zhang_2022_34530089,"Test group (internal split, n=132)",TCGA_internal_test,NR,auc_unspecified,0.645,Test group (internal split) AUC 0.645,time point and endpoint not stated
+Zhang_2022_35958586,GSE31684,GSE31684,NR,auc_1y,0.67,GSE31684: AUC 1/3/5y 0.67/0.63/0.63,endpoint not stated in index text
+Zhang_2022_35958586,GSE31684,GSE31684,NR,auc_3y,0.63,GSE31684: AUC 1/3/5y 0.67/0.63/0.63,endpoint not stated in index text
+Zhang_2022_35958586,GSE31684,GSE31684,NR,auc_5y,0.63,GSE31684: AUC 1/3/5y 0.67/0.63/0.63,endpoint not stated in index text
+Zhang_2022_35958586,GSE32894,GSE32894,NR,auc_1y,0.78,GSE32894: AUC 1/3/5y 0.78/0.76/0.79,endpoint not stated in index text
+Zhang_2022_35958586,GSE32894,GSE32894,NR,auc_3y,0.76,GSE32894: AUC 1/3/5y 0.78/0.76/0.79,endpoint not stated in index text
+Zhang_2022_35958586,GSE32894,GSE32894,NR,auc_5y,0.79,GSE32894: AUC 1/3/5y 0.78/0.76/0.79,endpoint not stated in index text
+Xing_2022_36030212,test group (TCGA internal split),TCGA_internal_test,NR,auc_1y,0.658,AUC 1/3/5y 0.658/0.686/0.714 (Fig5H),endpoint not stated in index text
+Xing_2022_36030212,test group (TCGA internal split),TCGA_internal_test,NR,auc_3y,0.686,AUC 1/3/5y 0.658/0.686/0.714 (Fig5H),endpoint not stated in index text
+Xing_2022_36030212,test group (TCGA internal split),TCGA_internal_test,NR,auc_5y,0.714,AUC 1/3/5y 0.658/0.686/0.714 (Fig5H),endpoint not stated in index text
+Xing_2022_36030212,GEO merged cohort GSE32894+GSE31684 (sva),other,NR,auc_1y,0.574,GEO queue AUC 1/3/5y 0.574/0.639/0.638 (Fig5L),merged cohort of two GEO series; endpoint not stated
+Xing_2022_36030212,GEO merged cohort GSE32894+GSE31684 (sva),other,NR,auc_3y,0.639,GEO queue AUC 1/3/5y 0.574/0.639/0.638 (Fig5L),merged cohort of two GEO series; endpoint not stated
+Xing_2022_36030212,GEO merged cohort GSE32894+GSE31684 (sva),other,NR,auc_5y,0.638,GEO queue AUC 1/3/5y 0.574/0.639/0.638 (Fig5L),merged cohort of two GEO series; endpoint not stated
+Deng_2022_36685901,"Xiangya real-world cohort (GSE188715, n=57)",other_GEO,NR,auc_1y,0.84,Xiangya: AUC 1y/3y/5y = 0.84/0.66/0.66,endpoint not stated (survival); GSE188715 is not a standard cohort; score alone
+Deng_2022_36685901,"Xiangya real-world cohort (GSE188715, n=57)",other_GEO,NR,auc_3y,0.66,Xiangya: AUC 1y/3y/5y = 0.84/0.66/0.66,endpoint not stated (survival); GSE188715 is not a standard cohort; score alone
+Deng_2022_36685901,"Xiangya real-world cohort (GSE188715, n=57)",other_GEO,NR,auc_5y,0.66,Xiangya: AUC 1y/3y/5y = 0.84/0.66/0.66,endpoint not stated (survival); GSE188715 is not a standard cohort; score alone
+Deng_2022_36685901,"Xiangya real-world cohort (GSE188715, n=57)",other_GEO,NR,auc_1y,0.82,nomogram Xiangya AUC 1y/3y/5y = 0.82/0.87/0.86,nomogram; endpoint not stated
+Deng_2022_36685901,"Xiangya real-world cohort (GSE188715, n=57)",other_GEO,NR,auc_3y,0.87,nomogram Xiangya AUC 1y/3y/5y = 0.82/0.87/0.86,nomogram; endpoint not stated
+Deng_2022_36685901,"Xiangya real-world cohort (GSE188715, n=57)",other_GEO,NR,auc_5y,0.86,nomogram Xiangya AUC 1y/3y/5y = 0.82/0.87/0.86,nomogram; endpoint not stated
+Deng_2022_36685901,IMvigor210 (n=248),IMvigor210,OS,auc_1y,0.74,IMvigor210: AUC 1y/3y/5y = 0.74/0.59/0.6,endpoint inferred as OS (time-dependent AUC); 5-y value written as 0.6; score alone
+Deng_2022_36685901,IMvigor210 (n=248),IMvigor210,OS,auc_3y,0.59,IMvigor210: AUC 1y/3y/5y = 0.74/0.59/0.6,endpoint inferred as OS (time-dependent AUC); 5-y value written as 0.6; score alone
+Deng_2022_36685901,IMvigor210 (n=248),IMvigor210,OS,auc_5y,0.6,IMvigor210: AUC 1y/3y/5y = 0.74/0.59/0.6,endpoint inferred as OS (time-dependent AUC); 5-y value written as 0.6; score alone
+Wang_2023_36902678,GSE13507,GSE13507,NR,auc_unspecified,0.644,"GSE13507: AUC=0.644 (Fig5B-D, Suppl Table S12)",time point and endpoint not stated; single value given although Fig 5B-D may show several time points
+Yin_2023_38229504,GSE13507,GSE13507,NR,auc_1y,0.667,GSE13507: AUC 1y/3y/5y = 0.667/0.613/0.629,endpoint not stated in index text
+Yin_2023_38229504,GSE13507,GSE13507,NR,auc_3y,0.613,GSE13507: AUC 1y/3y/5y = 0.667/0.613/0.629,endpoint not stated in index text
+Yin_2023_38229504,GSE13507,GSE13507,NR,auc_5y,0.629,GSE13507: AUC 1y/3y/5y = 0.667/0.613/0.629,endpoint not stated in index text
+Xiaoqin_2024_37740848,risk-test cohort (internal TCGA split),TCGA_internal_test,NR,auc_1y,0.653,risk-test cohort ROC AUC (1-year) 0.653,endpoint not stated
+Guo_2024_39816541,TCGA-BLCA testing subset (n=200),TCGA_internal_test,NR,auc_unspecified,0.631,testing set AUC 0.631,time point and endpoint not stated
+Guo_2024_39816541,GSE39281 (external),other_GEO,NR,auc_unspecified,0.609,GSE39281 AUC 0.609,time point not stated; endpoint not stated (log-rank was OS)
+Guo_2024_39816541,IMvigor210,IMvigor210,NR,auc_unspecified,0.563,IMvigor210 AUC 0.563,unclear whether response or survival AUC; time point not stated; score alone
+Luo_2025_40249571,GSE13507,GSE13507,NR,auc_1y,0.752,GSE13507 AUC 1y/3y/5y = 0.752/0.737/0.738,endpoint not stated in index text
+Luo_2025_40249571,GSE13507,GSE13507,NR,auc_3y,0.737,GSE13507 AUC 1y/3y/5y = 0.752/0.737/0.738,endpoint not stated in index text
+Luo_2025_40249571,GSE13507,GSE13507,NR,auc_5y,0.738,GSE13507 AUC 1y/3y/5y = 0.752/0.737/0.738,endpoint not stated in index text
+Luo_2025_40249571,GSE31684,GSE31684,NR,auc_1y,0.625,GSE31684 AUC = 0.625/0.709/0.759,endpoint not stated; times assumed 1/3/5y
+Luo_2025_40249571,GSE31684,GSE31684,NR,auc_3y,0.709,GSE31684 AUC = 0.625/0.709/0.759,endpoint not stated; times assumed 1/3/5y
+Luo_2025_40249571,GSE31684,GSE31684,NR,auc_5y,0.759,GSE31684 AUC = 0.625/0.709/0.759,endpoint not stated; times assumed 1/3/5y
+Luo_2025_40249571,GSE32984 (printed; text later says GSE32894),GSE32894,NR,auc_1y,0.81,GSE32984(/GSE32894) AUC = 0.810/0.899/0.836,GEO ID inconsistent in paper (GSE32984 vs GSE32894); mapped to GSE32894 (n=223); times assumed 1/3/5y
+Luo_2025_40249571,GSE32984 (printed; text later says GSE32894),GSE32894,NR,auc_3y,0.899,GSE32984(/GSE32894) AUC = 0.810/0.899/0.836,GEO ID inconsistent in paper (GSE32984 vs GSE32894); mapped to GSE32894 (n=223); times assumed 1/3/5y
+Luo_2025_40249571,GSE32984 (printed; text later says GSE32894),GSE32894,NR,auc_5y,0.836,GSE32984(/GSE32894) AUC = 0.810/0.899/0.836,GEO ID inconsistent in paper (GSE32984 vs GSE32894); mapped to GSE32894 (n=223); times assumed 1/3/5y
+Luo_2025_40249571,GSE48276 (as printed; possibly GSE48075),other_GEO,NR,auc_3y,0.569,GSE48276 AUC = NA/0.569/0.674,GEO ID as printed may intend GSE48075 (n=73) but unconfirmed; 1-y AUC NA; times assumed 1/3/5y
+Luo_2025_40249571,GSE48276 (as printed; possibly GSE48075),other_GEO,NR,auc_5y,0.674,GSE48276 AUC = NA/0.569/0.674,GEO ID as printed may intend GSE48075 (n=73) but unconfirmed; 1-y AUC NA; times assumed 1/3/5y
+Zheng_2022_35309900,GSE32894,GSE32894,NR,auc_1y,0.714,GSE32894: AUC 1y/2y/3y = 0.714/0.691/0.681,endpoint not stated in index text
+Zheng_2022_35309900,GSE32894,GSE32894,NR,auc_2y,0.691,GSE32894: AUC 1y/2y/3y = 0.714/0.691/0.681,endpoint not stated in index text
+Zheng_2022_35309900,GSE32894,GSE32894,NR,auc_3y,0.681,GSE32894: AUC 1y/2y/3y = 0.714/0.691/0.681,endpoint not stated in index text
+Wang_2024_38216619,GSE32894,GSE32894,NR,auc_1y,0.82,GSE32894: AUC 1y/3y/5y = 0.82/0.835/0.823,endpoint not stated in index text
+Wang_2024_38216619,GSE32894,GSE32894,NR,auc_3y,0.835,GSE32894: AUC 1y/3y/5y = 0.82/0.835/0.823,endpoint not stated in index text
+Wang_2024_38216619,GSE32894,GSE32894,NR,auc_5y,0.823,GSE32894: AUC 1y/3y/5y = 0.82/0.835/0.823,endpoint not stated in index text

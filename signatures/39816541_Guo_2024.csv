@@ -1,0 +1,12 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+39816541,CXCL12,CXCL12,,-0.4595,protective,text,
+39816541,LCN1,LCN1,,1.5529,risk,text,
+39816541,FGF10,FGF10,,-2.6484,protective,text,
+39816541,SEMA6D,SEMA6D,,0.8514,risk,text,
+39816541,CORT,CORT,,-0.8561,protective,text,
+39816541,NTF3,NTF3,,-1.4912,protective,text,
+39816541,PGR,PGR,,0.7531,risk,text,
+39816541,PTGER3,PTGER3,,0.588,risk,text,
+39816541,USP2,USP2,,0.5979,risk,text,
+39816541,JAM3,JAM3,,0.4599,risk,text,
+39816541,C7,C7,,0.4272,risk,text,

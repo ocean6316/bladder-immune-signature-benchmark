@@ -1,0 +1,5 @@
+variant,tiers,n_both_independent,n_resp_assoc_both,n_resp_assoc_any,n_better_teff_any,H3_supported,n_one_independent,n_one_resp_assoc
+zscore,complete,24,1,5,0,FALSE,26,8
+zscore,complete+approx,27,1,6,0,FALSE,28,8
+center,complete,24,0,6,0,TRUE,26,7
+center,complete+approx,27,0,7,0,TRUE,28,7

@@ -1,0 +1,17 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+32570217,CALR,CALR,,0.000964,risk,text,formula in Results "Clinical consequences assessment"
+32570217,MMP9,MMP9,,0.000387,risk,text,
+32570217,PAEP,PAEP,,0.035026,risk,text,
+32570217,RBP7,RBP7,,0.014213,risk,text,
+32570217,STAT1,STAT1,,-0.00786,protective,text,
+32570217,CACYBP,CACYBP,,0.019418,risk,text,
+32570217,AHNAK,AHNAK,,0.016702,risk,text,abstract lists as ANHAK (typo); table/formula use AHNAK
+32570217,RAC3,RAC3,,0.015394,risk,text,
+32570217,SLIT2,SLIT2,,-0.20438,protective,text,
+32570217,EDNRA,EDNRA,,0.098941,risk,text,
+32570217,IGF1,IGF1,,0.264303,risk,text,
+32570217,NAMPT,NAMPT,,0.013366,risk,text,
+32570217,NTF3,NTF3,,-0.66003,protective,text,
+32570217,PPY,PPY,,0.014214,risk,text,
+32570217,ADRB2,ADRB2,,-0.13911,protective,text,
+32570217,SH3BP2,SH3BP2,,-0.0922,protective,text,

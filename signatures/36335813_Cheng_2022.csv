@@ -1,0 +1,4 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+36335813,EMP1,EMP1,,0.1597,risk,text (Results 3.3 formula),
+36335813,ATP2A3,ATP2A3,,-0.2137,protective,text (Results 3.3 formula),
+36335813,TRAF5,TRAF5,,-0.4585,protective,text (Results 3.3 formula),

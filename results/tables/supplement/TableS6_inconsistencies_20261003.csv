@@ -1,0 +1,22 @@
+Signature,Category,Description,Identified during
+Wang 2021 (34112144),Contradictory cut-off,Methods state a Youden-index optimal cut-off; Results state the median,Extraction note; adjudication record
+Wang 2024 (38216619),Inconsistent cut-off scale,TCGA cut-off is the mean (3.552) whereas GSE32894 uses risk score < 0.2,Extraction note
+Zhou 2022 (36527532),Contradictory direction,"In IMvigor210 a higher BCSRS score is associated with better survival, opposite to TCGA/GEO",Extraction note
+Liu 2023 (36978709),Contradictory direction,"In IMvigor210 the low-risk group has worse OS, opposite to TCGA and the meta-analysis",Extraction note
+Guo 2025 (40057601),Contradictory direction,Figure 8H legend and main text describe opposite risk-score direction in responders; immunotherapy cohort not named,Adjudication record
+Wang 2024 (38216619),Contradictory direction,The IMvigor210 objective-response sentence contradicts the numbers given,Extraction note
+Dong 2021 (34512722),Contradictory gene direction,DCHS1 direction in Figure 4C differs from its coefficient sign,Extraction note
+Zhou 2022 (35280438),Inconsistent sample size,Training cohort n = 396 (Table 1 and Results) versus 399 (Table 2),Extraction note
+Jiang 2020 (32096345),Inconsistent sample size,Methods n = 385 versus Figure 1A and Results n = 384,Extraction note
+Dong 2021 (34512722),Inconsistent sample size,406 patients in the main text versus 448 in Supplementary Table 2,Extraction note
+Zou 2022 (36267410),Inconsistent sample size,Figure 2B n = 241 versus Figure 2C n = 249,Extraction note
+Yu 2022 (35023971),Inconsistent sample size,Table 1 gives 195/194/389 whereas Methods give 557 patients,Extraction note
+Deng 2021 (33747201),Inconsistent counts,Results report 54 immune-related genes and 7 transcription factors as significant; the Figure 6B legend gives different numbers,Extraction note
+Li 2020 (33323544),Point estimate incompatible with CI,"HR point estimates lie outside or at the edge of the 95% CI (2.30, CI 1.98–2.31; 2.61, CI 1.76–2.23)",Extraction note
+Guo 2025 (40057601),Inconsistent values,Training AUCs differ between Results (0.748/0.777/0.777) and Discussion (0.748/0.767/0.775),Extraction note
+Yin 2023 (38229504),Possible typographical error,HOXB3 and HOXB5 have identical coefficients (−0.2885); typesetting or extraction error to be confirmed against the original,Extraction note
+Luo 2025 (40249571),Possible typographical error,HFG in the formula is probably HGF; GEO accessions GSE32984 and GSE48276 are probably GSE32894 and GSE48075; typesetting or extraction error to be confirmed against the original,Extraction note; Step 7
+Jiang 2023 (37423913),Possible typographical error,GSE32684 in the Discussion is probably GSE31684; typesetting or extraction error to be confirmed against the original,Extraction note
+Liu 2020 (32570217),Possible typographical error,ANHAK in the abstract is probably AHNAK; typesetting or extraction error to be confirmed against the original,Extraction note
+Wu 2024 (38910160),Inconsistent terminology,The internal TCGA test set is called the training set throughout,Step 7 extraction
+Tang 2020 (32763782) / Jiang 2020 (32884943),Duplicate across papers,Two 2020 papers in different journals with different first authors report the same 10 genes and coefficients,Step 3

@@ -1,0 +1,11 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note,gene_set_name
+32884943,MMP9,MMP9,,0.0003617,risk,"text (Results 3.2, risk score formula)",,
+32884943,RBP7,RBP7,,0.0096326,risk,"text (Results 3.2, risk score formula)",,
+32884943,PDGFRA,PDGFRA,,0.0399101,risk,"text (Results 3.2, risk score formula)",,
+32884943,AHNAK,AHNAK,,0.014035,risk,"text (Results 3.2, risk score formula)",,
+32884943,OAS1,OAS1,,-0.008116,protective,"text (Results 3.2, risk score formula)",,
+32884943,OLR1,OLR1,,0.0072663,risk,"text (Results 3.2, risk score formula)",,
+32884943,RAC3,RAC3,,0.0297334,risk,"text (Results 3.2, risk score formula)",,
+32884943,SLIT2,SLIT2,,-0.209438,protective,"text (Results 3.2, risk score formula)",,
+32884943,IGF1,IGF1,,0.2684786,risk,"text (Results 3.2, risk score formula)",,
+32884943,AGTR1,AGTR1,,0.1416244,risk,"text (Results 3.2, risk score formula)",,

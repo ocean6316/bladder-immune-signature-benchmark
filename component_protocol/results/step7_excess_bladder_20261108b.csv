@@ -1,0 +1,4 @@
+cancer,stratum,label,n,observed,N4_expected_median,N4_expected_mean,N4_p95,excess_N4,excess_N4_boot_lo,excess_N4_boot_hi,N5_expected_median,N5_expected_mean,N5_p95,excess_N5,excess_N5_boot_lo,excess_N5_boot_hi,boot_B
+bladder,all,all estimable,24,0,0,0.217,1,0,0,0,0,0.191,1,0,0,0,1000
+bladder,A,layer A,7,0,0,0.102,1,0,0,0,0,0.091,1,0,0,0,1000
+bladder,B,layer B,17,0,0,0.115,1,0,0,0,0,0.1,1,0,0,0,1000

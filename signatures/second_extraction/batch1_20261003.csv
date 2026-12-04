@@ -1,0 +1,272 @@
+pmid,term,coefficient,sign,direction_stated,location,confidence,note
+32096345,CCDC80,0.07911684,+,,Results 3.3 (TIM risk score formula),high,
+32096345,CD3D,-0.053773696,−,,Results 3.3 (TIM risk score formula),high,
+32096345,CIITA,-0.088629069,−,,Results 3.3 (TIM risk score formula),high,
+32096345,FN1,0.069291126,+,,Results 3.3 (TIM risk score formula),high,
+32096345,GBP4,-0.024126876,−,,Results 3.3 (TIM risk score formula),high,
+32096345,GNLY,-0.085878795,−,,Results 3.3 (TIM risk score formula),high,
+32096345,SPINK1,-0.04982701,−,,Results 3.3 (TIM risk score formula),high,
+32096345,UBD,-0.030284238,−,,Results 3.3 (TIM risk score formula),high,
+32096345,VIM,0.030476199,+,,Results 3.3 (TIM risk score formula),high,
+32117435,RBP7,0.0044,+,,Results (Risk score formula after Fig 3),high,
+32117435,PDGFRA,0.0021,+,,Results (Risk score formula after Fig 3),high,
+32117435,AHNAK,0.0054,+,,Results (Risk score formula after Fig 3),high,
+32117435,OAS1,-0.0021,−,,Results (Risk score formula after Fig 3),high,
+32117435,RAC3,0.0043,+,,Results (Risk score formula after Fig 3),high,
+32117435,EDNRA,0.0142,+,,Results (Risk score formula after Fig 3),high,
+32117435,SH3BP2,-0.0019,−,,Results (Risk score formula after Fig 3),high,
+32570217,CALR,0.000964,+,,"Results (IRRS formula, Fig 6)",high,
+32570217,MMP9,0.000387,+,,"Results (IRRS formula, Fig 6)",high,
+32570217,PAEP,0.035026,+,,"Results (IRRS formula, Fig 6)",high,
+32570217,RBP7,0.014213,+,,"Results (IRRS formula, Fig 6)",high,
+32570217,STAT1,-0.00786,−,,"Results (IRRS formula, Fig 6)",high,
+32570217,CACYBP,0.019418,+,,"Results (IRRS formula, Fig 6)",high,
+32570217,AHNAK,0.016702,+,,"Results (IRRS formula, Fig 6)",high,
+32570217,RAC3,0.015394,+,,"Results (IRRS formula, Fig 6)",high,
+32570217,SLIT2,-0.20438,−,,"Results (IRRS formula, Fig 6)",high,
+32570217,EDNRA,0.098941,+,,"Results (IRRS formula, Fig 6)",high,
+32570217,IGF1,0.264303,+,,"Results (IRRS formula, Fig 6)",high,
+32570217,NAMPT,0.013366,+,,"Results (IRRS formula, Fig 6)",high,
+32570217,NTF3,-0.66003,−,,"Results (IRRS formula, Fig 6)",high,
+32570217,PPY,0.014214,+,,"Results (IRRS formula, Fig 6)",high,
+32570217,ADRB2,-0.13911,−,,"Results (IRRS formula, Fig 6)",high,
+32570217,SH3BP2,-0.0922,−,,"Results (IRRS formula, Fig 6)",high,
+32763782,MMP9,0.00036,+,,Results 3.6 risk score formula; Table 1,high,OAS1 printed -0.008112 in formula but -0.00812 in Table 1 (typo in formula); other coefficients agree between formula and Table 1
+32763782,RBP7,0.00963,+,,Results 3.6 risk score formula; Table 1,high,OAS1 printed -0.008112 in formula but -0.00812 in Table 1 (typo in formula); other coefficients agree between formula and Table 1
+32763782,PDGFRA,0.03991,+,,Results 3.6 risk score formula; Table 1,high,OAS1 printed -0.008112 in formula but -0.00812 in Table 1 (typo in formula); other coefficients agree between formula and Table 1
+32763782,AHNAK,0.01403,+,,Results 3.6 risk score formula; Table 1,high,OAS1 printed -0.008112 in formula but -0.00812 in Table 1 (typo in formula); other coefficients agree between formula and Table 1
+32763782,OAS1,-0.008112,−,,Results 3.6 risk score formula; Table 1,high,OAS1 printed -0.008112 in formula but -0.00812 in Table 1 (typo in formula); other coefficients agree between formula and Table 1
+32763782,OLR1,0.00727,+,,Results 3.6 risk score formula; Table 1,high,OAS1 printed -0.008112 in formula but -0.00812 in Table 1 (typo in formula); other coefficients agree between formula and Table 1
+32763782,RAC3,0.02973,+,,Results 3.6 risk score formula; Table 1,high,OAS1 printed -0.008112 in formula but -0.00812 in Table 1 (typo in formula); other coefficients agree between formula and Table 1
+32763782,SLIT2,-0.20944,−,,Results 3.6 risk score formula; Table 1,high,OAS1 printed -0.008112 in formula but -0.00812 in Table 1 (typo in formula); other coefficients agree between formula and Table 1
+32763782,IGF1,0.26848,+,,Results 3.6 risk score formula; Table 1,high,OAS1 printed -0.008112 in formula but -0.00812 in Table 1 (typo in formula); other coefficients agree between formula and Table 1
+32763782,AGTR1,0.14162,+,,Results 3.6 risk score formula; Table 1,high,OAS1 printed -0.008112 in formula but -0.00812 in Table 1 (typo in formula); other coefficients agree between formula and Table 1
+32884943,MMP9,0.0003617,+,,"Results (risk score formula, before Table 2)",high,"Published Table 2 lists unrelated genes (S100B, VAV2, TYMP, ARTN, BDNF, DKK1, AVPR2; MMP9 coef 0.000257) and does not match the formula; formula used as final model"
+32884943,RBP7,0.0096326,+,,"Results (risk score formula, before Table 2)",high,"Published Table 2 lists unrelated genes (S100B, VAV2, TYMP, ARTN, BDNF, DKK1, AVPR2; MMP9 coef 0.000257) and does not match the formula; formula used as final model"
+32884943,PDGFRA,0.0399101,+,,"Results (risk score formula, before Table 2)",high,"Published Table 2 lists unrelated genes (S100B, VAV2, TYMP, ARTN, BDNF, DKK1, AVPR2; MMP9 coef 0.000257) and does not match the formula; formula used as final model"
+32884943,AHNAK,0.014035,+,,"Results (risk score formula, before Table 2)",high,"Published Table 2 lists unrelated genes (S100B, VAV2, TYMP, ARTN, BDNF, DKK1, AVPR2; MMP9 coef 0.000257) and does not match the formula; formula used as final model"
+32884943,OAS1,-0.008116,−,,"Results (risk score formula, before Table 2)",high,"Published Table 2 lists unrelated genes (S100B, VAV2, TYMP, ARTN, BDNF, DKK1, AVPR2; MMP9 coef 0.000257) and does not match the formula; formula used as final model"
+32884943,OLR1,0.0072663,+,,"Results (risk score formula, before Table 2)",high,"Published Table 2 lists unrelated genes (S100B, VAV2, TYMP, ARTN, BDNF, DKK1, AVPR2; MMP9 coef 0.000257) and does not match the formula; formula used as final model"
+32884943,RAC3,0.0297334,+,,"Results (risk score formula, before Table 2)",high,"Published Table 2 lists unrelated genes (S100B, VAV2, TYMP, ARTN, BDNF, DKK1, AVPR2; MMP9 coef 0.000257) and does not match the formula; formula used as final model"
+32884943,SLIT2,-0.209438,−,,"Results (risk score formula, before Table 2)",high,"Published Table 2 lists unrelated genes (S100B, VAV2, TYMP, ARTN, BDNF, DKK1, AVPR2; MMP9 coef 0.000257) and does not match the formula; formula used as final model"
+32884943,IGF1,0.2684786,+,,"Results (risk score formula, before Table 2)",high,"Published Table 2 lists unrelated genes (S100B, VAV2, TYMP, ARTN, BDNF, DKK1, AVPR2; MMP9 coef 0.000257) and does not match the formula; formula used as final model"
+32884943,AGTR1,0.1416244,+,,"Results (risk score formula, before Table 2)",high,"Published Table 2 lists unrelated genes (S100B, VAV2, TYMP, ARTN, BDNF, DKK1, AVPR2; MMP9 coef 0.000257) and does not match the formula; formula used as final model"
+32841548,SULT1C2,-0.285729313,−,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+32841548,EGFL6,-0.132834959,−,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+32841548,DUSP2,-0.047080965,−,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+32841548,BLNK,-0.036593582,−,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+32841548,BATF,-0.027054952,−,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+32841548,PPFIBP2,-0.015812131,−,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+32841548,HES1,-0.00830084,−,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+32841548,THBS4,0.011476589,+,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+32841548,CPA3,0.061002869,+,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+32841548,NEFL,0.069959198,+,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+32841548,VWF,0.0806877,+,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+32841548,LRP8,0.09542848,+,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+32841548,PDGFD,0.110454703,+,,Supp Table S1 (CAM4-9-7729-s002.docx),high,13-mRNA LASSO signature; coefficients only in supplement
+33209669,TAP1,-0.000823994,−,,Table 2; Results formula (rounded values),high,Table 2 gives full precision; formula in text rounds to 6 dp (e.g. STAT1 -0.000031) and agrees in sign
+33209669,RBP7,0.003969584,+,,Table 2; Results formula (rounded values),high,Table 2 gives full precision; formula in text rounds to 6 dp (e.g. STAT1 -0.000031) and agrees in sign
+33209669,STAT1,-3.11E-05,−,,Table 2; Results formula (rounded values),high,Table 2 gives full precision; formula in text rounds to 6 dp (e.g. STAT1 -0.000031) and agrees in sign
+33209669,PDGFRA,0.005626014,+,,Table 2; Results formula (rounded values),high,Table 2 gives full precision; formula in text rounds to 6 dp (e.g. STAT1 -0.000031) and agrees in sign
+33209669,AHNAK,0.004692076,+,,Table 2; Results formula (rounded values),high,Table 2 gives full precision; formula in text rounds to 6 dp (e.g. STAT1 -0.000031) and agrees in sign
+33209669,OLR1,0.000290185,+,,Table 2; Results formula (rounded values),high,Table 2 gives full precision; formula in text rounds to 6 dp (e.g. STAT1 -0.000031) and agrees in sign
+33209669,RAC3,0.009472789,+,,Table 2; Results formula (rounded values),high,Table 2 gives full precision; formula in text rounds to 6 dp (e.g. STAT1 -0.000031) and agrees in sign
+33209669,EDNRA,0.001881597,+,,Table 2; Results formula (rounded values),high,Table 2 gives full precision; formula in text rounds to 6 dp (e.g. STAT1 -0.000031) and agrees in sign
+33209669,IGF1,0.078174754,+,,Table 2; Results formula (rounded values),high,Table 2 gives full precision; formula in text rounds to 6 dp (e.g. STAT1 -0.000031) and agrees in sign
+33209669,SH3BP2,-0.009883798,−,,Table 2; Results formula (rounded values),high,Table 2 gives full precision; formula in text rounds to 6 dp (e.g. STAT1 -0.000031) and agrees in sign
+33048468,AHNAK,0.1036,+,,"Results (risk score formula, Fig 3)",medium,Formula printed as AHNAK*0.1036-OAS1*0.114-APOBEC3H*0.0128+SCG2*0.0073-CTSE*0.0081-KIR2DS4*0.0614 with mixed hyphen/minus chars (U+2010/U+2212) used as subtraction operators; signs here derived from operators; coefficient magnitudes only printed
+33048468,OAS1,-0.114,−,,"Results (risk score formula, Fig 3)",medium,Formula printed as AHNAK*0.1036-OAS1*0.114-APOBEC3H*0.0128+SCG2*0.0073-CTSE*0.0081-KIR2DS4*0.0614 with mixed hyphen/minus chars (U+2010/U+2212) used as subtraction operators; signs here derived from operators; coefficient magnitudes only printed
+33048468,APOBEC3H,-0.0128,−,,"Results (risk score formula, Fig 3)",medium,Formula printed as AHNAK*0.1036-OAS1*0.114-APOBEC3H*0.0128+SCG2*0.0073-CTSE*0.0081-KIR2DS4*0.0614 with mixed hyphen/minus chars (U+2010/U+2212) used as subtraction operators; signs here derived from operators; coefficient magnitudes only printed
+33048468,SCG2,0.0073,+,,"Results (risk score formula, Fig 3)",medium,Formula printed as AHNAK*0.1036-OAS1*0.114-APOBEC3H*0.0128+SCG2*0.0073-CTSE*0.0081-KIR2DS4*0.0614 with mixed hyphen/minus chars (U+2010/U+2212) used as subtraction operators; signs here derived from operators; coefficient magnitudes only printed
+33048468,CTSE,-0.0081,−,,"Results (risk score formula, Fig 3)",medium,Formula printed as AHNAK*0.1036-OAS1*0.114-APOBEC3H*0.0128+SCG2*0.0073-CTSE*0.0081-KIR2DS4*0.0614 with mixed hyphen/minus chars (U+2010/U+2212) used as subtraction operators; signs here derived from operators; coefficient magnitudes only printed
+33048468,KIR2DS4,-0.0614,−,,"Results (risk score formula, Fig 3)",medium,Formula printed as AHNAK*0.1036-OAS1*0.114-APOBEC3H*0.0128+SCG2*0.0073-CTSE*0.0081-KIR2DS4*0.0614 with mixed hyphen/minus chars (U+2010/U+2212) used as subtraction operators; signs here derived from operators; coefficient magnitudes only printed
+33323544,CTSG,0.162,+,,"Results (IPM risk score formula, section after Fig 2A)",medium,"PPBP sign derived from en-dash operator: ""... + (0.164 x KRT1) – (0.326 x PPBP)""; PPBP magnitude printed as 0.326"
+33323544,TREML4,1.167,+,,"Results (IPM risk score formula, section after Fig 2A)",medium,"PPBP sign derived from en-dash operator: ""... + (0.164 x KRT1) – (0.326 x PPBP)""; PPBP magnitude printed as 0.326"
+33323544,KRT1,0.164,+,,"Results (IPM risk score formula, section after Fig 2A)",medium,"PPBP sign derived from en-dash operator: ""... + (0.164 x KRT1) – (0.326 x PPBP)""; PPBP magnitude printed as 0.326"
+33323544,PPBP,-0.326,−,,"Results (IPM risk score formula, section after Fig 2A)",medium,"PPBP sign derived from en-dash operator: ""... + (0.164 x KRT1) – (0.326 x PPBP)""; PPBP magnitude printed as 0.326"
+33391264,ORM1,-0.42,−,,Results (TIPS risk score formula); verified against Supp Table S3 (Table_3.xlsx) riskscores,high,"Expression values z-normalized (mean 0, SD 1) before scoring; formula reproduces Table S3 riskscore for first patient"
+33391264,PTHLH,0.17,+,,Results (TIPS risk score formula); verified against Supp Table S3 (Table_3.xlsx) riskscores,high,"Expression values z-normalized (mean 0, SD 1) before scoring; formula reproduces Table S3 riskscore for first patient"
+33391264,CTSE,-0.39,−,,Results (TIPS risk score formula); verified against Supp Table S3 (Table_3.xlsx) riskscores,high,"Expression values z-normalized (mean 0, SD 1) before scoring; formula reproduces Table S3 riskscore for first patient"
+33456631,AHNAK,0.0009,+,,"Results (risk score formula, after Fig 3)",high,Final 2-gene model; LASSO profile (Fig 3c) shows coefficients for 4 candidate IAGs but final signature uses 2 genes
+33456631,NR2F6,-0.0060,−,,"Results (risk score formula, after Fig 3)",high,Final 2-gene model; LASSO profile (Fig 3c) shows coefficients for 4 candidate IAGs but final signature uses 2 genes
+33465047,MMP9,0.0004,+,,"Results (prognostic index formula, Fig 4)",high,
+33465047,RBP7,0.0094,+,,"Results (prognostic index formula, Fig 4)",high,
+33465047,ADIPOQ,0.0800,+,,"Results (prognostic index formula, Fig 4)",high,
+33465047,AHNAK,0.0129,+,,"Results (prognostic index formula, Fig 4)",high,
+33465047,OAS1,-0.0163,−,,"Results (prognostic index formula, Fig 4)",high,
+33465047,RAC3,0.0266,+,,"Results (prognostic index formula, Fig 4)",high,
+33465047,SLIT2,-0.1960,−,,"Results (prognostic index formula, Fig 4)",high,
+33465047,EDNRA,0.0829,+,,"Results (prognostic index formula, Fig 4)",high,
+33465047,IL34,0.0290,+,,"Results (prognostic index formula, Fig 4)",high,
+33465047,PDGFD,0.0469,+,,"Results (prognostic index formula, Fig 4)",high,
+33465047,PPY,0.0210,+,,"Results (prognostic index formula, Fig 4)",high,
+33465047,IL17RD,0.0228,+,,"Results (prognostic index formula, Fig 4)",high,
+33816497,ANXA1,0.144493498,+,,Results (risk score formula); Table 1 coef column,high,Formula (9 dp) and Table 1 (7 dp) agree
+33816497,IL22,-0.387235675,−,,Results (risk score formula); Table 1 coef column,high,Formula (9 dp) and Table 1 (7 dp) agree
+33816497,IL9R,-0.103863619,−,,Results (risk score formula); Table 1 coef column,high,Formula (9 dp) and Table 1 (7 dp) agree
+33816497,KLRK1,-0.291034924,−,,Results (risk score formula); Table 1 coef column,high,Formula (9 dp) and Table 1 (7 dp) agree
+33816497,LRP1,0.137267967,+,,Results (risk score formula); Table 1 coef column,high,Formula (9 dp) and Table 1 (7 dp) agree
+33816497,NRG3,0.090089369,+,,Results (risk score formula); Table 1 coef column,high,Formula (9 dp) and Table 1 (7 dp) agree
+33816497,SEMA6D,0.091881101,+,,Results (risk score formula); Table 1 coef column,high,Formula (9 dp) and Table 1 (7 dp) agree
+33816497,STAP2,-0.138073124,−,,Results (risk score formula); Table 1 coef column,high,Formula (9 dp) and Table 1 (7 dp) agree
+33711453,TAP2,-0.0426,−,,Results 3.4 (risk score formula; PDF text mupdf),high,Risk/protective labels in text agree with signs
+33711453,ADIPOQ,0.0915,+,,Results 3.4 (risk score formula; PDF text mupdf),high,Risk/protective labels in text agree with signs
+33711453,AHNAK,0.0219,+,,Results 3.4 (risk score formula; PDF text mupdf),high,Risk/protective labels in text agree with signs
+33711453,RAC3,0.0273,+,,Results 3.4 (risk score formula; PDF text mupdf),high,Risk/protective labels in text agree with signs
+33711453,CORT,-0.9262,−,,Results 3.4 (risk score formula; PDF text mupdf),high,Risk/protective labels in text agree with signs
+33711453,KITLG,0.0300,+,,Results 3.4 (risk score formula; PDF text mupdf),high,Risk/protective labels in text agree with signs
+33711453,ADRB2,-0.2138,−,,Results 3.4 (risk score formula; PDF text mupdf),high,Risk/protective labels in text agree with signs
+33711453,AGTR1,0.1153,+,,Results 3.4 (risk score formula; PDF text mupdf),high,Risk/protective labels in text agree with signs
+33747201,CXCL13,-0.128,−,,Results (Construction of prognostic model; risk score formula),high,"Text prints ""prepronociceptin"" (symbol PNOC) and ""IL20RA""; the gene symbol PNOC is my mapping from the printed full name"
+33747201,PNOC,-0.129,−,,Results (Construction of prognostic model; risk score formula),high,"Text prints full name ""prepronociceptin""; symbol PNOC defined in figure-legend abbreviations"
+33747201,MAPT,0.248,+,,Results (Construction of prognostic model; risk score formula),high,"Text prints ""prepronociceptin"" (symbol PNOC) and ""IL20RA""; the gene symbol PNOC is my mapping from the printed full name"
+33747201,MICB,-0.268,−,,Results (Construction of prognostic model; risk score formula),high,"Text prints ""prepronociceptin"" (symbol PNOC) and ""IL20RA""; the gene symbol PNOC is my mapping from the printed full name"
+33747201,PTGER3,0.192,+,,Results (Construction of prognostic model; risk score formula),high,"Text prints ""prepronociceptin"" (symbol PNOC) and ""IL20RA""; the gene symbol PNOC is my mapping from the printed full name"
+33747201,IL20RA,-0.186,−,,Results (Construction of prognostic model; risk score formula),high,"Text prints ""prepronociceptin"" (symbol PNOC) and ""IL20RA""; the gene symbol PNOC is my mapping from the printed full name"
+33747201,EREG,0.0734,+,,Results (Construction of prognostic model; risk score formula),high,"Text prints ""prepronociceptin"" (symbol PNOC) and ""IL20RA""; the gene symbol PNOC is my mapping from the printed full name"
+33747201,EGR1,0.162,+,,Results (Construction of prognostic model; risk score formula),high,"Text prints ""prepronociceptin"" (symbol PNOC) and ""IL20RA""; the gene symbol PNOC is my mapping from the printed full name"
+33747201,FOSL1,0.213,+,,Results (Construction of prognostic model; risk score formula),high,"Text prints ""prepronociceptin"" (symbol PNOC) and ""IL20RA""; the gene symbol PNOC is my mapping from the printed full name"
+33937319,APOD|CD14,0.16,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,IL1B|EDNRA,-0.15,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,APOD|FAM3C,-0.11,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,IL1B|OASL,0.03,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,APOD|NR4A2,0.14,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,IL1B|OLR1,0.09,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,BPHL|BMP2,-0.04,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,IL20RA|ICAM2,-0.23,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,CCR7|CLEC11A,0.21,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,IL20RA|PTGER4,0.06,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,CSF1R|IL20RA,-0.04,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,IRF1|LYN,-0.24,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,CTSE|FABP4,-0.07,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,ISG20|CX3CL1,-0.15,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,CTSE|HLA-DMB,0.03,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,LCN2|BST2,0.20,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,CTSE|LMBR1L,-0.52,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,LCN2|S100A14,-0.17,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,CTSE|NR2F1,-0.07,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,LYZ|LTBP2,-0.20,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,CXCL10|NR2F1,0.25,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,MICA|ANGPTL4,-0.27,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,DEFB1|DKK1,-0.32,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,MMP12|IRF7,-0.16,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,DKK1|ANGPTL4,0.32,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,MMP12|MMP9,-0.06,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,EDN1|ANGPTL2,-0.02,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,MX1|GBP2,0.13,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,EDN1|ICAM2,0.04,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,MX1|TGFBR3,0.33,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,F2RL1|ANGPTL4,0.06,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,NFKBIZ|PDGFRB,-0.15,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,FGR|DKK1,0.10,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,OASL|IL2RB,0.49,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,HLA-DMA|IL4R,0.07,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,OASL|STC1,-0.10,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,HLA-DMA|SEMA3F,-0.14,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,PDGFRB|SPP1,0.00,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,HLA-DPA1|PSMD14,0.13,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,PLA2G2A|TUBB3,-0.02,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,HLA-DPA1|SEMA4B,-0.48,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,PLAU|RARRES3,-0.25,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,HLA-DQB1|HSPA2,-0.09,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,PLSCR1|PDGFRB,-0.64,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,HLA-F|CYR61,0.16,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,PTGS2|OAS1,-0.26,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,HLA-F|OAS1,0.36,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,PTGS2|SYK,0.24,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,HLA-F|PSMD3,-0.70,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,S100A14|APOBEC3C,0.11,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,HLA-G|LCN2,-0.20,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,SYK|BMP2,-0.22,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,HMOX1|JAG2,0.44,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,TINAGL1|PLTP,-0.37,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,HSPA2|F2RL1,-0.02,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,TNFSF10|SEMA4B,0.10,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,HSPA2|NCK1,-0.36,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,ULBP2|IRF5,0.11,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,IL1A|EDN1,-0.13,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,WFDC2|CCL2,-0.08,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,WNT5A|DCK,0.24,+,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+33937319,WFDC2|TGFA,-0.12,−,,Table 1 (Information of prognostic IRGP-signature),high,Pair orientation (IRG1|IRG2) as in Table 1; coefficients printed to 2 dp only (PDGFRB|SPP1 printed 0.00); no supp file with exact values
+34112144,ACAP1,-0.0589,−,,Results (Risk score formula; Fig 4C coefficient panel),high,Coefficient figure 4C not inspected; formula text used
+34112144,ADAMTS9,0.0515,+,,Results (Risk score formula; Fig 4C coefficient panel),high,Coefficient figure 4C not inspected; formula text used
+34112144,TAP1,-0.0022,−,,Results (Risk score formula; Fig 4C coefficient panel),high,Coefficient figure 4C not inspected; formula text used
+34112144,IFIT3,-0.001,−,,Results (Risk score formula; Fig 4C coefficient panel),high,Coefficient figure 4C not inspected; formula text used
+34112144,FBN1,0.0184,+,,Results (Risk score formula; Fig 4C coefficient panel),high,Coefficient figure 4C not inspected; formula text used
+34112144,FSTL1,0.0029,+,,Results (Risk score formula; Fig 4C coefficient panel),high,Coefficient figure 4C not inspected; formula text used
+34112144,COL6A2,2.4572e-06,+,,Results (Risk score formula; Fig 4C coefficient panel),high,Coefficient figure 4C not inspected; formula text used
+34266411,FCER1G|PLA2G2A,0.115,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,FCER1G|SEMA5A,0.085,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,ERAP2|CXCL13,0.025,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,ERAP2|FAM3B,0.390,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,CXCL9|PTN,-0.182,−,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,CXCL11|MMP9,-0.334,−,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,CXCL6|DES,-0.055,−,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,CXCL12|IL18,0.210,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,CXCL12|C5AR1,0.128,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,CXCL13|DEFB1,-0.010,−,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,CXCL13|CCL11,-0.087,−,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,CXCL13|GREM1,-0.112,−,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,CXCL13|PTN,-0.254,−,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,DEFB1|TNFSF13B,0.183,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,MMP9|SEMA5A,0.164,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,ISG20|DKK1,-0.183,−,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,DUOX2|DES,-0.090,−,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,PLA2G2A|CD14,-0.221,−,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,IL18|SEMA5A,0.066,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,IL18|FAM3B,0.087,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,IL18|GZMB,0.124,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,PTX3|IL10RA,0.173,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,SEMA6A|DKK1,-0.057,−,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,C5AR1|GZMB,0.091,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,DKK1|TNFSF13B,0.084,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,DKK1|VIPR1,0.007,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,DKK1|GZMB,0.097,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,GREM1|GZMB,0.082,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,IL33|GZMB,0.009,+,,Table 3 (Information on the 30 selected IRGPs),high,Pair orientation (gene pair 1|gene pair 2) as in Table 3
+34266411,CSF2RB|GZMB,<0.001,+,,Table 3 (Information on the 30 selected IRGPs),medium,"Coefficient printed as ""< 0.001"" (positive, below display precision); sign assumed positive from absence of minus"
+34354750,FGF9|MICB,0.2288,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,CMKLR1|BIRC5,0.1965,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,VIPR2|GIPR,0.3493,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,ELANE|IL9R,0.2896,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,GHR|FLT4,0.0652,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,ELANE|ANGPTL6,0.0617,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,PCSK2|FGF1,0.0177,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,RORB|GALR2,0.2577,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,EDNRB|AGER,0.0772,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,LCN6|TNFSF11,0.1041,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,MASP1|CSF2,0.1981,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,AHNAK|PSMD8,0.2832,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,IL16|APOBEC3H,0.0421,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,PDGFRA|VAV2,0.0141,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,FGF9|CST4,0.0840,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,GHR|LHB,0.0237,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,LCN6|IL13RA2,0.3899,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,OGN|NOX4,0.0529,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,SFTPD|ESM1,0.3064,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,TNC|SPP1,0.2258,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,CMTM5|MPL,0.1306,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,LTBP4|VAV2,0.1395,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,FGF13|CST4,0.0819,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,NR2F1|ESM1,0.0037,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,NR2F1|TCF7L2,0.1656,+,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,PIK3R3|RAC3,-0.1612,−,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,BMP5|OXTR,-0.2999,−,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,HLA-DOA|RAC3,-0.1058,−,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,NTF3|NOX4,-0.1384,−,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,PRF1|RAC3,-0.1295,−,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,IL10RA|TOR2A,-0.1601,−,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,LIFR|CALCRL,-0.2448,−,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,JAK2|RAC3,-0.3199,−,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,ROBO3|ESM1,-0.6215,−,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,PRKCB|DLL4,-0.2046,−,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,RBP4|RAC3,-0.5189,−,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34354750,PRKCB|FCGR3A,-0.2420,−,,Table 2 (Model information about IRGPs; Lasso coefficient),high,Pair orientation (IRG1|IRG2) as in Table 2
+34512722,DCHS1,-0.15744481,−,,Methods formula; Supp Table 1 (Table_1.DOCX),high,Formula (5 dp) and Supp Table 1 (8 dp) agree; Supp values reported
+34512722,PTGIS,0.05310281,+,,Methods formula; Supp Table 1 (Table_1.DOCX),high,Formula (5 dp) and Supp Table 1 (8 dp) agree; Supp values reported
+34512722,PTPN6,-0.32469170,−,,Methods formula; Supp Table 1 (Table_1.DOCX),high,Formula (5 dp) and Supp Table 1 (8 dp) agree; Supp values reported
+34512722,AIFM3,-0.07170157,−,,Methods formula; Supp Table 1 (Table_1.DOCX),high,Formula (5 dp) and Supp Table 1 (8 dp) agree; Supp values reported
+34512722,FLRT2,0.11454092,+,,Methods formula; Supp Table 1 (Table_1.DOCX),high,Formula (5 dp) and Supp Table 1 (8 dp) agree; Supp values reported
+34512722,PCSK5,0.04565584,+,,Methods formula; Supp Table 1 (Table_1.DOCX),high,Formula (5 dp) and Supp Table 1 (8 dp) agree; Supp values reported
+34512722,CLSTN2,0.15854682,+,,Methods formula; Supp Table 1 (Table_1.DOCX),high,Formula (5 dp) and Supp Table 1 (8 dp) agree; Supp values reported
+34512722,HSH2D,-0.11663360,−,,Methods formula; Supp Table 1 (Table_1.DOCX),high,Formula (5 dp) and Supp Table 1 (8 dp) agree; Supp values reported

@@ -1,0 +1,13 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note,gene_set_name
+33465047,MMP9,MMP9,,0.0004,risk,"text (Evaluation of clinical outcomes, formula)",,
+33465047,RBP7,RBP7,,0.0094,risk,"text (Evaluation of clinical outcomes, formula)",,
+33465047,ADIPOQ,ADIPOQ,,0.08,risk,"text (Evaluation of clinical outcomes, formula)",,
+33465047,AHNAK,AHNAK,,0.0129,risk,"text (Evaluation of clinical outcomes, formula)",,
+33465047,OAS1,OAS1,,-0.0163,protective,"text (Evaluation of clinical outcomes, formula)",,
+33465047,RAC3,RAC3,,0.0266,risk,"text (Evaluation of clinical outcomes, formula)",,
+33465047,SLIT2,SLIT2,,-0.196,protective,"text (Evaluation of clinical outcomes, formula)",,
+33465047,EDNRA,EDNRA,,0.0829,risk,"text (Evaluation of clinical outcomes, formula)",,
+33465047,IL34,IL34,,0.029,risk,"text (Evaluation of clinical outcomes, formula)",,
+33465047,PDGFD,PDGFD,,0.0469,risk,"text (Evaluation of clinical outcomes, formula)",,
+33465047,PPY,PPY,,0.021,risk,"text (Evaluation of clinical outcomes, formula)",,
+33465047,IL17RD,IL17RD,,0.0228,risk,"text (Evaluation of clinical outcomes, formula)",,

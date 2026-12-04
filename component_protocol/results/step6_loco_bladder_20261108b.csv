@@ -1,0 +1,2 @@
+cancer,n_estimable,n_opposing,threshold_min_opposing,n_loco_feasible_frozen,n_loco_feasible_frozen_layer_A,n_opposing_and_loco_feasible,status,rule
+bladder,24,0,8,20,5,0,not_applicable,"plan v4 1.3 F-H3: n_opposing < 8 -> no judgement, record not applicable; 1.4: record not applicable, not unsupported"

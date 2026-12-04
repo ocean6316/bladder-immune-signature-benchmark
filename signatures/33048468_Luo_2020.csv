@@ -1,0 +1,7 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+33048468,AHNAK,AHNAK,,0.1036,risk,text,LASSO Cox coefficient from risk-score formula in Results
+33048468,OAS1,OAS1,,-0.114,protective,text,LASSO Cox coefficient from risk-score formula in Results
+33048468,APOBEC3H,APOBEC3H,,-0.0128,protective,text,LASSO Cox coefficient from risk-score formula in Results
+33048468,SCG2,SCG2,,0.0073,risk,text,LASSO Cox coefficient from risk-score formula in Results
+33048468,CTSE,CTSE,,-0.0081,protective,text,LASSO Cox coefficient from risk-score formula in Results
+33048468,KIR2DS4,KIR2DS4,,-0.0614,protective,text,LASSO Cox coefficient from risk-score formula in Results

@@ -1,0 +1,7 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note,gene_set_name
+35223828,COL2A1,COL2A1,,NA,NR,Supplementary Table S1,"gene set score model(ssGSEA),coefficient不適用故填NA",MHC-II protein binding pathway (MSigDB)
+35223828,FCRL6,FCRL6,,NA,NR,Supplementary Table S1,"gene set score model(ssGSEA),coefficient不適用故填NA",MHC-II protein binding pathway (MSigDB)
+35223828,LAG3,LAG3,,NA,NR,Supplementary Table S1,"gene set score model(ssGSEA),coefficient不適用故填NA",MHC-II protein binding pathway (MSigDB)
+35223828,CD4,CD4,,NA,NR,Supplementary Table S1,"gene set score model(ssGSEA),coefficient不適用故填NA",MHC-II protein binding pathway (MSigDB)
+35223828,CD74,CD74,,NA,NR,Supplementary Table S1,"gene set score model(ssGSEA),coefficient不適用故填NA",MHC-II protein binding pathway (MSigDB)
+35223828,CD81,CD81,,NA,NR,Supplementary Table S1,"gene set score model(ssGSEA),coefficient不適用故填NA",MHC-II protein binding pathway (MSigDB)

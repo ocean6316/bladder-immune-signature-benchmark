@@ -1,0 +1,5 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+38073378,PSMC1,PSMC1,,0.793,risk,text (Results 3.2 formula),gene with largest coefficient; selected for in vitro functional validation (knockdown assays)
+38073378,RAC3,RAC3,,0.514,risk,text (Results 3.2 formula),
+38073378,ROBO2,ROBO2,,0.456,risk,text (Results 3.2 formula),
+38073378,ITGB3,ITGB3,,0.397,risk,text (Results 3.2 formula),

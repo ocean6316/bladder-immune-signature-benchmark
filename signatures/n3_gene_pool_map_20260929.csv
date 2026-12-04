@@ -1,0 +1,65 @@
+signature_id,n3_pool,rationale,gene_source_set
+Wang_2021_34112144,GENOME,ESTIMATE-derived DEG/WGCNA from whole transcriptome,"ESTIMATE (immune/stromal/ESTIMATE score) -derived WGCNA modules correlated with TME scores (4 of 8 TME-score-correlated modules further GO-confirmed as TME-associated: magenta, brown, yellow, purple)"
+Xu_2022_35299749,GENOME,TME-related 4061-gene compiled list not publicly reconstructable; approximated by genome,"TME-related genes compiled from published studies (refs 17-23), n=4061 (Supplementary Table S1)"
+Jiang_2022_35646934,GENOME,DEGs between immune-score clusters (data-driven),"DEGs between ESTIMATE/CIBERSORT-based immune-score clusters (ImmuneScoreH vs ImmuneScoreL), n=22 (Supplementary Table S1)"
+Yao_2022_36147509,GENOME,TME-related 4061-gene compiled list not reconstructable; genome,"TME-related genes compiled from multiple prior studies, n=4061 (Supplementary Table S1)"
+Shen_2023_37965307,GENOME,TME-related 4061-gene compiled list not reconstructable; genome,"TME-related genes from MSigDB, n=4061"
+Zhou_2022_36527532,IMMPORT,narrow immune sub-list (CellAge senescence x B-cell scRNA markers) not reconstructable; ImmPort approximation,scRNA marker (CellAge senescence database n=279 genes intersected with scRNA-seq B-cell marker genes from GSM4307111 n=472 DEGs) = 12 candidate B cell senescence-related genes
+Li_2023_36973645,GENOME,TIL-score-correlated genes (data-driven),"Tumor-infiltrating-lymphocyte-related genes (TILRGs) defined by Pearson correlation of gene expression with ssGSEA-derived TIL infiltration score (p<0.001, cor>0.5), n=1555"
+Shi_2023_37244876,IMMPORT,T-cell scRNA markers not reconstructable; ImmPort approximation,"192 T-cell marker genes from scRNA-seq (GSE145281, 4 BLCA blood samples; SingleR annotation, |log2FC|>1 & adj.P<0.05)"
+Jiang_2023_37423913,IMMPORT,macrophage scRNA markers x senescence not reconstructable; ImmPort approximation,scRNA marker (1044 macrophage cell markers from GSE145137 scRNA-seq of a primary BLCA sample) intersected with CellAge senescence database (n=279 genes) = 23 overlapping macrophage-senescence-related candidate genes
+Lin_2023_37578544,GENOME,CIBERSORT CD8 correlation genes (data-driven),"CIBERSORT-derived (CD8+ T cell infiltration-related genes screened via CIBERSORT deconvolution of 22 immune cell types plus Spearman correlation with CD8+ T cell fraction, |r|>0.4 and P<0.001) = 118 candidate genes"
+Yan_2024_38789872,GENOME,DEGs between NMF subtypes (data-driven),"31 T cell proliferation-related regulator genes (TRGs, retrieved from Legut et al. 2022 Nature, ref [15]) used for NMF subtyping; DEGs between resulting subtypes used as candidate pool for the prognostic model"
+Guan_2025_40662745,IMMPORT,"myeloid differentiation genes, source NR; ImmPort approximation","myeloid cell differentiation-related genes (MCDGs), source gene list NR"
+Huang_2026_41337795,IMMPORT,ImmPort NK genes + GO NK sets; ImmPort approximation,"ImmPort (134 NK cell-related genes) + MSigDB GO gene sets associated with NATURAL_KILLER_CELL (18 pathways, 397 genes); after removing duplicates, 244 candidate genes"
+Chen_2023_37063886,NA,random survival forest; not evaluable,WGCNA hub genes correlated with ssGSEA-based immune-infiltration consensus clusters (28 immune-cell signatures from Charoentong et al.)
+Wu_2024_38910160,IMMPORT,ImmPort,ImmPort (via intersection with NMF-subtype DEGs)
+Chen_2024_39160525,IMMPORT,68 literature-curated immune checkpoint genes not reconstructable; ImmPort approximation,"checkpoint genes (68 ICGs, PubMed關鍵字收集)"
+Zhang_2021_33937319,NA,gene pair: N3 not applicable,ImmPort (1811 IRGs)
+Fu_2021_34266411,NA,gene pair: N3 not applicable,ImmPort
+Xiong_2021_34354750,NA,gene pair: N3 not applicable,ImmPort
+Zheng_2021_34899849,NA,gene pair: N3 not applicable,ImmPort (2498 IRGs)
+Zhou_2022_35280438,NA,gene pair: N3 not applicable,MSigDB senescence-related genes (590) intersected with ImmPort immune-related genes (1793) = 105 immunosenescence-related genes
+Zhou_2023_37379131,NA,gene pair: N3 not applicable,"scRNA marker (472 B cell marker genes from scRNA-seq of a primary BLCA sample, GSE145137/GSM4307111) intersected with TCGA tumor-vs-paracarcinoma DEGs (13012 genes, edgeR |logFC|>0.5, FDR<0.05) = 163 candidate genes"
+Zhou_2024_38848880,NA,gene pair: N3 not applicable,"literature-retrieval-derived BEX feature genes (32 genes, from Roe 2022) filtered through unsupervised clustering (NMF on the 32 BEX feature genes, TCGA-BLCA n=399, 2 clusters C1/C2) + genomic difference detection (8460 DEGs between C1/C2; 13012 DEGs between adjacent-normal and BLCA tissues) + scRNA-seq B-cell marker genes (472 genes from GSE145137, primary BLCA sample) = 39 BEX-related genes (consistent intersection of the above)"
+Yi_2022_35223828,NA,gene set ssGSEA: N3 not applicable,MSigDB (MHC-II protein binding pathway gene set)
+Zhou_2024_39430822,NA,normal-tissue gene-set model; not reproducible,MSigDB C7 immunologic signatures + Hallmark gene sets (共4922個基因集)
+Jiang_2020_32096345,GENOME,immune-infiltration DEGs (data-driven),immune infiltration DEGs (282 DEGs from ssGSEA-defined high/median/low infiltration groups)
+Qiu_2020_32117435,IMMPORT,ImmPort,ImmPort
+Liu_2020_32570217,IMMPORT,ImmPort,ImmPort
+Tang_2020_32763782,IMMPORT,ImmPort,"ImmPort (immune-system-related genes, IRGs)"
+Wang_2020_32841548,IMMPORT,published immune gene list; ImmPort approximation,"published immune-related gene list (原文ref.29,非ImmPort)"
+Jiang_2020_32884943,IMMPORT,ImmPort,ImmPort
+Luo_2020_33048468,IMMPORT,ImmPort,ImmPort
+Xing_2020_33209669,IMMPORT,"immune-related genes, source NR; ImmPort approximation","NR (正文稱immune-related genes,未明確指出來源資料庫)"
+Li_2020_33323544,IMMPORT,immune GO-BP genes (MSigDB c5.bp); ImmPort (GO/Reactome-based) approximation,"immune-associated genes from 15 inhibited GSEA biological processes (TP53-mut vs wild-type MIBC), MSigDB c5.bp"
+Wu_2020_33391264,IMMPORT,ImmPort,ImmPort (DEIGs between TP53-mutant vs wild-type MIBC)
+Shen_2020_33456631,IMMPORT,ImmPort,ImmPort
+Jin_2021_33465047,IMMPORT,ImmPort,ImmPort
+Lv_2021_33711453,IMMPORT,ImmPort,"ImmPort (2498 immune-related genes, IRGs)"
+Deng_2021_33747201,IMMPORT,ImmPort + TFs; ImmPort (immune part),"ImmPort IRG (2498 genes, immunological signature gene set from MSigDB) + Cistrome tumor-related TFs (318 genes)"
+Li_2021_33816497,IMMPORT,ImmPort + InnateDB; ImmPort,ImmPort + InnateDB immune gene sets
+Dong_2021_34512722,IMMPORT,InnateDB; ImmPort approximation,InnateDB immune-related genes
+Zhang_2022_34530089,IMMPORT,ImmPort,ImmPort (immune-related genes)
+Wang_2022_35169299,IMMPORT,source NR (no full text); ImmPort approximation,NR
+Wang_2022_35251120,IMMPORT,ImmPort,ImmPort
+Jiang_2022_35725413,IMMPORT,proteomics immune-related DEPs; ImmPort approximation,"proteomics-derived immune-related DEPs (in-house LC-MS, 9 pairs)"
+Zhang_2022_35958586,IMMPORT,ImmPort,ImmPort
+Xing_2022_36030212,IMMPORT,ImmPort x immune-subtype DEGs; ImmPort,ImmPort immune gene list (2483 genes) intersected with DEGs between ssGSEA-defined immune subtypes (478 immune DEGs)
+Zou_2022_36267410,GENOME,CIBERSORT cluster WGCNA hub genes (data-driven),CIBERSORT-derived TME immune-cell clusters > WGCNA hub genes (134 genes: 86 green module + 48 blue module)
+Cheng_2022_36335813,GENOME,ESTIMATE-correlated WGCNA module (data-driven),"WGCNA-derived immune-related module (turquoise module, 1368 genes, correlated with ESTIMATE Stromal/Immune/ESTIMATE scores)"
+Zhang_2022_36421685,IMMPORT,ImmPort x immune-subtype DEGs; ImmPort,ImmPort immune gene list intersected with DEGs between ssGSEA-defined Immunity_H vs Immunity_L TCGA-BLCA subtypes (DEIGs)
+Deng_2022_36685901,IMMPORT,literature IFN-gamma gene list not reconstructable; ImmPort approximation,"IFN-γ-related gene list compiled from prior literature (Gao et al. 2016; Hu et al. 2020), not ImmPort"
+Wang_2023_36902678,IMMPORT,ImmPort x DEGs; ImmPort,"ImmPort immune gene list intersected with TCGA tumor-vs-normal DEGs, expanded via STRING PPI reference set, then filtered through WGCNA hub-gene network"
+Liu_2023_36978709,IMMPORT,ImmPort,ImmPort (IRGs differentially expressed between luminal and basal molecular subtypes)
+Xu_2023_37301098,IMMPORT,immune GO-BP GSEA core genes; ImmPort approximation,immune-related core genes from GSEA (1355 genes underlying 359 immune-related biological processes significantly enriched in wild-type FGFR3 vs mFGFR3 comparison)
+Liu_2023_38073378,IMMPORT,"6196 immune-related genes, source NR; ImmPort approximation",immune-related genes (pool of 6196 IRGs; source database not explicitly named in text)
+Yin_2023_38229504,GENOME,immune-cell-correlated WGCNA modules (data-driven),"WGCNA modules correlated with 5 key immune cells (ssGSEA of 16 immune cell types), not ImmPort-based"
+Xiaoqin_2024_37740848,IMMPORT,ImmPort,"ImmPort (2484 immune-associated genes, IAGs) via WGCNA (1353 IAGs used); + mRNA-correlated lncRNAs"
+Guo_2024_39816541,IMMPORT,InnateDB + ImmPort; ImmPort,"InnateDB + ImmPort (2,660 immune genes)"
+Luo_2025_40249571,IMMPORT,ImmPort x exoRBase x DEGs; ImmPort,ImmPort (immune genes) intersected with exoRBase 2.0 (exosome-encapsulated genes) and DEGs (TCGA tumor vs normal)
+Yu_2022_35023971,GENOME,"HADb autophagy x immune/autophagy-cluster DEGs; HADb not available, immune part data-driven; genome","Autophagy genes (HADb, 232 ARGs) intersected with immune-cluster-related and autophagy-cluster-related DEGs (501 'autophagy-immune genes')"
+Zhou_2023_37954600,IMMPORT,tryptophan metabolism x immune lists (ImmPort+TISIDB+InnateDB) x DEGs; immune part ImmPort approximation,"Tryptophan metabolism genes (MSigDB, n=61) intersected with immune genes (ImmPort+TISIDB+InnateDB, n=2991) and DEGs (TCGA tumor vs normal, DESeq2) -> 6 crossover genes (TDO2, ACAT1, IDO1, KMO, KYNU, NAMPT)"
+Guo_2025_40057601,GENOME,disulfidptosis WGCNA module x DEGs (data-driven),"WGCNA Turquoise module (6080 genes, most positively correlated with disulfidptosis phenotype, cor=0.2, p=1e-4) intersected with DEGs (TCGA tumor vs normal, |log2FC|>2, FDR<0.05) and immune-related genes -> 135 crossed genes"
+Zheng_2022_35309900,HALLMARK_INFLAMMATORY_RESPONSE,"MSigDB HALLMARK_INFLAMMATORY_RESPONSE (exact, msigdbr)","MSigDB HALLMARK_INFLAMMATORY_RESPONSE (M5932, 200 genes)"
+Wang_2024_38216619,IMMPORT,NCBI inflammation genes + published panel (2343) not reconstructable; ImmPort approximation,combined NCBI-Gene inflammation-associated genes + a published inflammation gene panel (2343 genes total)

@@ -1,0 +1,11 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+36147509,PFKFB4,PFKFB4,,0.156,risk,text,
+36147509,P4HB,P4HB,,0.37,risk,text,
+36147509,OR2B6,OR2B6,,-0.528,protective,text,
+36147509,OCIAD2,OCIAD2,,-0.298,protective,text,
+36147509,OAS1,OAS1,,-0.226,protective,text,
+36147509,KCNJ15,KCNJ15,,-0.105,protective,text,
+36147509,AHNAK,AHNAK,,0.21,risk,text,
+36147509,RAC3,RAC3,,0.223,risk,text,
+36147509,EMP1,EMP1,,0.15,risk,text,
+36147509,PRKY,PRKY,,-0.141,protective,text,

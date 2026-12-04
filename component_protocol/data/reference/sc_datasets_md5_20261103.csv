@@ -1,0 +1,4 @@
+dataset,file,size_bytes,md5,source_url,download_date
+bladder_Chen2020,data/raw/bladder_Chen2020/41467_2020_18916_MOESM2_ESM.zip,444684410,81269a3952304d99c33cfb22659d5d0f,https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-18916-5/MediaObjects/41467_2020_18916_MOESM2_ESM.zip,2026-11-03
+bladder_Gouin2021_MIBC,data/raw/bladder_Gouin2021/GSE169379_MIBC_snSeq.h5ad.gz,473158739,5485246ab7ca0bb70714fd5db80fa852,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169379/suppl/GSE169379_MIBC_snSeq.h5ad.gz,2026-11-03
+bladder_Gouin2021_non_tumor,data/raw/bladder_Gouin2021/GSE169379_non_tumor_snSeq.h5ad.gz,87784694,74043c495414200b1e7231a50eb02ae5,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169379/suppl/GSE169379_non_tumor_snSeq.h5ad.gz,2026-11-03

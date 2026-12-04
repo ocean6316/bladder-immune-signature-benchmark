@@ -1,0 +1,6 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+36973645,EFEMP1,EFEMP1,,0.141,risk,text,
+36973645,ANKRD44,ANKRD44,,-1.057,protective,text,
+36973645,IGF1,IGF1,,0.727,risk,text,
+36973645,ATP8B2,ATP8B2,,0.321,risk,text,
+36973645,SNAI3,SNAI3,,-0.66,protective,text,

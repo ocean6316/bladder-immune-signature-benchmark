@@ -1,0 +1,63 @@
+Signature,Set,Kruskal-Wallis p,BH p (subtype),ε²,Highest,Lowest,ρ with cT,Jonckheere p,BH p (cT),ρ with T-effector,"ε², centring-only","BH p (subtype), centring-only","ρ with cT, centring-only","BH p (cT), centring-only"
+T-effector (reference),Reference,1.6e-20,"",0.314,Claudin Low,Luminal,-0.00,0.98,"",1.00,"","","",""
+meta-PCNA (reference),Reference,0.007,"",0.040,Claudin Low,Infiltrated Luminal,-0.20,0.00066,"",0.14,"","","",""
+Consensus score (reference),Reference,1.2e-08,"",0.131,Claudin Low,Luminal,0.02,0.74,"",-0.15,"","","",""
+Luo 2025 (40249571),"Main (complete, deduplicated)",1.3e-21,7.2e-20,0.330,Claudin Low,Luminal,0.06,0.26,0.67,0.47,0.512,9.2e-32,0.15,0.2
+Qiu 2020 (32117435),"Main (complete, deduplicated)",4.3e-19,1.2e-17,0.292,Claudin Low,Luminal,0.08,0.19,0.54,0.21,0.328,3.2e-20,0.11,0.5
+Jiang 2023 (37423913),"Main (complete, deduplicated)",4.1e-18,7.4e-17,0.277,Claudin Low,Luminal,-0.03,0.65,0.84,0.31,0.217,2.5e-13,-0.03,0.78
+Yi 2022 (35223828),"Main (complete, deduplicated)",1.9e-15,2.6e-14,0.236,Claudin Low,Luminal,-0.05,0.36,0.67,0.61,0.236,1.7e-14,-0.05,0.67
+Xing 2022 (36030212),"Main (complete, deduplicated)",1.4e-14,1.5e-13,0.222,Claudin Low,Luminal,0.08,0.18,0.54,0.04,0.282,2.4e-17,0.05,0.71
+Zhang 2022 (36421685),"Main (complete, deduplicated)",7.5e-12,6.5e-11,0.180,Claudin Low,Luminal,0.10,0.098,0.37,-0.03,0.094,5.7e-06,0.07,0.57
+Zhou 2024 (38848880),"Main (complete, deduplicated)",8.5e-12,6.5e-11,0.180,Claudin Low,Luminal,0.08,0.16,0.53,-0.03,0.180,3.5e-11,0.08,0.5
+Fu 2021 (34266411),"Main (complete, deduplicated)",6.9e-11,4.7e-10,0.165,Claudin Low,Luminal,-0.03,0.55,0.76,-0.01,0.165,2.3e-10,-0.03,0.77
+Lin 2023 (37578544),"Main (complete, deduplicated)",4.1e-10,2.5e-09,0.153,Luminal,Claudin Low,-0.00,0.93,0.94,-0.62,0.130,3.4e-08,-0.02,0.82
+Zheng 2021 (34899849),"Main (complete, deduplicated)",3.4e-09,1.8e-08,0.139,Claudin Low,Luminal,0.09,0.1,0.37,-0.01,0.139,9.3e-09,0.09,0.5
+Xu 2023 (37301098),"Main (complete, deduplicated)",5.5e-09,2.7e-08,0.136,Claudin Low,Luminal,-0.04,0.51,0.76,0.20,0.205,1.3e-12,0.04,0.75
+Chen 2024 (39160525),"Main (complete, deduplicated)",6.6e-09,3e-08,0.135,Claudin Low,Luminal,0.10,0.075,0.34,-0.14,0.072,0.00012,0.06,0.65
+Jiang 2022 (35725413),"Main (complete, deduplicated)",1e-08,4.3e-08,0.132,Claudin Low,Luminal,0.12,0.04,0.34,0.16,0.264,3.1e-16,0.12,0.46
+Luo 2020 (33048468),"Main (complete, deduplicated)",1.4e-07,5.4e-07,0.114,Claudin Low,Luminal,-0.01,0.84,0.9,-0.06,0.193,7.1e-12,0.03,0.77
+Shen 2020 (33456631),"Main (complete, deduplicated)",1.7e-07,5.9e-07,0.113,Claudin Low,Luminal,0.21,0.00037,0.02,0.13,0.180,3.5e-11,0.23,0.0041
+Zou 2022 (36267410),"Main (complete, deduplicated)",1.7e-07,5.9e-07,0.113,Claudin Low,Luminal,0.06,0.32,0.67,0.01,0.136,1.4e-08,0.03,0.77
+Jiang 2022 (35646934),"Main (complete, deduplicated)",4.2e-07,1.3e-06,0.107,Claudin Low,Luminal,0.06,0.31,0.67,-0.08,0.081,3.2e-05,0.06,0.65
+Wu 2020 (33391264),"Main (complete, deduplicated)",4.3e-07,1.3e-06,0.107,Claudin Low,Luminal,0.06,0.31,0.67,0.19,0.168,1.6e-10,0.07,0.57
+Wang 2022 (35251120),"Main (complete, deduplicated)",5.3e-07,1.5e-06,0.105,Claudin Low,Luminal,-0.02,0.73,0.88,0.18,0.190,8.8e-12,0.03,0.78
+Zhou 2022 (36527532),"Main (complete, deduplicated)",3e-06,8e-06,0.094,Claudin Low,Luminal,0.06,0.29,0.67,0.17,0.123,9.2e-08,0.06,0.65
+Zhang 2022 (35958586),"Main (complete, deduplicated)",4.2e-06,1.1e-05,0.091,Claudin Low,Luminal,-0.01,0.86,0.91,0.01,0.114,3.2e-07,0.02,0.82
+Xiong 2021 (34354750),"Main (complete, deduplicated)",7.7e-06,1.9e-05,0.087,Claudin Low,Luminal,0.01,0.78,0.9,0.06,0.087,1.5e-05,0.01,0.82
+Shen 2023 (37965307),"Main (complete, deduplicated)",1.1e-05,2.5e-05,0.085,Claudin Low,Luminal,-0.01,0.82,0.9,-0.13,0.038,0.012,0.04,0.75
+Yao 2022 (36147509),"Main (complete, deduplicated)",1.4e-05,3.1e-05,0.083,Claudin Low,Luminal,-0.13,0.027,0.32,0.12,0.147,3.2e-09,-0.09,0.5
+Wang 2020 (32841548),"Main (complete, deduplicated)",8.7e-05,0.00019,0.070,Claudin Low,Luminal,0.08,0.17,0.54,0.09,0.177,4.5e-11,0.10,0.5
+Liu 2023 (38073378),"Main (complete, deduplicated)",9.5e-05,2e-04,0.070,Claudin Low,Infiltrated Luminal,-0.12,0.029,0.32,0.22,0.086,1.7e-05,-0.12,0.46
+Zhou 2023 (37379131),"Main (complete, deduplicated)",1e-04,2e-04,0.069,Basal,Luminal,0.04,0.47,0.76,0.01,0.069,0.00016,0.04,0.75
+Yan 2024 (38789872),"Main (complete, deduplicated)",0.00025,0.00048,0.063,Claudin Low,Luminal,0.10,0.075,0.34,0.05,0.071,0.00013,0.08,0.5
+Li 2021 (33816497),"Main (complete, deduplicated)",0.00028,0.00052,0.062,Claudin Low,Luminal,0.12,0.046,0.34,-0.14,0.191,8.3e-12,0.08,0.5
+Li 2023 (36973645),"Main (complete, deduplicated)",0.00039,7e-04,0.060,Luminal,Claudin Low,0.03,0.55,0.76,-0.37,0.014,0.26,0.06,0.65
+Zhou 2022 (35280438),"Main (complete, deduplicated)",0.00084,0.0015,0.055,Basal,Infiltrated Luminal,0.02,0.68,0.85,-0.14,0.055,0.0012,0.02,0.8
+Xing 2020 (33209669),"Main (complete, deduplicated)",0.0011,0.0019,0.053,Infiltrated Luminal,Luminal,0.06,0.27,0.67,0.17,0.070,0.00015,0.09,0.5
+Xu 2022 (35299749),"Main (complete, deduplicated)",0.0016,0.0026,0.050,Basal,Luminal,0.11,0.067,0.34,-0.09,0.067,0.00021,0.04,0.75
+Wang 2023 (36902678),"Main (complete, deduplicated)",0.003,0.0047,0.046,Claudin Low,Luminal,0.04,0.48,0.76,0.03,0.139,9.3e-09,-0.02,0.82
+Jiang 2020 (32096345),"Main (complete, deduplicated)",0.0035,0.0054,0.045,Claudin Low,Luminal,0.03,0.65,0.84,-0.41,0.424,2.6e-26,0.09,0.5
+Deng 2021 (33747201),"Main (complete, deduplicated)",0.0054,0.0081,0.042,Claudin Low,Luminal,0.10,0.095,0.37,-0.09,0.098,3.3e-06,0.17,0.084
+Yu 2022 (35023971),"Main (complete, deduplicated)",0.009,0.013,0.038,Infiltrated Luminal,Claudin Low,-0.05,0.37,0.67,-0.36,0.050,0.0022,-0.07,0.57
+Li 2020 (33323544),"Main (complete, deduplicated)",0.012,0.016,0.036,Basal,Luminal,0.02,0.73,0.88,0.05,0.048,0.0032,0.04,0.75
+Wang 2021 (34112144),"Main (complete, deduplicated)",0.013,0.018,0.035,Infiltrated Luminal,Claudin Low,0.00,0.93,0.94,-0.36,0.065,0.00027,0.01,0.89
+Lv 2021 (33711453),"Main (complete, deduplicated)",0.065,0.088,0.024,Infiltrated Luminal,Luminal,0.04,0.47,0.76,-0.05,0.022,0.1,0.04,0.75
+Dong 2021 (34512722),"Main (complete, deduplicated)",0.085,0.11,0.022,Basal,Infiltrated Luminal,0.05,0.39,0.68,-0.15,0.031,0.032,0.06,0.65
+Wu 2024 (38910160),"Main (complete, deduplicated)",0.12,0.15,0.019,Infiltrated Luminal,Basal,-0.03,0.55,0.76,-0.19,0.142,7e-09,0.07,0.57
+Cheng 2022 (36335813),"Main (complete, deduplicated)",0.13,0.16,0.019,Luminal,Infiltrated Luminal,0.04,0.49,0.76,-0.21,0.018,0.16,0.05,0.67
+Guo 2024 (39816541),"Main (complete, deduplicated)",0.13,0.16,0.019,Claudin Low,Luminal,-0.03,0.57,0.76,0.00,0.017,0.19,-0.00,0.99
+Yin 2023 (38229504),"Main (complete, deduplicated)",0.15,0.17,0.018,Claudin Low,Infiltrated Luminal,0.02,0.76,0.89,-0.22,0.014,0.25,0.02,0.82
+Zhang 2021 (33937319),"Main (complete, deduplicated)",0.19,0.22,0.016,Claudin Low,Luminal,0.10,0.074,0.34,-0.05,0.016,0.21,0.10,0.5
+Zhang 2022 (34530089),"Main (complete, deduplicated)",0.22,0.25,0.014,Claudin Low,Basal,-0.11,0.075,0.34,-0.01,0.075,8e-05,-0.03,0.77
+Tang 2020 (32763782),"Main (complete, deduplicated)",0.24,0.27,0.014,Basal,Claudin Low,0.05,0.37,0.67,0.06,0.034,0.02,0.09,0.5
+Guo 2025 (40057601),"Main (complete, deduplicated)",0.34,0.37,0.011,Infiltrated Luminal,Claudin Low,0.06,0.33,0.67,-0.27,0.012,0.3,0.05,0.69
+Huang 2026 (41337795),"Main (complete, deduplicated)",0.45,0.49,0.009,Basal,Claudin Low,-0.14,0.019,0.32,-0.04,0.006,0.58,-0.10,0.5
+Liu 2020 (32570217),"Main (complete, deduplicated)",0.46,0.49,0.009,Basal,Claudin Low,0.01,0.94,0.94,-0.05,0.016,0.2,0.05,0.67
+Deng 2022 (36685901),"Main (complete, deduplicated)",0.5,0.52,0.008,Basal,Luminal,0.05,0.34,0.67,-0.42,0.038,0.012,0.02,0.82
+Jin 2021 (33465047),"Main (complete, deduplicated)",0.6,0.61,0.006,Luminal,Infiltrated Luminal,-0.14,0.021,0.32,-0.04,0.018,0.16,-0.08,0.57
+Shi 2023 (37244876),"Main (complete, deduplicated)",0.93,0.93,0.002,Claudin Low,Infiltrated Luminal,-0.01,0.81,0.9,-0.38,0.010,0.41,-0.03,0.79
+Zheng 2022 (35309900),Approximate (no BH),7.2e-29,"",0.441,Claudin Low,Luminal,0.14,0.02,"",0.34,0.453,"",0.14,""
+Xiaoqin 2024 (37740848),Approximate (no BH),3.6e-15,"",0.231,Claudin Low,Luminal,0.03,0.63,"",0.28,0.232,"",0.04,""
+Wang 2024 (38216619),Approximate (no BH),2.3e-09,"",0.142,Infiltrated Luminal,Luminal,-0.01,0.92,"",0.06,0.101,"",-0.06,""
+Liu 2023 (36978709),Approximate (no BH),3.4e-05,"",0.077,Luminal,Claudin Low,-0.00,0.96,"",-0.74,0.009,"",0.00,""
+Zhou 2023 (37954600),Approximate (no BH),0.37,"",0.010,Infiltrated Luminal,Claudin Low,0.03,0.61,"",-0.21,0.012,"",0.03,""

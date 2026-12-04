@@ -1,0 +1,65 @@
+pmid,first_author,year,pmcid,is_open_access,fulltext_xml_downloaded,has_tables,supp_files,pdf_downloaded,oa_url,note
+38910160,Wu J,2024,PMC11194261,Y,1,0,41598_2024_65198_MOESM1_ESM.xlsx;41598_2024_65198_MOESM2_ESM.docx;41598_2024_65198_MOESM3_ESM.docx;41598_2024_65198_MOESM4_ESM.docx;41598_2024_65198_MOESM5_ESM.docx;41598_2024_65198_MOESM6_ESM.docx,0,,
+39160525,Chen D,2024,PMC11331755,Y,1,2,12885_2024_12790_MOESM1_ESM.docx,0,,
+34266411,Fu Y,2021,PMC8281685,Y,1,14,,0,,
+34354750,Xiong H,2021,PMC8331311,Y,1,3,5345181.f1.zip;_unz\5345181.f1\Supplementary tables 1 (2).pdf;_unz\5345181.f1\Supplementary tables 2 (1).pdf;_unz\5345181.f1\Supplementary tables 3 (1).pdf;_unz\5345181.f1\Supplementary tables 4 (1).pdf;_unz\5345181.f1\Supplementary tables 5 (1).pdf,0,,
+35223828,Yi R,2022,PMC8873787,Y,1,0,Presentation1.PDF;Table1.XLSX;Table2.XLSX,0,,
+39430822,Zhou X,2024,PMC11483368,Y,1,0,tcr-13-09-4639-coif.pdf;tcr-13-09-4639-prf.pdf;tcr-13-09-4639-rc.pdf;tcr-13-09-4639-supplementary.pdf,0,,
+32117435,Qiu H,2020,PMC7013035,Y,1,1,Table_1.xls,0,,
+32841548,Wang Y,2020,PMC7571842,Y,1,1,CAM4-9-7729-s001.docx;CAM4-9-7729-s002.docx,0,,
+32884943,Jiang Y,2020,PMC7455840,Y,1,4,,0,,
+33209669,Xing Q,2020,PMC7658175,Y,1,11,tau-09-05-2054-coif.pdf;tau-09-05-2054-rc.pdf,0,,
+33456631,Shen C,2020,PMC7785346,Y,1,1,8866730.f1.docx,0,,
+33465047,Jin K,2021,PMC7880322,Y,1,2,aging-13-103787-s001.pdf;aging-13-103787-s002.xlsx;aging-13-103787-s003.xlsx,0,,
+33711453,Lv Z,2021,,N,0,,,1,https://doi.org/10.1016/j.ygeno.2021.03.012,no PMCID pdf via KMU library 2026-09-22
+33747201,Deng Y,2021,PMC7967990,Y,1,8,,0,,
+33816497,Li P,2021,PMC8012532,Y,1,2,Table_1.XLS,0,,
+34512722,Dong B,2021,PMC8429908,Y,1,0,Table_1.DOCX;Table_2.DOCX;Table_3.DOCX;Table_4.DOCX,0,,
+35169299,Wang Z,2022,,N,0,,,0,,no PMCID
+35725413,Jiang L,2022,PMC9210750,Y,1,2,,0,,
+35958586,Zhang Z,2022,PMC9359097,Y,1,0,Table_1.docx;Table_2.docx;Table_3.xlsx;Table_4.xlsx,0,,
+36030212,Xing P,2022,PMC9419388,Y,1,5,,0,,
+36267410,Zou Y,2022,PMC9577248,Y,1,0,Table1.XLS;Table2.XLS;Table3.XLS;Table4.XLS;Table5.XLS,0,,
+36335813,Cheng J,2022,,N,0,,,1,,no PMCID pdf via KMU library 2026-09-22
+36421685,Zhang J,2022,PMC9687876,Y,1,1,biomolecules-12-01670-s001.zip;unz\Supplementary file S1.txt;unz\Supplementary file S2.txt;unz\Supplementray table S1.pdf;unz\Supplementray table S2.pdf,0,,
+36902678,Wang Z,2023,PMC10003605,Y,1,0,jcm-12-01892-s001.zip;unz\Supplementary materials.zip;unz\inner\Supplementary Table10.xlsx;unz\inner\Supplementary Table11.xlsx;unz\inner\Supplementary Table12.xlsx;unz\inner\Supplementary Table13.xlsx;unz\inner\Supplementary Table14.xlsx;unz\inner\Supplementary Table15.xlsx;unz\inner\Supplementary Table16.xlsx;unz\inner\Supplementary Table2.xlsx;unz\inner\Supplementary Table3.xlsx;unz\inner\Supplementary Table4.xlsx;unz\inner\Supplementary Table5.xlsx;unz\inner\Supplementary Table6.xlsx;unz\inn,0,,
+37301098,Xu PH,2023,,N,0,,,1,,no PMCID pdf via KMU library 2026-09-22
+38073378,Liu Y,2023,PMC12412879,N,0,,,1,https://pmc.ncbi.nlm.nih.gov/articles/PMC12412879/,error: HTTPError: HTTP Error 500:  oai:HTTPError unpaywall:HTTPError oai:HTTPError pdf via KMU library 2026-09-22
+37740848,Xiaoqin Z,2024,,N,0,,,1,,no PMCID unpaywall:HTTPError pdf via KMU library 2026-09-22
+39816541,Guo C,2024,PMC11730456,Y,1,0,tcr-13-12-6732-coif.pdf;tcr-13-12-6732-prf.pdf;tcr-13-12-6732-rc.pdf;tcr-13-12-6732-supplementary.pdf,0,,
+40249571,Luo X,2025,PMC12008088,Y,1,2,12672_2025_2354_MOESM1_ESM.docx;12672_2025_2354_MOESM2_ESM.xlsx;12672_2025_2354_MOESM3_ESM.xlsx;12672_2025_2354_MOESM4_ESM.xlsx,0,,
+35023971,Yu J,2022,PMC8743383,Y,1,4,,0,,
+37954600,Zhou G,2023,PMC10637370,Y,1,0,DataSheet_1.zip;Table_1.docx;Table_2.docx;Table_3.xlsx;Table_4.xlsx;Table_5.xlsx,0,,
+40057601,Guo S,2025,PMC11890603,Y,1,0,41598_2025_92297_MOESM1_ESM.xls;41598_2025_92297_MOESM2_ESM.pdf,0,,
+34112144,Wang Z,2021,PMC8194149,Y,1,2,12885_2021_8447_MOESM1_ESM.xlsx;12885_2021_8447_MOESM2_ESM.xlsx;12885_2021_8447_MOESM3_ESM.xlsx,0,,
+35299749,Xu C,2022,PMC8921452,Y,1,3,Table_1.xls;Table_2.xls,0,,
+35646934,Jiang Y,2022,PMC9133907,Y,1,2,Table1.DOCX;Table2.DOCX,0,,
+36147509,Yao Z,2022,PMC9485450,Y,1,1,DataSheet1.pdf;Table1.xlsx;Table2.xlsx;Table3.xlsx,0,,
+37965307,Shen C,2023,PMC10641729,Y,1,0,Table_1.xlsx,0,,
+36527532,Zhou R,2022,,N,0,,,1,,no PMCID unpaywall:HTTPError pdf via KMU library 2026-09-22
+36973645,Li C,2023,PMC10041757,Y,1,0,12859_2023_5241_MOESM1_ESM.docx,0,,
+37244876,Shi X,2023,PMC11797720,N,0,,,1,https://pmc.ncbi.nlm.nih.gov/articles/PMC11797720/pdf/432_2023_Article_4881.pdf,correct PDF from KMU library 2026-09-27 (earlier auto-fetch was wrong paper)
+37423913,Jiang Q,2023,,N,0,,,1,,no PMCID pdf via KMU library 2026-09-22
+37578544,Lin F,2023,,N,0,,,1,,no PMCID pdf via KMU library 2026-09-22
+38789872,Yan T,2024,,N,0,,,1,,no PMCID unpaywall:HTTPError pdf via KMU library 2026-09-22
+40662745,Guan L,2025,,N,0,,,0,,no PMCID
+41337795,Huang Y,2026,,N,0,,,1,https://doi.org/10.1016/j.cyto.2025.157084,no PMCID pdf via KMU library 2026-09-22
+37063886,Chen H,2023,PMC10102422,Y,1,0,DataSheet_1.pdf;Table_1.xlsx;Table_2.xlsx;Table_3.xlsx;Table_4.xlsx;Table_5.xlsx;Table_6.xlsx,0,,
+33937319,Zhang LH,2021,PMC8082411,Y,1,1,Data_Sheet_4.xlsx;Table_1.XLSX;Table_2.XLSX;Table_3.XLSX,0,,
+34899849,Zheng X,2021,PMC8664435,Y,1,1,Table1.XLS;Table2.XLSX;Table3.XLSX;Table4.XLSX;Table5.DOCX,0,,
+35280438,Zhou R,2022,PMC8915927,Y,1,6,2143892.f1.pdf;2143892.f2.pdf;2143892.f3.pdf;2143892.f4.pdf;2143892.f5.pdf;2143892.f6.pdf;2143892.f7.pdf;2143892.f8.pdf;2143892.f9.pdf,0,,
+37379131,Zhou R,2023,PMC10333061,Y,1,4,aging-15-204753-s001.pdf;aging-15-204753-s002.pdf;aging-15-204753-s003.xlsx;aging-15-204753-s004.xlsx;aging-15-204753-s005.xlsx;aging-15-204753-s006.xlsx;aging-15-204753-s007.xlsx;aging-15-204753-s008.xlsx;aging-15-204753-s009.pdf;aging-15-204753-s010.xlsx,0,,
+38848880,Zhou R,2024,,N,0,,,1,,no PMCID pdf via KMU library 2026-09-22
+32096345,Jiang W,2020,PMC7163112,Y,1,0,CAM4-9-2774-s006.xlsx,0,,
+32570217,Liu L,2020,PMC7343485,Y,1,8,aging-12-103364-s001..docx;aging-12-103364-s002..pdf,0,,
+32763782,Tang Y,2020,,N,0,,,1,,no PMCID pdf via KMU library 2026-09-22
+33048468,Luo Y,2020,PMC7701570,Y,1,1,JCMM-24-13370-s001.docx;JCMM-24-13370-s002.docx;JCMM-24-13370-s003.docx,0,,
+33323544,Li H,2020,PMC7880361,Y,1,0,aging-13-202150-s001.xlsx;aging-13-202150-s002.pdf;aging-13-202150-s003.xlsx;aging-13-202150-s004.xlsx,0,,
+33391264,Wu X,2020,PMC7774015,Y,1,1,Table_1.xlsx;Table_2.xlsx;Table_3.xlsx;Table_4.xlsx,0,,
+34530089,Zhang Y,2022,,N,0,,,1,https://www.sciencedirect.com/science/article/pii/S0378111921005618/pdf,no PMCID unpaywall:HTTPError unpaywall:HTTPError pdf via KMU library 2026-09-22
+35251120,Wang C,2022,PMC8896886,Y,1,3,DataSheet1.ZIP;Table1.docx;Table2.docx,0,,
+36685901,Deng H,2022,PMC9846040,Y,1,0,DataSheet1.ZIP,0,,
+36978709,Liu S,2023,PMC10045524,Y,1,4,bioengineering-10-00318-s001.zip,0,,
+38229504,Yin G,2023,PMC10945491,Y,1,5,1008-9292-2024-53-1-47-s001.docx,0,,
+35309900,Zheng H,2022,PMC8927776,Y,1,2,DataSheet1.DOCX;Table1.XLSX,0,,
+38216619,Wang Y,2024,PMC10786915,Y,1,0,41598_2024_51158_MOESM1_ESM.pdf,0,,

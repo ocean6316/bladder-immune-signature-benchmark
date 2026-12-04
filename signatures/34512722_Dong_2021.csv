@@ -1,0 +1,9 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+34512722,DCHS1,DCHS1,,-0.15744481,protective,Supplementary Table S1,"Figure 4C(圖說, Results正文)敘述DCHS1於高風險分數組表現量升高，與此處係數方向(protective)矛盾；原文如此，未修正"
+34512722,PTGIS,PTGIS,,0.05310281,risk,Supplementary Table S1,
+34512722,PTPN6,PTPN6,,-0.32469170,protective,Supplementary Table S1,
+34512722,AIFM3,AIFM3,,-0.07170157,protective,Supplementary Table S1,
+34512722,FLRT2,FLRT2,,0.11454092,risk,Supplementary Table S1,
+34512722,PCSK5,PCSK5,,0.04565584,risk,Supplementary Table S1,
+34512722,CLSTN2,CLSTN2,,0.15854682,risk,Supplementary Table S1,
+34512722,HSH2D,HSH2D,,-0.11663360,protective,Supplementary Table S1,

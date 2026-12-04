@@ -1,0 +1,8 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+34112144,ACAP1,ACAP1,,-0.0589,protective,text,
+34112144,ADAMTS9,ADAMTS9,,0.0515,risk,text,
+34112144,TAP1,TAP1,,-0.0022,protective,text,
+34112144,IFIT3,IFIT3,,-0.001,protective,text,
+34112144,FBN1,FBN1,,0.0184,risk,text,
+34112144,FSTL1,FSTL1,,0.0029,risk,text,
+34112144,COL6A2,COL6A2,,2.4572e-06,risk,text,

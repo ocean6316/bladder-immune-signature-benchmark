@@ -1,0 +1,500 @@
+facet_label,group,source,signature_id,signature_label,cohort,endpoint,metric,metric_label,reported,reeval,diff,nomogram,fidelity_flagged
+A. Same cohort: TCGA training,A_same_cohort,train,Cheng_2022_36335813,Cheng 2022 (36335813),TCGA,OS,auc_1y,1-year AUC,0.65,0.676249063527426,-0.026249063527426,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Cheng_2022_36335813,Cheng 2022 (36335813),TCGA,OS,auc_3y,3-year AUC,0.57,0.582398145408492,-0.0123981454084917,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Cheng_2022_36335813,Cheng 2022 (36335813),TCGA,OS,auc_5y,5-year AUC,0.57,0.5863666159219,-0.0163666159218999,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),TCGA,OS,auc_1y,1-year AUC,0.73,0.665911691251559,0.0640883087484409,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),TCGA,OS,auc_3y,3-year AUC,0.82,0.664852194710542,0.155147805289458,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),TCGA,OS,auc_5y,5-year AUC,0.83,0.646995205094245,0.183004794905755,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),TCGA,OS,auc_1y,1-year AUC,0.609,0.623070469722129,-0.014070469722129,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),TCGA,OS,auc_3y,3-year AUC,0.614,0.593815805062245,0.0201841949377554,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),TCGA,OS,auc_5y,5-year AUC,0.639,0.575210910515745,0.0637890894842547,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Dong_2021_34512722,Dong 2021 (34512722),TCGA,OS,auc_1y,1-year AUC,0.621,0.65634160488529,-0.0353416048852903,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Dong_2021_34512722,Dong 2021 (34512722),TCGA,OS,auc_3y,3-year AUC,0.7,0.68787751089889,0.0121224891011098,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Dong_2021_34512722,Dong 2021 (34512722),TCGA,OS,auc_5y,5-year AUC,0.737,0.701677679530576,0.0353223204694243,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Fu_2021_34266411,Fu 2021 (34266411),TCGA,OS,auc_1y,1-year AUC,0.758,0.660342325651917,0.0976576743480828,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Fu_2021_34266411,Fu 2021 (34266411),TCGA,OS,auc_3y,3-year AUC,0.8,0.647937471874604,0.152062528125396,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Fu_2021_34266411,Fu 2021 (34266411),TCGA,OS,auc_5y,5-year AUC,0.801,0.644064810220837,0.156935189779163,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),TCGA,OS,auc_1y,1-year AUC,0.748,0.70085221373812,0.0471477862618795,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),TCGA,OS,auc_3y,3-year AUC,0.777,0.685600046064261,0.0913999539357386,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),TCGA,OS,auc_5y,5-year AUC,0.777,0.715865059846297,0.0611349401537033,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),TCGA,OS,c_index,C-index,0.702,0.6658961173751,0.0361038826248997,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Jiang_2022_35646934,Jiang 2022 (35646934),TCGA,OS,auc_1y,1-year AUC,0.669,0.635096181291084,0.0339038187089159,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Jiang_2022_35646934,Jiang 2022 (35646934),TCGA,OS,auc_3y,3-year AUC,0.638,0.590651717303894,0.0473482826961059,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Jiang_2022_35646934,Jiang 2022 (35646934),TCGA,OS,auc_5y,5-year AUC,0.817,0.622191278540981,0.194808721459019,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Li_2020_33323544,Li 2020 (33323544),TCGA,OS,c_index,C-index,0.718,0.557295843751474,0.160704156248526,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Li_2023_36973645,Li 2023 (36973645),TCGA,OS,auc_1y,1-year AUC,0.742,0.707349340939488,0.0346506590605125,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Li_2023_36973645,Li 2023 (36973645),TCGA,OS,auc_3y,3-year AUC,0.718,0.638416343959343,0.079583656040657,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Li_2023_36973645,Li 2023 (36973645),TCGA,OS,auc_5y,5-year AUC,0.723,0.602524779684388,0.120475220315612,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Liu_2020_32570217,Liu 2020 (32570217),TCGA,OS,auc_5y,5-year AUC,0.792,0.547767267461924,0.244232732538076,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Liu_2023_38073378,Liu 2023 (38073378),TCGA,OS,auc_1y,1-year AUC,0.661,0.679343674341018,-0.0183436743410181,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Liu_2023_38073378,Liu 2023 (38073378),TCGA,OS,auc_3y,3-year AUC,0.619,0.618656074171696,0.000343925828303782,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Liu_2023_38073378,Liu 2023 (38073378),TCGA,OS,auc_5y,5-year AUC,0.582,0.57835779202869,0.00364220797130954,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),TCGA,OS,auc_1y,1-year AUC,0.74,0.664118214660307,0.0758817853396931,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),TCGA,OS,auc_3y,3-year AUC,0.75,0.683867165808379,0.0661328341916213,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),TCGA,OS,auc_5y,5-year AUC,0.76,0.665988508282488,0.0940114917175124,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),TCGA,OS,c_index,C-index,0.661,0.643935462565457,0.0170645374345426,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Luo_2025_40249571,Luo 2025 (40249571),TCGA,OS,auc_1y,1-year AUC,0.711,0.566694065095541,0.144305934904459,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Luo_2025_40249571,Luo 2025 (40249571),TCGA,OS,auc_3y,3-year AUC,0.751,0.539202835784205,0.211797164215795,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Luo_2025_40249571,Luo 2025 (40249571),TCGA,OS,auc_5y,5-year AUC,0.806,0.540906227147292,0.265093772852708,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Lv_2021_33711453,Lv 2021 (33711453),TCGA,OS,auc_3y,3-year AUC,0.792,0.586323924622617,0.205676075377383,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Lv_2021_33711453,Lv 2021 (33711453),TCGA,OS,auc_5y,5-year AUC,0.806,0.598035477605883,0.207964522394117,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Qiu_2020_32117435,Qiu 2020 (32117435),TCGA,OS,auc_1y,1-year AUC,0.711,0.630682288589048,0.0803177114109522,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Qiu_2020_32117435,Qiu 2020 (32117435),TCGA,OS,auc_3y,3-year AUC,0.754,0.638823448034268,0.115176551965732,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Qiu_2020_32117435,Qiu 2020 (32117435),TCGA,OS,auc_5y,5-year AUC,0.772,0.640818736170789,0.131181263829211,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Shen_2023_37965307,Shen 2023 (37965307),TCGA,OS,auc_1y,1-year AUC,0.754,0.694403354278731,0.0595966457212693,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Shen_2023_37965307,Shen 2023 (37965307),TCGA,OS,auc_3y,3-year AUC,0.724,0.691739568427725,0.0322604315722754,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Shen_2023_37965307,Shen 2023 (37965307),TCGA,OS,auc_5y,5-year AUC,0.726,0.69070234788073,0.0352976521192704,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Shi_2023_37244876,Shi 2023 (37244876),TCGA,OS,auc_1y,1-year AUC,0.734,0.712120727484625,0.0218792725153755,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Shi_2023_37244876,Shi 2023 (37244876),TCGA,OS,auc_3y,3-year AUC,0.742,0.65077880655346,0.0912211934465398,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Shi_2023_37244876,Shi 2023 (37244876),TCGA,OS,auc_5y,5-year AUC,0.726,0.632189215573258,0.0938107844267423,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Tang_2020_32763782,Tang 2020 (32763782),TCGA,OS,auc_3y,3-year AUC,0.715,0.58445480927605,0.13054519072395,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Tang_2020_32763782,Tang 2020 (32763782),TCGA,OS,auc_5y,5-year AUC,0.704,0.606555746600754,0.0974442533992462,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Wang_2021_34112144,Wang 2021 (34112144),TCGA,OS,auc_1y,1-year AUC,0.65,0.611266472980155,0.0387335270198449,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Wang_2021_34112144,Wang 2021 (34112144),TCGA,OS,auc_3y,3-year AUC,0.71,0.641630348300191,0.0683696516998088,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Wang_2021_34112144,Wang 2021 (34112144),TCGA,OS,auc_5y,5-year AUC,0.68,0.631328397636709,0.048671602363291,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),TCGA,OS,auc_1y,1-year AUC,0.714,0.665321097683194,0.0486789023168058,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),TCGA,OS,auc_3y,3-year AUC,0.733,0.626001931383039,0.106998068616961,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),TCGA,OS,auc_5y,5-year AUC,0.731,0.622176812778938,0.108823187221062,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Wu_2020_33391264,Wu 2020 (33391264),TCGA,OS,auc_1y,1-year AUC,0.625,0.627031890061317,-0.00203189006131721,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Wu_2020_33391264,Wu 2020 (33391264),TCGA,OS,auc_3y,3-year AUC,0.643,0.633987712211926,0.00901228778807384,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Wu_2020_33391264,Wu 2020 (33391264),TCGA,OS,auc_5y,5-year AUC,0.64,0.600164709132453,0.0398352908675473,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Wu_2020_33391264,Wu 2020 (33391264),TCGA,OS,c_index,C-index,0.62,0.60845874416191,0.0115412558380903,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Wu_2024_38910160,Wu 2024 (38910160),TCGA,OS,auc_1y,1-year AUC,0.75,0.728020537437017,0.0219794625629833,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Wu_2024_38910160,Wu 2024 (38910160),TCGA,OS,auc_3y,3-year AUC,0.72,0.666664143529848,0.0533358564701523,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Wu_2024_38910160,Wu 2024 (38910160),TCGA,OS,auc_5y,5-year AUC,0.74,0.658677245367549,0.0813227546324511,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Xiaoqin_2024_37740848,Xiaoqin 2024 (37740848),TCGA,OS,auc_1y,1-year AUC,0.735,0.654252596982503,0.0807474030174967,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Xing_2022_36030212,Xing 2022 (36030212),TCGA,OS,auc_1y,1-year AUC,0.678,0.648004710972249,0.0299952890277513,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Xing_2022_36030212,Xing 2022 (36030212),TCGA,OS,auc_3y,3-year AUC,0.697,0.668625916553895,0.0283740834461051,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Xing_2022_36030212,Xing 2022 (36030212),TCGA,OS,auc_5y,5-year AUC,0.704,0.663997968573861,0.040002031426139,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Xiong_2021_34354750,Xiong 2021 (34354750),TCGA,OS,auc_1y,1-year AUC,0.82,0.654680933821341,0.165319066178659,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Xiong_2021_34354750,Xiong 2021 (34354750),TCGA,OS,auc_3y,3-year AUC,0.883,0.714420332791982,0.168579667208018,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Xiong_2021_34354750,Xiong 2021 (34354750),TCGA,OS,auc_5y,5-year AUC,0.879,0.662420232085342,0.216579767914658,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),TCGA,OS,auc_1y,1-year AUC,0.818,0.708224030366768,0.109775969633232,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),TCGA,OS,auc_3y,3-year AUC,0.776,0.684924952605011,0.0910750473949887,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),TCGA,OS,auc_5y,5-year AUC,0.771,0.622611084660789,0.148388915339211,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),TCGA,OS,c_index,C-index,0.695,0.658489408878615,0.0365105911213851,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Yao_2022_36147509,Yao 2022 (36147509),TCGA,OS,auc_1y,1-year AUC,0.784,0.714317627737817,0.0696823722621836,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Yao_2022_36147509,Yao 2022 (36147509),TCGA,OS,auc_3y,3-year AUC,0.754,0.696304285771393,0.0576957142286074,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Yao_2022_36147509,Yao 2022 (36147509),TCGA,OS,auc_5y,5-year AUC,0.788,0.737660216632586,0.0503397833674142,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Yin_2023_38229504,Yin 2023 (38229504),TCGA,OS,auc_1y,1-year AUC,0.735,0.663890408629609,0.071109591370391,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Yin_2023_38229504,Yin 2023 (38229504),TCGA,OS,auc_3y,3-year AUC,0.765,0.584500909113059,0.180499090886941,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Yin_2023_38229504,Yin 2023 (38229504),TCGA,OS,auc_5y,5-year AUC,0.799,0.585805587304341,0.213194412695659,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Zhang_2022_35958586,Zhang 2022 (35958586),TCGA,OS,auc_1y,1-year AUC,0.79,0.766683344477969,0.0233166555220306,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Zhang_2022_35958586,Zhang 2022 (35958586),TCGA,OS,auc_3y,3-year AUC,0.77,0.750261678290146,0.0197383217098538,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Zhang_2022_35958586,Zhang 2022 (35958586),TCGA,OS,auc_5y,5-year AUC,0.78,0.746720751254269,0.0332792487457315,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Zhang_2022_36421685,Zhang 2022 (36421685),TCGA,OS,auc_1y,1-year AUC,0.69,0.681226650139493,0.00877334986050693,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Zhang_2022_36421685,Zhang 2022 (36421685),TCGA,OS,auc_3y,3-year AUC,0.686,0.658111251849397,0.0278887481506031,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Zhang_2022_36421685,Zhang 2022 (36421685),TCGA,OS,auc_5y,5-year AUC,0.677,0.65519211485009,0.0218078851499105,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Zheng_2021_34899849,Zheng 2021 (34899849),TCGA,OS,auc_1y,1-year AUC,0.856,0.752427288224333,0.103572711775667,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Zheng_2021_34899849,Zheng 2021 (34899849),TCGA,OS,auc_3y,3-year AUC,0.867,0.717287863853778,0.149712136146222,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Zheng_2021_34899849,Zheng 2021 (34899849),TCGA,OS,auc_5y,5-year AUC,0.893,0.683917671577507,0.209082328422493,FALSE,TRUE
+A. Same cohort: TCGA training,A_same_cohort,train,Zhou_2022_35280438,Zhou 2022 (35280438),TCGA,OS,auc_1y,1-year AUC,0.751,0.7233198842811,0.0276801157188999,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Zhou_2022_35280438,Zhou 2022 (35280438),TCGA,OS,auc_3y,3-year AUC,0.721,0.682262172529303,0.0387378274706973,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Zhou_2022_35280438,Zhou 2022 (35280438),TCGA,OS,auc_5y,5-year AUC,0.734,0.716090648690375,0.017909351309625,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Zou_2022_36267410,Zou 2022 (36267410),TCGA,OS,auc_1y,1-year AUC,0.66,0.649946691518221,0.0100533084817795,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Zou_2022_36267410,Zou 2022 (36267410),TCGA,OS,auc_3y,3-year AUC,0.71,0.683835664223942,0.0261643357760576,FALSE,FALSE
+A. Same cohort: TCGA training,A_same_cohort,train,Zou_2022_36267410,Zou 2022 (36267410),TCGA,OS,auc_5y,5-year AUC,0.69,0.644995688886164,0.0450043111138357,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Deng_2022_36685901,Deng 2022 (36685901),IMvigor210,OS,auc_1y,1-year AUC,0.74,0.626513861104728,0.113486138895272,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Fu_2021_34266411,Fu 2021 (34266411),GSE31684,OS,auc_1y,1-year AUC,0.753,0.668546294692475,0.0844537053075246,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Fu_2021_34266411,Fu 2021 (34266411),GSE31684,OS,auc_3y,3-year AUC,0.675,0.600224759363036,0.0747752406369645,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Fu_2021_34266411,Fu 2021 (34266411),GSE31684,OS,auc_5y,5-year AUC,0.608,0.571277079035848,0.0367229209641516,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Huang_2026_41337795,Huang 2026 (41337795),TCGA,OS,auc_1y,1-year AUC,0.699,0.677903687220463,0.0210963127795367,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Huang_2026_41337795,Huang 2026 (41337795),TCGA,OS,auc_3y,3-year AUC,0.7,0.631163382944404,0.068836617055596,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Huang_2026_41337795,Huang 2026 (41337795),TCGA,OS,auc_5y,5-year AUC,0.759,0.645057081887003,0.113942918112997,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Jiang_2022_35646934,Jiang 2022 (35646934),GSE13507,OS,auc_1y,1-year AUC,0.712,0.676820454195038,0.0351795458049615,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Jiang_2022_35646934,Jiang 2022 (35646934),GSE13507,OS,auc_3y,3-year AUC,0.614,0.628825239941568,-0.014825239941568,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Jiang_2022_35646934,Jiang 2022 (35646934),GSE13507,OS,auc_5y,5-year AUC,0.608,0.652761008508429,-0.0447610085084288,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Li_2023_36973645,Li 2023 (36973645),GSE13507,OS,auc_1y,1-year AUC,0.681,0.614276725220728,0.066723274779272,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Li_2023_36973645,Li 2023 (36973645),GSE13507,OS,auc_3y,3-year AUC,0.67,0.650730758535829,0.0192692414641713,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Li_2023_36973645,Li 2023 (36973645),GSE13507,OS,auc_5y,5-year AUC,0.646,0.617801987389647,0.0281980126103527,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Li_2023_36973645,Li 2023 (36973645),TCGA,OS,auc_1y,1-year AUC,0.733,0.707349340939488,0.0256506590605125,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Li_2023_36973645,Li 2023 (36973645),TCGA,OS,auc_3y,3-year AUC,0.705,0.638416343959343,0.066583656040657,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Li_2023_36973645,Li 2023 (36973645),TCGA,OS,auc_5y,5-year AUC,0.697,0.602524779684388,0.0944752203156117,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Luo_2025_40249571,Luo 2025 (40249571),GSE13507,OS,auc_1y,1-year AUC,0.752,0.717377455018811,0.0346225449811892,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Luo_2025_40249571,Luo 2025 (40249571),GSE13507,OS,auc_3y,3-year AUC,0.737,0.608253767463026,0.128746232536974,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Luo_2025_40249571,Luo 2025 (40249571),GSE13507,OS,auc_5y,5-year AUC,0.738,0.628488870942896,0.109511129057104,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Luo_2025_40249571,Luo 2025 (40249571),GSE31684,OS,auc_1y,1-year AUC,0.625,0.429891724043361,0.195108275956639,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Luo_2025_40249571,Luo 2025 (40249571),GSE31684,OS,auc_3y,3-year AUC,0.709,0.492405708010008,0.216594291989992,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Luo_2025_40249571,Luo 2025 (40249571),GSE31684,OS,auc_5y,5-year AUC,0.759,0.483307834899133,0.275692165100867,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Luo_2025_40249571,Luo 2025 (40249571),GSE32894,DSS,auc_1y,1-year AUC,0.81,0.612153948084324,0.197846051915676,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Luo_2025_40249571,Luo 2025 (40249571),GSE32894,DSS,auc_3y,3-year AUC,0.899,0.740288029776918,0.158711970223082,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Luo_2025_40249571,Luo 2025 (40249571),GSE32894,DSS,auc_5y,5-year AUC,0.836,0.774666111887967,0.0613338881120327,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Lv_2021_33711453,Lv 2021 (33711453),GSE31684,DSS,auc_3y,3-year AUC,0.615,0.640187478215561,-0.0251874782155607,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Lv_2021_33711453,Lv 2021 (33711453),GSE31684,DSS,auc_5y,5-year AUC,0.649,0.723287766647368,-0.0742877666473683,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Lv_2021_33711453,Lv 2021 (33711453),TCGA,OS,auc_3y,3-year AUC,0.747,0.586323924622617,0.160676075377383,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Lv_2021_33711453,Lv 2021 (33711453),TCGA,OS,auc_5y,5-year AUC,0.755,0.598035477605883,0.156964522394117,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Shi_2023_37244876,Shi 2023 (37244876),GSE13507,OS,auc_1y,1-year AUC,0.702,0.61003330502642,0.0919666949735803,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Shi_2023_37244876,Shi 2023 (37244876),GSE13507,OS,auc_3y,3-year AUC,0.665,0.60546801576846,0.0595319842315402,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Shi_2023_37244876,Shi 2023 (37244876),GSE13507,OS,auc_5y,5-year AUC,0.629,0.577948625909987,0.0510513740900134,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Wang_2021_34112144,Wang 2021 (34112144),GSE31684,OS,auc_1y,1-year AUC,0.64,0.562991069924989,0.0770089300750108,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Wang_2021_34112144,Wang 2021 (34112144),GSE31684,OS,auc_3y,3-year AUC,0.63,0.515653398920356,0.114346601079644,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Wang_2021_34112144,Wang 2021 (34112144),GSE31684,OS,auc_5y,5-year AUC,0.62,0.523966355895034,0.0960336441049665,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Wang_2024_38216619,Wang 2024 (38216619),GSE32894,DSS,auc_1y,1-year AUC,0.82,0.80867601521031,0.0113239847896897,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Wang_2024_38216619,Wang 2024 (38216619),GSE32894,DSS,auc_3y,3-year AUC,0.835,0.69055099120497,0.14444900879503,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Wang_2024_38216619,Wang 2024 (38216619),GSE32894,DSS,auc_5y,5-year AUC,0.823,0.713594286707653,0.109405713292347,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Wu_2024_38910160,Wu 2024 (38910160),TCGA,OS,auc_1y,1-year AUC,0.74,0.728020537437017,0.0119794625629833,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Wu_2024_38910160,Wu 2024 (38910160),TCGA,OS,auc_3y,3-year AUC,0.7,0.666664143529848,0.0333358564701523,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Wu_2024_38910160,Wu 2024 (38910160),TCGA,OS,auc_5y,5-year AUC,0.71,0.658677245367549,0.0513227546324511,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Xiong_2021_34354750,Xiong 2021 (34354750),GSE13507,CSS,auc_1y,1-year AUC,0.644,0.65357304302013,-0.00957304302013018,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Xiong_2021_34354750,Xiong 2021 (34354750),GSE13507,OS,auc_1y,1-year AUC,0.673,0.674977373840463,-0.00197737384046248,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Xiong_2021_34354750,Xiong 2021 (34354750),GSE13507,CSS,auc_3y,3-year AUC,0.668,0.697578946040954,-0.0295789460409535,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Xiong_2021_34354750,Xiong 2021 (34354750),GSE13507,OS,auc_3y,3-year AUC,0.64,0.649793202579975,-0.0097932025799754,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Xiong_2021_34354750,Xiong 2021 (34354750),GSE13507,CSS,auc_5y,5-year AUC,0.668,0.683532283510288,-0.0155322835102882,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Xu_2022_35299749,Xu 2022 (35299749),GSE31684,OS,auc_1y,1-year AUC,0.589,0.535418982183153,0.0535810178168468,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Xu_2022_35299749,Xu 2022 (35299749),TCGA,OS,auc_1y,1-year AUC,0.664,0.708224030366768,-0.0442240303667675,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Yao_2022_36147509,Yao 2022 (36147509),GSE13507,OS,auc_1y,1-year AUC,0.673,0.630045835386273,0.0429541646137269,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Yao_2022_36147509,Yao 2022 (36147509),GSE13507,OS,auc_3y,3-year AUC,0.625,0.602313841981564,0.0226861580184363,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Yao_2022_36147509,Yao 2022 (36147509),GSE13507,OS,auc_5y,5-year AUC,0.594,0.593942716625323,5.72833746766976e-05,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Yao_2022_36147509,Yao 2022 (36147509),TCGA,OS,auc_1y,1-year AUC,0.741,0.714317627737817,0.0266823722621835,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Yao_2022_36147509,Yao 2022 (36147509),TCGA,OS,auc_3y,3-year AUC,0.714,0.696304285771393,0.0176957142286074,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Yao_2022_36147509,Yao 2022 (36147509),TCGA,OS,auc_5y,5-year AUC,0.752,0.737660216632586,0.0143397833674142,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Yin_2023_38229504,Yin 2023 (38229504),GSE13507,OS,auc_1y,1-year AUC,0.667,0.600002443142992,0.0669975568570079,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Yin_2023_38229504,Yin 2023 (38229504),GSE13507,OS,auc_3y,3-year AUC,0.613,0.584573359250935,0.028426640749065,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Yin_2023_38229504,Yin 2023 (38229504),GSE13507,OS,auc_5y,5-year AUC,0.629,0.543957370868712,0.085042629131288,FALSE,TRUE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Zhang_2022_35958586,Zhang 2022 (35958586),GSE31684,OS,auc_1y,1-year AUC,0.67,0.638589224969568,0.0314107750304325,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Zhang_2022_35958586,Zhang 2022 (35958586),GSE31684,OS,auc_3y,3-year AUC,0.63,0.626758941816411,0.00324105818358922,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Zhang_2022_35958586,Zhang 2022 (35958586),GSE31684,OS,auc_5y,5-year AUC,0.63,0.636950424967315,-0.00695042496731491,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Zhang_2022_35958586,Zhang 2022 (35958586),GSE32894,DSS,auc_1y,1-year AUC,0.78,0.716746071272719,0.0632539287272815,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Zhang_2022_35958586,Zhang 2022 (35958586),GSE32894,DSS,auc_3y,3-year AUC,0.76,0.70108434273108,0.0589156572689204,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Zhang_2022_35958586,Zhang 2022 (35958586),GSE32894,DSS,auc_5y,5-year AUC,0.79,0.708660381726374,0.0813396182736265,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Zheng_2022_35309900,Zheng 2022 (35309900),GSE32894,DSS,auc_1y,1-year AUC,0.714,0.727870797970269,-0.0138707979702691,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Zheng_2022_35309900,Zheng 2022 (35309900),GSE32894,DSS,auc_2y,2-year AUC,0.691,0.722903990797226,-0.0319039907972264,FALSE,FALSE
+A. Same cohort: original validation cohort,A_same_cohort,validation,Zheng_2022_35309900,Zheng 2022 (35309900),GSE32894,DSS,auc_3y,3-year AUC,0.681,0.72952231789476,-0.0485223178947601,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Cheng_2022_36335813,Cheng 2022 (36335813),GSE31684,OS,auc_1y,1-year AUC,0.65,0.670536586363352,-0.0205365863633521,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Cheng_2022_36335813,Cheng 2022 (36335813),GSE31684,OS,auc_3y,3-year AUC,0.57,0.498898836341316,0.071101163658684,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Cheng_2022_36335813,Cheng 2022 (36335813),GSE31684,OS,auc_5y,5-year AUC,0.57,0.492713839168971,0.0772861608310289,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),GSE13507,CSS,auc_1y,1-year AUC,0.73,0.505526786336793,0.224473213663207,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),GSE13507,CSS,auc_3y,3-year AUC,0.82,0.419685328357675,0.400314671642325,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),GSE13507,CSS,auc_5y,5-year AUC,0.83,0.38857302873176,0.44142697126824,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),GSE31684,OS,auc_1y,1-year AUC,0.73,0.491026621823833,0.238973378176167,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),GSE31684,OS,auc_3y,3-year AUC,0.82,0.517981174847521,0.302018825152479,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),GSE31684,OS,auc_5y,5-year AUC,0.83,0.468610162686281,0.361389837313719,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),GSE32894,DSS,auc_1y,1-year AUC,0.73,0.514400655765583,0.215599344234417,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),GSE32894,DSS,auc_3y,3-year AUC,0.82,0.45677885906805,0.36322114093195,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),GSE32894,DSS,auc_5y,5-year AUC,0.83,0.462922417854138,0.367077582145862,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),GSE48075,OS,auc_1y,1-year AUC,0.73,0.564880284303608,0.165119715696393,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),GSE48075,OS,auc_3y,3-year AUC,0.82,0.535002078991394,0.284997921008606,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2021_33747201,Deng 2021 (33747201),GSE48075,OS,auc_5y,5-year AUC,0.83,0.585708990120157,0.244291009879843,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),GSE13507,CSS,auc_1y,1-year AUC,0.609,0.41437807960484,0.19462192039516,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),GSE13507,CSS,auc_3y,3-year AUC,0.614,0.43054278019966,0.18345721980034,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),GSE13507,CSS,auc_5y,5-year AUC,0.639,0.404309806337946,0.234690193662055,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),GSE31684,OS,auc_1y,1-year AUC,0.609,0.640785056318173,-0.0317850563181725,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),GSE31684,OS,auc_3y,3-year AUC,0.614,0.566522842947184,0.0474771570528158,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),GSE31684,OS,auc_5y,5-year AUC,0.639,0.582744138446648,0.0562558615533524,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),GSE32894,DSS,auc_1y,1-year AUC,0.609,0.430626105398709,0.178373894601291,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),GSE32894,DSS,auc_3y,3-year AUC,0.614,0.413917898344403,0.200082101655597,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),GSE32894,DSS,auc_5y,5-year AUC,0.639,0.474408531630086,0.164591468369914,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),GSE48075,OS,auc_1y,1-year AUC,0.609,0.610283447966624,-0.0012834479666235,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),GSE48075,OS,auc_3y,3-year AUC,0.614,0.553493418738615,0.0605065812613848,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Deng_2022_36685901,Deng 2022 (36685901),GSE48075,OS,auc_5y,5-year AUC,0.639,0.539630302167039,0.0993696978329615,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Dong_2021_34512722,Dong 2021 (34512722),GSE13507,CSS,auc_1y,1-year AUC,0.621,0.664439201952907,-0.0434392019529071,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Dong_2021_34512722,Dong 2021 (34512722),GSE13507,CSS,auc_3y,3-year AUC,0.7,0.599597751059673,0.100402248940327,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Dong_2021_34512722,Dong 2021 (34512722),GSE13507,CSS,auc_5y,5-year AUC,0.737,0.593448238828103,0.143551761171897,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Dong_2021_34512722,Dong 2021 (34512722),GSE48075,OS,auc_1y,1-year AUC,0.621,0.708309778118027,-0.0873097781180268,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Dong_2021_34512722,Dong 2021 (34512722),GSE48075,OS,auc_3y,3-year AUC,0.7,0.599727609814905,0.100272390185095,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Dong_2021_34512722,Dong 2021 (34512722),GSE48075,OS,auc_5y,5-year AUC,0.737,0.674345777986154,0.0626542220138462,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Fu_2021_34266411,Fu 2021 (34266411),GSE13507,CSS,auc_1y,1-year AUC,0.758,0.612028949148044,0.145971050851956,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Fu_2021_34266411,Fu 2021 (34266411),GSE13507,CSS,auc_3y,3-year AUC,0.8,0.623896364946232,0.176103635053768,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Fu_2021_34266411,Fu 2021 (34266411),GSE13507,CSS,auc_5y,5-year AUC,0.801,0.663118830636522,0.137881169363478,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Fu_2021_34266411,Fu 2021 (34266411),GSE32894,DSS,auc_1y,1-year AUC,0.758,0.559691984133497,0.198308015866503,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Fu_2021_34266411,Fu 2021 (34266411),GSE32894,DSS,auc_3y,3-year AUC,0.8,0.627703991395804,0.172296008604197,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Fu_2021_34266411,Fu 2021 (34266411),GSE32894,DSS,auc_5y,5-year AUC,0.801,0.689507516729397,0.111492483270603,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Fu_2021_34266411,Fu 2021 (34266411),GSE48075,OS,auc_1y,1-year AUC,0.758,0.529039220719456,0.228960779280544,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Fu_2021_34266411,Fu 2021 (34266411),GSE48075,OS,auc_3y,3-year AUC,0.8,0.541720952718546,0.258279047281454,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Fu_2021_34266411,Fu 2021 (34266411),GSE48075,OS,auc_5y,5-year AUC,0.801,0.521733992810268,0.279266007189732,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),GSE13507,CSS,auc_1y,1-year AUC,0.748,0.621535429794561,0.126464570205439,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),GSE13507,CSS,auc_3y,3-year AUC,0.777,0.611700901522042,0.165299098477958,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),GSE13507,CSS,auc_5y,5-year AUC,0.777,0.64352977728709,0.13347022271291,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),GSE13507,CSS,c_index,C-index,0.702,0.558329444703686,0.143670555296314,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),GSE31684,OS,auc_1y,1-year AUC,0.748,0.602889373643769,0.145110626356231,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),GSE31684,OS,auc_3y,3-year AUC,0.777,0.529964825257948,0.247035174742052,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),GSE31684,OS,auc_5y,5-year AUC,0.777,0.524083491369924,0.252916508630076,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),GSE31684,OS,c_index,C-index,0.702,0.526980482204363,0.175019517795637,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),GSE48075,OS,auc_1y,1-year AUC,0.748,0.605619578066187,0.142380421933814,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),GSE48075,OS,auc_3y,3-year AUC,0.777,0.495454141175802,0.281545858824198,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),GSE48075,OS,auc_5y,5-year AUC,0.777,0.46115810024838,0.31584189975162,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Guo_2025_40057601,Guo 2025 (40057601),GSE48075,OS,c_index,C-index,0.702,0.541541541541542,0.160458458458458,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Jiang_2022_35646934,Jiang 2022 (35646934),GSE31684,OS,auc_1y,1-year AUC,0.669,0.707171064343693,-0.0381710643436924,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Jiang_2022_35646934,Jiang 2022 (35646934),GSE31684,OS,auc_3y,3-year AUC,0.638,0.576581004591157,0.0614189954088429,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Jiang_2022_35646934,Jiang 2022 (35646934),GSE31684,OS,auc_5y,5-year AUC,0.817,0.579038693618044,0.237961306381956,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Jiang_2022_35646934,Jiang 2022 (35646934),GSE48075,OS,auc_1y,1-year AUC,0.669,0.59874107881506,0.0702589211849397,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Jiang_2022_35646934,Jiang 2022 (35646934),GSE48075,OS,auc_3y,3-year AUC,0.638,0.570624498574664,0.0673755014253357,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Jiang_2022_35646934,Jiang 2022 (35646934),GSE48075,OS,auc_5y,5-year AUC,0.817,0.564405240118976,0.252594759881024,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Li_2020_33323544,Li 2020 (33323544),GSE31684,OS,c_index,C-index,0.718,0.415757749712974,0.302242250287026,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Li_2023_36973645,Li 2023 (36973645),GSE31684,OS,auc_1y,1-year AUC,0.742,0.488049980273002,0.253950019726998,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Li_2023_36973645,Li 2023 (36973645),GSE31684,OS,auc_3y,3-year AUC,0.718,0.587883760562822,0.130116239437178,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Li_2023_36973645,Li 2023 (36973645),GSE31684,OS,auc_5y,5-year AUC,0.723,0.563294365754761,0.159705634245239,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Li_2023_36973645,Li 2023 (36973645),GSE32894,DSS,auc_1y,1-year AUC,0.742,0.698594949556336,0.0434050504436642,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Li_2023_36973645,Li 2023 (36973645),GSE32894,DSS,auc_3y,3-year AUC,0.718,0.675851618019328,0.042148381980672,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Li_2023_36973645,Li 2023 (36973645),GSE32894,DSS,auc_5y,5-year AUC,0.723,0.72734082624526,-0.00434082624525989,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Li_2023_36973645,Li 2023 (36973645),GSE48075,OS,auc_1y,1-year AUC,0.742,0.471016985599891,0.270983014400109,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Li_2023_36973645,Li 2023 (36973645),GSE48075,OS,auc_3y,3-year AUC,0.718,0.42464694659188,0.29335305340812,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Li_2023_36973645,Li 2023 (36973645),GSE48075,OS,auc_5y,5-year AUC,0.723,0.329672854279047,0.393327145720953,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2020_32570217,Liu 2020 (32570217),GSE13507,CSS,auc_5y,5-year AUC,0.792,0.391388497636472,0.400611502363528,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2020_32570217,Liu 2020 (32570217),GSE31684,OS,auc_5y,5-year AUC,0.792,0.533959989978375,0.258040010021626,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2020_32570217,Liu 2020 (32570217),GSE32894,DSS,auc_5y,5-year AUC,0.792,0.510658131228057,0.281341868771943,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2020_32570217,Liu 2020 (32570217),GSE48075,OS,auc_5y,5-year AUC,0.792,0.464919578050145,0.327080421949856,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2023_38073378,Liu 2023 (38073378),GSE31684,OS,auc_1y,1-year AUC,0.661,0.60073902565472,0.0602609743452802,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2023_38073378,Liu 2023 (38073378),GSE31684,OS,auc_3y,3-year AUC,0.619,0.577601691165175,0.0413983088348248,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2023_38073378,Liu 2023 (38073378),GSE31684,OS,auc_5y,5-year AUC,0.582,0.542615081330322,0.0393849186696778,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2023_38073378,Liu 2023 (38073378),GSE32894,DSS,auc_1y,1-year AUC,0.661,0.67598882013965,-0.0149888201396499,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2023_38073378,Liu 2023 (38073378),GSE32894,DSS,auc_3y,3-year AUC,0.619,0.735671491727614,-0.116671491727614,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2023_38073378,Liu 2023 (38073378),GSE32894,DSS,auc_5y,5-year AUC,0.582,0.759183527120794,-0.177183527120794,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2023_38073378,Liu 2023 (38073378),GSE48075,OS,auc_1y,1-year AUC,0.661,0.515350221826771,0.145649778173229,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2023_38073378,Liu 2023 (38073378),GSE48075,OS,auc_3y,3-year AUC,0.619,0.576843456685752,0.042156543314248,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Liu_2023_38073378,Liu 2023 (38073378),GSE48075,OS,auc_5y,5-year AUC,0.582,0.557152630820497,0.0248473691795033,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),GSE31684,OS,auc_1y,1-year AUC,0.74,0.633989090609468,0.106010909390532,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),GSE31684,OS,auc_3y,3-year AUC,0.75,0.63989730901268,0.11010269098732,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),GSE31684,OS,auc_5y,5-year AUC,0.76,0.560543690473125,0.199456309526876,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),GSE31684,OS,c_index,C-index,0.661,0.576061997703789,0.0849380022962113,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),GSE32894,DSS,auc_1y,1-year AUC,0.74,0.703669223219584,0.0363307767804163,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),GSE32894,DSS,auc_3y,3-year AUC,0.75,0.731545196949416,0.0184548030505839,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),GSE32894,DSS,auc_5y,5-year AUC,0.76,0.662282447085932,0.0977175529140679,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),GSE32894,DSS,c_index,C-index,0.661,0.710909524946288,-0.0499095249462879,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),GSE48075,OS,auc_1y,1-year AUC,0.74,0.584380866064105,0.155619133935895,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),GSE48075,OS,auc_3y,3-year AUC,0.75,0.579235485861036,0.170764514138964,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),GSE48075,OS,auc_5y,5-year AUC,0.76,0.522381333459632,0.237618666540369,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Luo_2020_33048468,Luo 2020 (33048468),GSE48075,OS,c_index,C-index,0.661,0.556056056056056,0.104943943943944,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Lv_2021_33711453,Lv 2021 (33711453),GSE13507,CSS,auc_3y,3-year AUC,0.792,0.480860360758973,0.311139639241027,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Lv_2021_33711453,Lv 2021 (33711453),GSE13507,CSS,auc_5y,5-year AUC,0.806,0.497087933798923,0.308912066201077,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Lv_2021_33711453,Lv 2021 (33711453),GSE32894,DSS,auc_3y,3-year AUC,0.792,0.642218332669386,0.149781667330614,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Lv_2021_33711453,Lv 2021 (33711453),GSE32894,DSS,auc_5y,5-year AUC,0.806,0.673708232074592,0.132291767925408,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Lv_2021_33711453,Lv 2021 (33711453),GSE48075,OS,auc_3y,3-year AUC,0.792,0.446493666399075,0.345506333600925,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Lv_2021_33711453,Lv 2021 (33711453),GSE48075,OS,auc_5y,5-year AUC,0.806,0.37721771260204,0.428782287397961,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Qiu_2020_32117435,Qiu 2020 (32117435),GSE31684,OS,auc_1y,1-year AUC,0.711,0.626673111019693,0.0843268889803066,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Qiu_2020_32117435,Qiu 2020 (32117435),GSE31684,OS,auc_3y,3-year AUC,0.754,0.627129129855033,0.126870870144967,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Qiu_2020_32117435,Qiu 2020 (32117435),GSE31684,OS,auc_5y,5-year AUC,0.772,0.606885395225592,0.165114604774408,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Qiu_2020_32117435,Qiu 2020 (32117435),GSE32894,DSS,auc_1y,1-year AUC,0.711,0.720010414978758,-0.00901041497875788,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Qiu_2020_32117435,Qiu 2020 (32117435),GSE32894,DSS,auc_3y,3-year AUC,0.754,0.799788041653178,-0.0457880416531776,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Qiu_2020_32117435,Qiu 2020 (32117435),GSE32894,DSS,auc_5y,5-year AUC,0.772,0.77080085018154,0.00119914981845981,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Qiu_2020_32117435,Qiu 2020 (32117435),GSE48075,OS,auc_1y,1-year AUC,0.711,0.528412168969244,0.182587831030756,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Qiu_2020_32117435,Qiu 2020 (32117435),GSE48075,OS,auc_3y,3-year AUC,0.754,0.522801608949211,0.231198391050789,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Qiu_2020_32117435,Qiu 2020 (32117435),GSE48075,OS,auc_5y,5-year AUC,0.772,0.427113119494025,0.344886880505975,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Shi_2023_37244876,Shi 2023 (37244876),GSE31684,OS,auc_1y,1-year AUC,0.734,0.552005147062361,0.181994852937639,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Shi_2023_37244876,Shi 2023 (37244876),GSE31684,OS,auc_3y,3-year AUC,0.742,0.525344320404266,0.216655679595735,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Shi_2023_37244876,Shi 2023 (37244876),GSE31684,OS,auc_5y,5-year AUC,0.726,0.513199260588188,0.212800739411812,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Shi_2023_37244876,Shi 2023 (37244876),GSE32894,DSS,auc_1y,1-year AUC,0.734,0.670436072086447,0.063563927913553,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Shi_2023_37244876,Shi 2023 (37244876),GSE32894,DSS,auc_3y,3-year AUC,0.742,0.709530287604458,0.0324697123955425,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Shi_2023_37244876,Shi 2023 (37244876),GSE32894,DSS,auc_5y,5-year AUC,0.726,0.777071950086352,-0.0510719500863518,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Shi_2023_37244876,Shi 2023 (37244876),GSE48075,OS,auc_1y,1-year AUC,0.734,0.563991772800006,0.170008227199994,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Shi_2023_37244876,Shi 2023 (37244876),GSE48075,OS,auc_3y,3-year AUC,0.742,0.570210416018056,0.171789583981944,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Shi_2023_37244876,Shi 2023 (37244876),GSE48075,OS,auc_5y,5-year AUC,0.726,0.523665644503737,0.202334355496263,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Tang_2020_32763782,Tang 2020 (32763782),GSE31684,OS,auc_3y,3-year AUC,0.715,0.514411359420748,0.200588640579252,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Tang_2020_32763782,Tang 2020 (32763782),GSE31684,OS,auc_5y,5-year AUC,0.704,0.503596440360942,0.200403559639058,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Tang_2020_32763782,Tang 2020 (32763782),GSE48075,OS,auc_3y,3-year AUC,0.715,0.29706308742224,0.41793691257776,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Tang_2020_32763782,Tang 2020 (32763782),GSE48075,OS,auc_5y,5-year AUC,0.704,0.250321354136282,0.453678645863718,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2021_34112144,Wang 2021 (34112144),GSE13507,CSS,auc_1y,1-year AUC,0.65,0.449383028157217,0.200616971842783,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2021_34112144,Wang 2021 (34112144),GSE13507,CSS,auc_3y,3-year AUC,0.71,0.537936554677359,0.172063445322641,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2021_34112144,Wang 2021 (34112144),GSE13507,CSS,auc_5y,5-year AUC,0.68,0.534424729415066,0.145575270584934,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2021_34112144,Wang 2021 (34112144),GSE32894,DSS,auc_1y,1-year AUC,0.65,0.509946446141186,0.140053553858814,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2021_34112144,Wang 2021 (34112144),GSE32894,DSS,auc_3y,3-year AUC,0.71,0.56991016759349,0.14008983240651,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2021_34112144,Wang 2021 (34112144),GSE32894,DSS,auc_5y,5-year AUC,0.68,0.609642288490947,0.0703577115090527,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2021_34112144,Wang 2021 (34112144),GSE48075,OS,auc_1y,1-year AUC,0.65,0.559303061713786,0.0906969382862142,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2021_34112144,Wang 2021 (34112144),GSE48075,OS,auc_3y,3-year AUC,0.71,0.530941973909087,0.179058026090913,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2021_34112144,Wang 2021 (34112144),GSE48075,OS,auc_5y,5-year AUC,0.68,0.493368659120348,0.186631340879652,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),GSE13507,CSS,auc_1y,1-year AUC,0.714,0.641668909427265,0.0723310905727353,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),GSE13507,CSS,auc_3y,3-year AUC,0.733,0.584298920708576,0.148701079291424,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),GSE13507,CSS,auc_5y,5-year AUC,0.731,0.615844178503249,0.115155821496751,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),GSE31684,OS,auc_1y,1-year AUC,0.714,0.634528575879175,0.0794714241208254,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),GSE31684,OS,auc_3y,3-year AUC,0.733,0.698494518419819,0.0345054815801807,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),GSE31684,OS,auc_5y,5-year AUC,0.731,0.627505125144519,0.103494874855481,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),GSE32894,DSS,auc_1y,1-year AUC,0.714,0.675573855231216,0.0384261447687838,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),GSE32894,DSS,auc_3y,3-year AUC,0.733,0.693854595491738,0.0391454045082623,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),GSE32894,DSS,auc_5y,5-year AUC,0.731,0.694400974113324,0.0365990258866764,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),GSE48075,OS,auc_1y,1-year AUC,0.714,0.488055278915078,0.225944721084923,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),GSE48075,OS,auc_3y,3-year AUC,0.733,0.465926549271713,0.267073450728287,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wang_2022_35251120,Wang 2022 (35251120),GSE48075,OS,auc_5y,5-year AUC,0.731,0.429459904135251,0.301540095864749,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wu_2020_33391264,Wu 2020 (33391264),GSE31684,OS,auc_1y,1-year AUC,0.625,0.526718504164321,0.0982814958356789,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wu_2020_33391264,Wu 2020 (33391264),GSE31684,OS,auc_3y,3-year AUC,0.643,0.531803318852699,0.111196681147301,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wu_2020_33391264,Wu 2020 (33391264),GSE31684,OS,auc_5y,5-year AUC,0.64,0.517112162614544,0.122887837385456,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wu_2020_33391264,Wu 2020 (33391264),GSE31684,OS,c_index,C-index,0.62,0.524540757749713,0.095459242250287,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wu_2024_38910160,Wu 2024 (38910160),GSE31684,OS,auc_1y,1-year AUC,0.75,0.537199148250793,0.212800851749207,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wu_2024_38910160,Wu 2024 (38910160),GSE31684,OS,auc_3y,3-year AUC,0.72,0.516241729972359,0.203758270027641,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wu_2024_38910160,Wu 2024 (38910160),GSE31684,OS,auc_5y,5-year AUC,0.74,0.524054729014677,0.215945270985323,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wu_2024_38910160,Wu 2024 (38910160),GSE48075,OS,auc_1y,1-year AUC,0.75,0.624355603330927,0.125644396669073,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wu_2024_38910160,Wu 2024 (38910160),GSE48075,OS,auc_3y,3-year AUC,0.72,0.571246997902947,0.148753002097053,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Wu_2024_38910160,Wu 2024 (38910160),GSE48075,OS,auc_5y,5-year AUC,0.74,0.499593283023745,0.240406716976255,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Xing_2022_36030212,Xing 2022 (36030212),GSE13507,CSS,auc_1y,1-year AUC,0.678,0.647811723338565,0.030188276661435,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Xing_2022_36030212,Xing 2022 (36030212),GSE13507,CSS,auc_3y,3-year AUC,0.697,0.628077589022425,0.0689224109775749,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Xing_2022_36030212,Xing 2022 (36030212),GSE13507,CSS,auc_5y,5-year AUC,0.704,0.633050981074838,0.0709490189251623,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Xing_2022_36030212,Xing 2022 (36030212),GSE48075,OS,auc_1y,1-year AUC,0.678,0.662464742453361,0.0155352575466394,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Xing_2022_36030212,Xing 2022 (36030212),GSE48075,OS,auc_3y,3-year AUC,0.697,0.546135319367533,0.150864680632467,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Xing_2022_36030212,Xing 2022 (36030212),GSE48075,OS,auc_5y,5-year AUC,0.704,0.486917497526688,0.217082502473312,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Xiong_2021_34354750,Xiong 2021 (34354750),GSE31684,OS,auc_1y,1-year AUC,0.82,0.543419843435,0.276580156565,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xiong_2021_34354750,Xiong 2021 (34354750),GSE31684,OS,auc_3y,3-year AUC,0.883,0.502905461862149,0.380094538137851,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xiong_2021_34354750,Xiong 2021 (34354750),GSE31684,OS,auc_5y,5-year AUC,0.879,0.502317019325225,0.376682980674776,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xiong_2021_34354750,Xiong 2021 (34354750),GSE32894,DSS,auc_1y,1-year AUC,0.82,0.51488483666449,0.30511516333551,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xiong_2021_34354750,Xiong 2021 (34354750),GSE32894,DSS,auc_3y,3-year AUC,0.883,0.423795605128558,0.459204394871442,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xiong_2021_34354750,Xiong 2021 (34354750),GSE32894,DSS,auc_5y,5-year AUC,0.879,0.435702696705066,0.443297303294934,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xiong_2021_34354750,Xiong 2021 (34354750),GSE48075,OS,auc_1y,1-year AUC,0.82,0.583244444544813,0.236755555455187,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xiong_2021_34354750,Xiong 2021 (34354750),GSE48075,OS,auc_3y,3-year AUC,0.883,0.565365736633096,0.317634263366904,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xiong_2021_34354750,Xiong 2021 (34354750),GSE48075,OS,auc_5y,5-year AUC,0.879,0.512029221640223,0.366970778359777,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),GSE13507,CSS,auc_1y,1-year AUC,0.818,0.578873220158927,0.239126779841073,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),GSE13507,CSS,auc_3y,3-year AUC,0.776,0.507610192562733,0.268389807437267,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),GSE13507,CSS,auc_5y,5-year AUC,0.771,0.501531800146575,0.269468199853425,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),GSE13507,CSS,c_index,C-index,0.695,0.506766215585628,0.188233784414372,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),GSE32894,DSS,auc_1y,1-year AUC,0.818,0.737830958426371,0.080169041573629,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),GSE32894,DSS,auc_3y,3-year AUC,0.776,0.782591819400917,-0.00659181940091669,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),GSE32894,DSS,auc_5y,5-year AUC,0.771,0.791870289689956,-0.0208702896899559,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),GSE32894,DSS,c_index,C-index,0.695,0.744091668656004,-0.0490916686560039,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),GSE48075,OS,auc_1y,1-year AUC,0.818,0.655300695026268,0.162699304973732,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),GSE48075,OS,auc_3y,3-year AUC,0.776,0.582120354286275,0.193879645713725,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),GSE48075,OS,auc_5y,5-year AUC,0.771,0.511248118153717,0.259751881846283,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Xu_2022_35299749,Xu 2022 (35299749),GSE48075,OS,c_index,C-index,0.695,0.593593593593594,0.101406406406406,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Yao_2022_36147509,Yao 2022 (36147509),GSE31684,OS,auc_1y,1-year AUC,0.784,0.492861894176687,0.291138105823313,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Yao_2022_36147509,Yao 2022 (36147509),GSE31684,OS,auc_3y,3-year AUC,0.754,0.599113802196694,0.154886197803306,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Yao_2022_36147509,Yao 2022 (36147509),GSE31684,OS,auc_5y,5-year AUC,0.788,0.581993510659018,0.206006489340982,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Yao_2022_36147509,Yao 2022 (36147509),GSE32894,DSS,auc_1y,1-year AUC,0.784,0.720410984998965,0.063589015001035,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Yao_2022_36147509,Yao 2022 (36147509),GSE32894,DSS,auc_3y,3-year AUC,0.754,0.813830543290808,-0.0598305432908077,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Yao_2022_36147509,Yao 2022 (36147509),GSE32894,DSS,auc_5y,5-year AUC,0.788,0.802131943259472,-0.0141319432594721,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Yao_2022_36147509,Yao 2022 (36147509),GSE48075,OS,auc_1y,1-year AUC,0.784,0.579720509058627,0.204279490941373,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Yao_2022_36147509,Yao 2022 (36147509),GSE48075,OS,auc_3y,3-year AUC,0.754,0.577143530682453,0.176856469317547,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Yao_2022_36147509,Yao 2022 (36147509),GSE48075,OS,auc_5y,5-year AUC,0.788,0.553275031013736,0.234724968986264,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Yin_2023_38229504,Yin 2023 (38229504),GSE31684,OS,auc_1y,1-year AUC,0.735,0.604808470700597,0.130191529299403,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Yin_2023_38229504,Yin 2023 (38229504),GSE31684,OS,auc_3y,3-year AUC,0.765,0.518397218774842,0.246602781225158,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Yin_2023_38229504,Yin 2023 (38229504),GSE31684,OS,auc_5y,5-year AUC,0.799,0.526754462514738,0.272245537485262,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Yin_2023_38229504,Yin 2023 (38229504),GSE48075,OS,auc_1y,1-year AUC,0.735,0.591304531107563,0.143695468892437,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Yin_2023_38229504,Yin 2023 (38229504),GSE48075,OS,auc_3y,3-year AUC,0.765,0.544197959068781,0.220802040931219,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Yin_2023_38229504,Yin 2023 (38229504),GSE48075,OS,auc_5y,5-year AUC,0.799,0.461863441815325,0.337136558184675,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_35958586,Zhang 2022 (35958586),GSE13507,CSS,auc_1y,1-year AUC,0.79,0.691799395890181,0.0982006041098189,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_35958586,Zhang 2022 (35958586),GSE13507,CSS,auc_3y,3-year AUC,0.77,0.661489786936649,0.108510213063351,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_35958586,Zhang 2022 (35958586),GSE13507,CSS,auc_5y,5-year AUC,0.78,0.671296551984271,0.108703448015729,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_35958586,Zhang 2022 (35958586),GSE48075,OS,auc_1y,1-year AUC,0.79,0.554100715200322,0.235899284799678,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_35958586,Zhang 2022 (35958586),GSE48075,OS,auc_3y,3-year AUC,0.77,0.569408613827716,0.200591386172284,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_35958586,Zhang 2022 (35958586),GSE48075,OS,auc_5y,5-year AUC,0.78,0.534014804934638,0.245985195065362,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_36421685,Zhang 2022 (36421685),GSE31684,OS,auc_1y,1-year AUC,0.69,0.589513732516347,0.100486267483653,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_36421685,Zhang 2022 (36421685),GSE31684,OS,auc_3y,3-year AUC,0.686,0.589112239821057,0.0968877601789427,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_36421685,Zhang 2022 (36421685),GSE31684,OS,auc_5y,5-year AUC,0.677,0.56903436970714,0.10796563029286,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_36421685,Zhang 2022 (36421685),GSE32894,DSS,auc_1y,1-year AUC,0.69,0.747902738956272,-0.0579027389562724,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_36421685,Zhang 2022 (36421685),GSE32894,DSS,auc_3y,3-year AUC,0.686,0.789420163227569,-0.103420163227569,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_36421685,Zhang 2022 (36421685),GSE32894,DSS,auc_5y,5-year AUC,0.677,0.775156616857588,-0.0981566168575875,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_36421685,Zhang 2022 (36421685),GSE48075,OS,auc_1y,1-year AUC,0.69,0.620312512153989,0.0696874878460107,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_36421685,Zhang 2022 (36421685),GSE48075,OS,auc_3y,3-year AUC,0.686,0.632136223111399,0.0538637768886008,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhang_2022_36421685,Zhang 2022 (36421685),GSE48075,OS,auc_5y,5-year AUC,0.677,0.594519660940506,0.0824803390594946,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zheng_2021_34899849,Zheng 2021 (34899849),GSE48075,OS,auc_1y,1-year AUC,0.856,0.579922249597711,0.276077750402289,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Zheng_2021_34899849,Zheng 2021 (34899849),GSE48075,OS,auc_3y,3-year AUC,0.867,0.577026197416457,0.289973802583543,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Zheng_2021_34899849,Zheng 2021 (34899849),GSE48075,OS,auc_5y,5-year AUC,0.893,0.483348370056079,0.409651629943921,FALSE,TRUE
+B. New cohort vs reported training value,B_new_cohort,train,Zhou_2022_35280438,Zhou 2022 (35280438),GSE31684,OS,auc_1y,1-year AUC,0.751,0.615554647391947,0.135445352608053,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhou_2022_35280438,Zhou 2022 (35280438),GSE31684,OS,auc_3y,3-year AUC,0.721,0.564724243975601,0.156275756024399,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhou_2022_35280438,Zhou 2022 (35280438),GSE31684,OS,auc_5y,5-year AUC,0.734,0.529406351029151,0.204593648970849,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhou_2022_35280438,Zhou 2022 (35280438),GSE48075,OS,auc_1y,1-year AUC,0.751,0.521655742817949,0.229344257182051,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhou_2022_35280438,Zhou 2022 (35280438),GSE48075,OS,auc_3y,3-year AUC,0.721,0.619729968933048,0.101270031066952,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zhou_2022_35280438,Zhou 2022 (35280438),GSE48075,OS,auc_5y,5-year AUC,0.734,0.552257743497013,0.181742256502987,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zou_2022_36267410,Zou 2022 (36267410),GSE13507,CSS,auc_1y,1-year AUC,0.66,0.666929722067491,-0.00692972206749132,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zou_2022_36267410,Zou 2022 (36267410),GSE13507,CSS,auc_3y,3-year AUC,0.71,0.634272071100489,0.0757279288995109,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zou_2022_36267410,Zou 2022 (36267410),GSE13507,CSS,auc_5y,5-year AUC,0.69,0.626803649090971,0.0631963509090288,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zou_2022_36267410,Zou 2022 (36267410),GSE31684,OS,auc_1y,1-year AUC,0.66,0.566177235646204,0.0938227643537964,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zou_2022_36267410,Zou 2022 (36267410),GSE31684,OS,auc_3y,3-year AUC,0.71,0.505828054174147,0.204171945825853,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zou_2022_36267410,Zou 2022 (36267410),GSE31684,OS,auc_5y,5-year AUC,0.69,0.495557674050663,0.194442325949336,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zou_2022_36267410,Zou 2022 (36267410),GSE32894,DSS,auc_1y,1-year AUC,0.66,0.596122912134501,0.063877087865499,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zou_2022_36267410,Zou 2022 (36267410),GSE32894,DSS,auc_3y,3-year AUC,0.71,0.689009819568225,0.0209901804317755,FALSE,FALSE
+B. New cohort vs reported training value,B_new_cohort,train,Zou_2022_36267410,Zou 2022 (36267410),GSE32894,DSS,auc_5y,5-year AUC,0.69,0.710985283317992,-0.0209852833179922,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Deng_2022_36685901,Deng 2022 (36685901),GSE13507,CSS,auc_1y,1-year AUC,0.79,0.41437807960484,0.37562192039516,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Deng_2022_36685901,Deng 2022 (36685901),GSE13507,CSS,auc_3y,3-year AUC,0.625,0.43054278019966,0.19445721980034,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Deng_2022_36685901,Deng 2022 (36685901),GSE13507,CSS,auc_5y,5-year AUC,0.63,0.404309806337946,0.225690193662055,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Deng_2022_36685901,Deng 2022 (36685901),GSE31684,OS,auc_1y,1-year AUC,0.79,0.640785056318173,0.149214943681828,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Deng_2022_36685901,Deng 2022 (36685901),GSE31684,OS,auc_3y,3-year AUC,0.625,0.566522842947184,0.0584771570528158,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Deng_2022_36685901,Deng 2022 (36685901),GSE31684,OS,auc_5y,5-year AUC,0.63,0.582744138446648,0.0472558615533524,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Deng_2022_36685901,Deng 2022 (36685901),GSE32894,DSS,auc_1y,1-year AUC,0.79,0.430626105398709,0.359373894601291,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Deng_2022_36685901,Deng 2022 (36685901),GSE32894,DSS,auc_3y,3-year AUC,0.625,0.413917898344403,0.211082101655597,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Deng_2022_36685901,Deng 2022 (36685901),GSE32894,DSS,auc_5y,5-year AUC,0.63,0.474408531630086,0.155591468369914,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Deng_2022_36685901,Deng 2022 (36685901),GSE48075,OS,auc_1y,1-year AUC,0.79,0.610283447966624,0.179716552033377,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Deng_2022_36685901,Deng 2022 (36685901),GSE48075,OS,auc_3y,3-year AUC,0.625,0.553493418738615,0.0715065812613848,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Deng_2022_36685901,Deng 2022 (36685901),GSE48075,OS,auc_5y,5-year AUC,0.63,0.539630302167039,0.0903696978329615,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Fu_2021_34266411,Fu 2021 (34266411),GSE13507,CSS,auc_1y,1-year AUC,0.753,0.612028949148044,0.140971050851956,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Fu_2021_34266411,Fu 2021 (34266411),GSE13507,CSS,auc_3y,3-year AUC,0.675,0.623896364946232,0.0511036350537682,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Fu_2021_34266411,Fu 2021 (34266411),GSE13507,CSS,auc_5y,5-year AUC,0.608,0.663118830636522,-0.0551188306365218,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Fu_2021_34266411,Fu 2021 (34266411),GSE32894,DSS,auc_1y,1-year AUC,0.753,0.559691984133497,0.193308015866503,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Fu_2021_34266411,Fu 2021 (34266411),GSE32894,DSS,auc_3y,3-year AUC,0.675,0.627703991395804,0.0472960086041966,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Fu_2021_34266411,Fu 2021 (34266411),GSE32894,DSS,auc_5y,5-year AUC,0.608,0.689507516729397,-0.0815075167293967,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Fu_2021_34266411,Fu 2021 (34266411),GSE48075,OS,auc_1y,1-year AUC,0.753,0.529039220719456,0.223960779280544,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Fu_2021_34266411,Fu 2021 (34266411),GSE48075,OS,auc_3y,3-year AUC,0.675,0.541720952718546,0.133279047281454,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Fu_2021_34266411,Fu 2021 (34266411),GSE48075,OS,auc_5y,5-year AUC,0.608,0.521733992810268,0.0862660071897319,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Jiang_2022_35646934,Jiang 2022 (35646934),GSE31684,OS,auc_1y,1-year AUC,0.712,0.707171064343693,0.00482893565630749,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Jiang_2022_35646934,Jiang 2022 (35646934),GSE31684,OS,auc_3y,3-year AUC,0.614,0.576581004591157,0.0374189954088429,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Jiang_2022_35646934,Jiang 2022 (35646934),GSE31684,OS,auc_5y,5-year AUC,0.608,0.579038693618044,0.0289613063819559,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Jiang_2022_35646934,Jiang 2022 (35646934),GSE48075,OS,auc_1y,1-year AUC,0.712,0.59874107881506,0.11325892118494,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Jiang_2022_35646934,Jiang 2022 (35646934),GSE48075,OS,auc_3y,3-year AUC,0.614,0.570624498574664,0.0433755014253356,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Jiang_2022_35646934,Jiang 2022 (35646934),GSE48075,OS,auc_5y,5-year AUC,0.608,0.564405240118976,0.0435947598810238,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Li_2023_36973645,Li 2023 (36973645),GSE31684,OS,auc_1y,1-year AUC,0.681,0.488049980273002,0.192950019726998,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Li_2023_36973645,Li 2023 (36973645),GSE31684,OS,auc_3y,3-year AUC,0.67,0.587883760562822,0.0821162394371779,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Li_2023_36973645,Li 2023 (36973645),GSE31684,OS,auc_5y,5-year AUC,0.646,0.563294365754761,0.0827056342452389,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Li_2023_36973645,Li 2023 (36973645),GSE32894,DSS,auc_1y,1-year AUC,0.681,0.698594949556336,-0.0175949495563358,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Li_2023_36973645,Li 2023 (36973645),GSE32894,DSS,auc_3y,3-year AUC,0.67,0.675851618019328,-0.00585161801932799,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Li_2023_36973645,Li 2023 (36973645),GSE32894,DSS,auc_5y,5-year AUC,0.646,0.72734082624526,-0.0813408262452598,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Li_2023_36973645,Li 2023 (36973645),GSE48075,OS,auc_1y,1-year AUC,0.681,0.471016985599891,0.209983014400109,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Li_2023_36973645,Li 2023 (36973645),GSE48075,OS,auc_3y,3-year AUC,0.67,0.42464694659188,0.24535305340812,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Li_2023_36973645,Li 2023 (36973645),GSE48075,OS,auc_5y,5-year AUC,0.646,0.329672854279047,0.316327145720953,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Lv_2021_33711453,Lv 2021 (33711453),GSE13507,CSS,auc_3y,3-year AUC,0.6335,0.480860360758973,0.152639639241027,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Lv_2021_33711453,Lv 2021 (33711453),GSE13507,CSS,auc_5y,5-year AUC,0.6575,0.497087933798923,0.160412066201077,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Lv_2021_33711453,Lv 2021 (33711453),GSE32894,DSS,auc_3y,3-year AUC,0.6335,0.642218332669386,-0.00871833266938637,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Lv_2021_33711453,Lv 2021 (33711453),GSE32894,DSS,auc_5y,5-year AUC,0.6575,0.673708232074592,-0.0162082320745923,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Lv_2021_33711453,Lv 2021 (33711453),GSE48075,OS,auc_3y,3-year AUC,0.6335,0.446493666399075,0.187006333600925,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Lv_2021_33711453,Lv 2021 (33711453),GSE48075,OS,auc_5y,5-year AUC,0.6575,0.37721771260204,0.28028228739796,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Shi_2023_37244876,Shi 2023 (37244876),GSE31684,OS,auc_1y,1-year AUC,0.702,0.552005147062361,0.149994852937639,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Shi_2023_37244876,Shi 2023 (37244876),GSE31684,OS,auc_3y,3-year AUC,0.665,0.525344320404266,0.139655679595735,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Shi_2023_37244876,Shi 2023 (37244876),GSE31684,OS,auc_5y,5-year AUC,0.629,0.513199260588188,0.115800739411812,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Shi_2023_37244876,Shi 2023 (37244876),GSE32894,DSS,auc_1y,1-year AUC,0.702,0.670436072086447,0.031563927913553,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Shi_2023_37244876,Shi 2023 (37244876),GSE32894,DSS,auc_3y,3-year AUC,0.665,0.709530287604458,-0.0445302876044574,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Shi_2023_37244876,Shi 2023 (37244876),GSE32894,DSS,auc_5y,5-year AUC,0.629,0.777071950086352,-0.148071950086352,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Shi_2023_37244876,Shi 2023 (37244876),GSE48075,OS,auc_1y,1-year AUC,0.702,0.563991772800006,0.138008227199994,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Shi_2023_37244876,Shi 2023 (37244876),GSE48075,OS,auc_3y,3-year AUC,0.665,0.570210416018056,0.0947895839819437,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Shi_2023_37244876,Shi 2023 (37244876),GSE48075,OS,auc_5y,5-year AUC,0.629,0.523665644503737,0.105334355496263,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wang_2021_34112144,Wang 2021 (34112144),GSE13507,CSS,auc_1y,1-year AUC,0.64,0.449383028157217,0.190616971842783,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wang_2021_34112144,Wang 2021 (34112144),GSE13507,CSS,auc_3y,3-year AUC,0.63,0.537936554677359,0.092063445322641,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wang_2021_34112144,Wang 2021 (34112144),GSE13507,CSS,auc_5y,5-year AUC,0.62,0.534424729415066,0.0855752705849337,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wang_2021_34112144,Wang 2021 (34112144),GSE32894,DSS,auc_1y,1-year AUC,0.64,0.509946446141186,0.130053553858814,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wang_2021_34112144,Wang 2021 (34112144),GSE32894,DSS,auc_3y,3-year AUC,0.63,0.56991016759349,0.0600898324065102,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wang_2021_34112144,Wang 2021 (34112144),GSE32894,DSS,auc_5y,5-year AUC,0.62,0.609642288490947,0.0103577115090526,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wang_2021_34112144,Wang 2021 (34112144),GSE48075,OS,auc_1y,1-year AUC,0.64,0.559303061713786,0.0806969382862142,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wang_2021_34112144,Wang 2021 (34112144),GSE48075,OS,auc_3y,3-year AUC,0.63,0.530941973909087,0.0990580260909127,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wang_2021_34112144,Wang 2021 (34112144),GSE48075,OS,auc_5y,5-year AUC,0.62,0.493368659120348,0.126631340879652,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wu_2020_33391264,Wu 2020 (33391264),GSE31684,OS,auc_1y,1-year AUC,0.65,0.526718504164321,0.123281495835679,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wu_2020_33391264,Wu 2020 (33391264),GSE31684,OS,auc_3y,3-year AUC,0.691,0.531803318852699,0.159196681147301,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wu_2020_33391264,Wu 2020 (33391264),GSE31684,OS,auc_5y,5-year AUC,0.671,0.517112162614544,0.153887837385456,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wu_2020_33391264,Wu 2020 (33391264),GSE31684,OS,c_index,C-index,0.61,0.524540757749713,0.085459242250287,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wu_2024_38910160,Wu 2024 (38910160),GSE31684,OS,auc_1y,1-year AUC,0.7,0.537199148250793,0.162800851749207,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wu_2024_38910160,Wu 2024 (38910160),GSE31684,OS,auc_3y,3-year AUC,0.65,0.516241729972359,0.133758270027641,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wu_2024_38910160,Wu 2024 (38910160),GSE31684,OS,auc_5y,5-year AUC,0.68,0.524054729014677,0.155945270985323,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wu_2024_38910160,Wu 2024 (38910160),GSE48075,OS,auc_1y,1-year AUC,0.7,0.624355603330927,0.075644396669073,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wu_2024_38910160,Wu 2024 (38910160),GSE48075,OS,auc_3y,3-year AUC,0.65,0.571246997902947,0.0787530020970531,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Wu_2024_38910160,Wu 2024 (38910160),GSE48075,OS,auc_5y,5-year AUC,0.68,0.499593283023745,0.180406716976255,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xing_2022_36030212,Xing 2022 (36030212),GSE13507,CSS,auc_1y,1-year AUC,0.574,0.647811723338565,-0.0738117233385651,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xing_2022_36030212,Xing 2022 (36030212),GSE13507,CSS,auc_3y,3-year AUC,0.639,0.628077589022425,0.010922410977575,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xing_2022_36030212,Xing 2022 (36030212),GSE13507,CSS,auc_5y,5-year AUC,0.638,0.633050981074838,0.00494901892516231,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xing_2022_36030212,Xing 2022 (36030212),GSE48075,OS,auc_1y,1-year AUC,0.574,0.662464742453361,-0.0884647424533607,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xing_2022_36030212,Xing 2022 (36030212),GSE48075,OS,auc_3y,3-year AUC,0.639,0.546135319367533,0.0928646806324667,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xing_2022_36030212,Xing 2022 (36030212),GSE48075,OS,auc_5y,5-year AUC,0.638,0.486917497526688,0.151082502473312,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xiong_2021_34354750,Xiong 2021 (34354750),GSE31684,OS,auc_1y,1-year AUC,0.6585,0.543419843435,0.115080156565,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xiong_2021_34354750,Xiong 2021 (34354750),GSE31684,OS,auc_3y,3-year AUC,0.654,0.502905461862149,0.151094538137851,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xiong_2021_34354750,Xiong 2021 (34354750),GSE31684,OS,auc_5y,5-year AUC,0.668,0.502317019325225,0.165682980674776,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xiong_2021_34354750,Xiong 2021 (34354750),GSE32894,DSS,auc_1y,1-year AUC,0.6585,0.51488483666449,0.14361516333551,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xiong_2021_34354750,Xiong 2021 (34354750),GSE32894,DSS,auc_3y,3-year AUC,0.654,0.423795605128558,0.230204394871442,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xiong_2021_34354750,Xiong 2021 (34354750),GSE32894,DSS,auc_5y,5-year AUC,0.668,0.435702696705066,0.232297303294934,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xiong_2021_34354750,Xiong 2021 (34354750),GSE48075,OS,auc_1y,1-year AUC,0.6585,0.583244444544813,0.0752555554551873,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xiong_2021_34354750,Xiong 2021 (34354750),GSE48075,OS,auc_3y,3-year AUC,0.654,0.565365736633096,0.0886342633669042,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xiong_2021_34354750,Xiong 2021 (34354750),GSE48075,OS,auc_5y,5-year AUC,0.668,0.512029221640223,0.155970778359777,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xu_2022_35299749,Xu 2022 (35299749),GSE13507,CSS,auc_1y,1-year AUC,0.589,0.578873220158927,0.0101267798410734,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xu_2022_35299749,Xu 2022 (35299749),GSE32894,DSS,auc_1y,1-year AUC,0.589,0.737830958426371,-0.148830958426371,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Xu_2022_35299749,Xu 2022 (35299749),GSE48075,OS,auc_1y,1-year AUC,0.589,0.655300695026268,-0.0663006950262677,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yao_2022_36147509,Yao 2022 (36147509),GSE31684,OS,auc_1y,1-year AUC,0.673,0.492861894176687,0.180138105823313,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yao_2022_36147509,Yao 2022 (36147509),GSE31684,OS,auc_3y,3-year AUC,0.625,0.599113802196694,0.0258861978033064,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yao_2022_36147509,Yao 2022 (36147509),GSE31684,OS,auc_5y,5-year AUC,0.594,0.581993510659018,0.0120064893409821,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yao_2022_36147509,Yao 2022 (36147509),GSE32894,DSS,auc_1y,1-year AUC,0.673,0.720410984998965,-0.047410984998965,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yao_2022_36147509,Yao 2022 (36147509),GSE32894,DSS,auc_3y,3-year AUC,0.625,0.813830543290808,-0.188830543290808,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yao_2022_36147509,Yao 2022 (36147509),GSE32894,DSS,auc_5y,5-year AUC,0.594,0.802131943259472,-0.208131943259472,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yao_2022_36147509,Yao 2022 (36147509),GSE48075,OS,auc_1y,1-year AUC,0.673,0.579720509058627,0.0932794909413731,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yao_2022_36147509,Yao 2022 (36147509),GSE48075,OS,auc_3y,3-year AUC,0.625,0.577143530682453,0.0478564693175474,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yao_2022_36147509,Yao 2022 (36147509),GSE48075,OS,auc_5y,5-year AUC,0.594,0.553275031013736,0.0407249689862638,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yin_2023_38229504,Yin 2023 (38229504),GSE31684,OS,auc_1y,1-year AUC,0.667,0.604808470700597,0.0621915292994029,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yin_2023_38229504,Yin 2023 (38229504),GSE31684,OS,auc_3y,3-year AUC,0.613,0.518397218774842,0.094602781225158,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yin_2023_38229504,Yin 2023 (38229504),GSE31684,OS,auc_5y,5-year AUC,0.629,0.526754462514738,0.102245537485262,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yin_2023_38229504,Yin 2023 (38229504),GSE48075,OS,auc_1y,1-year AUC,0.667,0.591304531107563,0.075695468892437,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yin_2023_38229504,Yin 2023 (38229504),GSE48075,OS,auc_3y,3-year AUC,0.613,0.544197959068781,0.0688020409312187,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Yin_2023_38229504,Yin 2023 (38229504),GSE48075,OS,auc_5y,5-year AUC,0.629,0.461863441815325,0.167136558184675,FALSE,TRUE
+B. New cohort vs reported external median,B_new_cohort,external_median,Zhang_2022_35958586,Zhang 2022 (35958586),GSE13507,CSS,auc_1y,1-year AUC,0.725,0.691799395890181,0.033200604109819,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Zhang_2022_35958586,Zhang 2022 (35958586),GSE13507,CSS,auc_3y,3-year AUC,0.695,0.661489786936649,0.0335102130633513,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Zhang_2022_35958586,Zhang 2022 (35958586),GSE13507,CSS,auc_5y,5-year AUC,0.71,0.671296551984271,0.0387034480157292,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Zhang_2022_35958586,Zhang 2022 (35958586),GSE48075,OS,auc_1y,1-year AUC,0.725,0.554100715200322,0.170899284799679,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Zhang_2022_35958586,Zhang 2022 (35958586),GSE48075,OS,auc_3y,3-year AUC,0.695,0.569408613827716,0.125591386172284,FALSE,FALSE
+B. New cohort vs reported external median,B_new_cohort,external_median,Zhang_2022_35958586,Zhang 2022 (35958586),GSE48075,OS,auc_5y,5-year AUC,0.71,0.534014804934638,0.175985195065362,FALSE,FALSE

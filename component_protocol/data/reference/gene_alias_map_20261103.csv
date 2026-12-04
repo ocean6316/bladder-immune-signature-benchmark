@@ -1,0 +1,5 @@
+cancer,signature_id,gene_reported,hgnc_current,basis,in_sc_after_map,status
+bladder,Luo_2020_33048468,KIR2DS4,KIR2DS4,current,0,current_symbol_not_in_sc
+bladder,Zhang_2022_34530089,VEGFD,VEGFD,current,0,current_symbol_not_in_sc
+bladder,Yao_2022_36147509,PRKY,PRKY,current,0,current_symbol_not_in_sc
+bladder,Yan_2024_38789872,NBR2,NBR2,current,0,current_symbol_not_in_sc

@@ -1,0 +1,9 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+40057601,ACKR3,ACKR3,,0.28286,risk,text,
+40057601,MMP9,MMP9,,0.15249,risk,text,
+40057601,PDGFD,PDGFD,,0.25586,risk,text,
+40057601,PSMB8,PSMB8,,-0.3538,protective,text,
+40057601,PTPN6,PTPN6,,-0.3424,protective,text,
+40057601,SDC2,SDC2,,-0.20622,protective,text,
+40057601,SRC,SRC,,-0.28076,protective,text,
+40057601,TNFRSF12A,TNFRSF12A,,0.15415,risk,text,

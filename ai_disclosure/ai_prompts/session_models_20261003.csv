@@ -1,0 +1,7 @@
+session,first,last,main_models,subagent_models
+05885a0b-0001-441a-82e9-87fe8e6685d3,2026-09-20T00:23:41.644Z,2026-09-29T11:26:17.014Z,claude-fable-5-1 (413); claude-opus-5 (93),claude-sonnet-5 (944); claude-fable-5-1 (129); claude-sonnet-5-5 (17)
+38f62c6e-25f6-46bc-8d57-4328e4062716,2026-09-20T07:45:27.376Z,2026-10-03T02:16:48.958Z,claude-opus-5-5 (735); claude-opus-5 (126); claude-fable-5-1 (76),claude-opus-5-5 (89)
+3bd40d0f-b476-4f55-bccf-e7aa17f632b1,2026-09-29T13:08:46.625Z,2026-10-03T10:54:21.479Z,claude-fable-5-1 (624),claude-fable-5-1 (601)
+88ad1046-36b9-4d2f-8e12-e3baa964aecb,2026-10-03T09:22:42.078Z,2026-10-03T09:28:47.989Z,claude-opus-5-5 (13); claude-fable-5-1 (2),
+c4e94109-fb77-4abd-91f1-9954dc74437f,2026-09-18T08:07:29.348Z,2026-09-20T00:22:25.243Z,claude-fable-5-1 (583),
+ec2ef0f8-dc03-4273-a7b3-b0535ff45fd9,2026-09-29T11:27:10.644Z,2026-10-03T13:04:15.756Z,claude-opus-5-5 (921),claude-sonnet-5-5 (708); claude-opus-5-5 (197)

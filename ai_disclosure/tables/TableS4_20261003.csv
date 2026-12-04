@@ -1,0 +1,8 @@
+Signature,Scoring,Tier,Cohort,Main-analysis cell,Uno C,Null,Null 5th pct,Uno C < null 5th,Adjusted HR per SD (95% CI),HR upper bound < 1
+Deng 2021 (33747201),zscore,complete,GSE13507,Yes,0.434,N2,0.375,"",0.74 (0.56–0.97),Yes
+Jin 2021 (33465047),zscore,complete,GSE32894,"",0.488,N2,0.322,"",0.57 (0.39–0.83),Yes
+Li 2020 (33323544),zscore,complete,GSE31684,Yes,0.436,N2,0.439,Yes,0.95 (0.67–1.34),""
+Jiang 2020 (32884943),center,complete,GSE48075,"",0.400,N2,0.401,Yes,0.84 (0.60–1.18),""
+Jin 2021 (33465047),center,complete,GSE32894,"",0.465,N2,0.327,"",0.64 (0.45–0.92),Yes
+Li 2020 (33323544),center,complete,GSE31684,Yes,0.442,N2,0.437,"",0.58 (0.44–0.77),Yes
+Tang 2020 (32763782),center,complete,GSE48075,Yes,0.400,N2,0.401,Yes,0.84 (0.60–1.18),""

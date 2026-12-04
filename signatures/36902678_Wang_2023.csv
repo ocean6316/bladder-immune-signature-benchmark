@@ -1,0 +1,6 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+36902678,NCAM1,NCAM1,,0.523,risk,text,
+36902678,CNTN1,CNTN1,,0.245,risk,text,
+36902678,PTGIS,PTGIS,,0.218,risk,text,
+36902678,ADRB3,ADRB3,,-1.035,protective,text,paper explicitly states ADRB3 acted as a protective factor for survival (Discussion)
+36902678,ANLN,ANLN,,0.250,risk,text,

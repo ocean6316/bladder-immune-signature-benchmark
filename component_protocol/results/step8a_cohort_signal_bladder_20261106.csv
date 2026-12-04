@@ -1,0 +1,3 @@
+signal,term,n,events,hr_sd,hr_lo,hr_hi,p,hr_per_unit,note
+TMB (mutations per Mb),TMB,272,173,0.667352529795827,0.541451208012332,0.822529144703185,0.000149669653536183,0.95871066345956,hr_sd per SD; hr_per_unit per mutation/Mb
+ECOG performance status,ecog1,348,232,1.45767376765187,1.27022289530255,1.67278736728666,8.05569768351039e-08,2.16692916409043,binary; hr_per_unit is ECOG >= 1 vs 0

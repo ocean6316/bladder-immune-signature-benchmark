@@ -1,0 +1,7 @@
+route_status,K,N,cancer
+not_reproduced,2,15,bladder
+not_reproduced,3,5,bladder
+not_reproduced,4,1,bladder
+partial,2,1,bladder
+partial,3,1,bladder
+reproduced,2,1,bladder

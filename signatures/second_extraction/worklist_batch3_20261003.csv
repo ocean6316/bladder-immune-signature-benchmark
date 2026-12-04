@@ -1,0 +1,21 @@
+signature_id,pmid,tier,score_type,n_genes,sources
+Liu_2023_36978709,36978709,approx,equal_weight,5,literature/fulltext_md/36978709.md;literature/fulltext_supp/36978709/;literature/fulltext_fig\36978709
+Shi_2023_37244876,37244876,complete,weighted_linear,7,literature/fulltext_pdf_txt_mupdf/37244876.txt;literature/fulltext_pdf_txt/37244876.txt
+Xu_2023_37301098,37301098,complete,weighted_linear,3,literature/fulltext_pdf_txt_mupdf/37301098.txt;literature/fulltext_pdf_txt/37301098.txt
+Zhou_2023_37379131,37379131,complete,gene_pair,5,literature/fulltext_md/37379131.md;literature/fulltext_supp/37379131/
+Jiang_2023_37423913,37423913,complete,weighted_linear,3,literature/fulltext_pdf_txt_mupdf/37423913.txt;literature/fulltext_pdf_txt/37423913.txt
+Lin_2023_37578544,37578544,complete,weighted_linear,4,literature/fulltext_pdf_txt_mupdf/37578544.txt;literature/fulltext_pdf_txt/37578544.txt
+Xiaoqin_2024_37740848,37740848,approx,weighted_linear,17 (1 lncRNA + 16 mRNA),literature/fulltext_pdf_txt_mupdf/37740848.txt;literature/fulltext_pdf_txt/37740848.txt
+Zhou_2023_37954600,37954600,approx,weighted_linear,3,literature/fulltext_md/37954600.md;literature/fulltext_supp/37954600/
+Shen_2023_37965307,37965307,complete,weighted_linear,9,literature/fulltext_md/37965307.md;literature/fulltext_supp/37965307/
+Liu_2023_38073378,38073378,complete,weighted_linear,4,literature/fulltext_pdf_txt_mupdf/38073378.txt;literature/fulltext_pdf_txt/38073378.txt
+Wang_2024_38216619,38216619,approx,weighted_linear,6,literature/fulltext_md/38216619.md;literature/fulltext_supp/38216619/
+Yin_2023_38229504,38229504,complete,weighted_linear,4,literature/fulltext_md/38229504.md;literature/fulltext_supp/38229504/
+Yan_2024_38789872,38789872,complete,weighted_linear,13,literature/fulltext_pdf_txt_mupdf/38789872.txt;literature/fulltext_pdf_txt/38789872.txt
+Zhou_2024_38848880,38848880,complete,gene_pair,4,literature/fulltext_pdf_txt_mupdf/38848880.txt;literature/fulltext_pdf_txt/38848880.txt
+Wu_2024_38910160,38910160,complete,weighted_linear,9,literature/fulltext_md/38910160.md;literature/fulltext_supp/38910160/;literature/fulltext_fig\38910160
+Chen_2024_39160525,39160525,complete,weighted_linear,9,literature/fulltext_md/39160525.md;literature/fulltext_supp/39160525/
+Guo_2024_39816541,39816541,complete,weighted_linear,11,literature/fulltext_md/39816541.md;literature/fulltext_supp/39816541/
+Guo_2025_40057601,40057601,complete,weighted_linear,8,literature/fulltext_md/40057601.md;literature/fulltext_supp/40057601/
+Luo_2025_40249571,40249571,complete,weighted_linear,20,literature/fulltext_md/40249571.md;literature/fulltext_supp/40249571/
+Huang_2026_41337795,41337795,complete,weighted_linear,8,literature/fulltext_pdf_txt_mupdf/41337795.txt;literature/fulltext_pdf_txt/41337795.txt

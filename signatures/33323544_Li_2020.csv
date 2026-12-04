@@ -1,0 +1,5 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+33323544,CTSG,CTSG,,0.162,risk,text,"LASSO Cox coefficient from IPM risk-score formula in Results, selected by appearing >900/1000 LASSO bootstrap repetitions"
+33323544,TREML4,TREML4,,1.167,risk,text,"LASSO Cox coefficient from IPM risk-score formula in Results, selected by appearing >900/1000 LASSO bootstrap repetitions"
+33323544,KRT1,KRT1,,0.164,risk,text,"LASSO Cox coefficient from IPM risk-score formula in Results, selected by appearing >900/1000 LASSO bootstrap repetitions"
+33323544,PPBP,PPBP,,-0.326,protective,text,"LASSO Cox coefficient from IPM risk-score formula in Results, selected by appearing >900/1000 LASSO bootstrap repetitions"

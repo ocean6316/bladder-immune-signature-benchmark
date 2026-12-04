@@ -1,0 +1,79 @@
+{
+  "title": "Multi-cohort re-evaluation of immune-related prognostic gene signatures in bladder cancer: code and data",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Chang, Hao-Han",
+      "affiliation": "Graduate Institute of Clinical Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    },
+    {
+      "name": "Chang, Chun-Kai",
+      "affiliation": "Graduate Institute of Clinical Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    },
+    {
+      "name": "Tang, Tsz-Yi",
+      "affiliation": "Graduate Institute of Clinical Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    },
+    {
+      "name": "Jhan, Jhen-Hao",
+      "affiliation": "Graduate Institute of Clinical Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    },
+    {
+      "name": "Dong, Shao-Wei",
+      "affiliation": "Department of Urology, Shuang Ho Hospital, Taipei Medical University, New Taipei City, Taiwan"
+    },
+    {
+      "name": "Li, Chia-Yang",
+      "affiliation": "Graduate Institute of Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    },
+    {
+      "name": "Bao, Bo-Ying",
+      "affiliation": "Department of Pharmacy, China Medical University, Taichung 40403, Taiwan"
+    },
+    {
+      "name": "Geng, Jiun-Hung",
+      "affiliation": "Graduate Institute of Clinical Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    },
+    {
+      "name": "Chang, Li-Hsin",
+      "affiliation": "Graduate Institute of Animal Vaccine Technology, National Pingtung University of Science and Technology, Pingtung 91201, Taiwan"
+    },
+    {
+      "name": "Ou, Hsien-Che",
+      "affiliation": "Graduate Institute of Clinical Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    },
+    {
+      "name": "Lee, Hsiang-Ying",
+      "affiliation": "Graduate Institute of Clinical Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    },
+    {
+      "name": "Juan, Yung-Shun",
+      "affiliation": "Graduate Institute of Clinical Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    },
+    {
+      "name": "Leong, Mei-Kar",
+      "affiliation": "Graduate Institute of Clinical Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    },
+    {
+      "name": "Lin, Xin-Yi",
+      "affiliation": "Graduate Institute of Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    },
+    {
+      "name": "Liu, Chia-Hsin",
+      "affiliation": "Graduate Institute of Clinical Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    },
+    {
+      "name": "Huang, Shu-Pin",
+      "affiliation": "Graduate Institute of Clinical Medicine, College of Medicine, Kaohsiung Medical University, Kaohsiung 80708, Taiwan"
+    }
+  ],
+  "description": "Code, extracted signature data, protocol with deviation log, and results for a multi-cohort re-evaluation of 64 published immune-related prognostic gene signatures for bladder cancer.",
+  "keywords": [
+    "bladder cancer",
+    "gene signature",
+    "reproducibility",
+    "benchmark",
+    "immune checkpoint inhibitor"
+  ]
+}

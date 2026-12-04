@@ -1,0 +1,6 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+37379131,ANXA1,ANXA1,BTG1,0.548,risk,"text (Results, BCRS formula)",
+37379131,ANXA1,ANXA1,MDK,0.294,risk,"text (Results, BCRS formula)",
+37379131,CALD1,CALD1,IL32,0.645,risk,"text (Results, BCRS formula)",
+37379131,EMP1,EMP1,ARPC5,0.461,risk,"text (Results, BCRS formula)",
+37379131,ABRACL,ABRACL,PSMD2,-0.334,protective,"text (Results, BCRS formula)",

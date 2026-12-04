@@ -1,0 +1,2 @@
+cancer,share_thr,lfc_thr,n_signatures,n_gene_rows,genes_nonspecific,genes_myeloid,genes_stromal,genes_endothelial,genes_lymphoid,genes_not_detected,genes_proliferation,genes_tumor_epithelial,sig_two_or_more_named,sig_one_named_plus_other,sig_eligible_masking_test,sig_lymph_and_myeloid,sig_lymph_and_stromal,median_prop_other
+bladder,0.5,1.0,51,510,427,21,18,15,14,11,3,1,1,11,12,0,0,0.875

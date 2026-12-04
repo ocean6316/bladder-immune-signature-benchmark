@@ -1,0 +1,153 @@
+pmid,term,coefficient,sign,direction_stated,location,confidence,note
+36978709,CD3G,,−,protective,"Methods 2.5 formula; Results 3.2; Fig 3D,E",medium,"No coefficient: equal-weight score = scale(sum(HR>1 genes) - sum(HR<1 genes)). High expression of this gene = better OS in TCGA and IMvigor210 KM (Fig 3D,E; read from figure), so gene sits in HR<1 set, implied weight -1 (equal weight)."
+36978709,CD8A,,−,protective,"Methods 2.5 formula; Results 3.2; Fig 3D,E",medium,"No coefficient: equal-weight score = scale(sum(HR>1 genes) - sum(HR<1 genes)). High expression of this gene = better OS in TCGA and IMvigor210 KM (Fig 3D,E; read from figure), so gene sits in HR<1 set, implied weight -1 (equal weight)."
+36978709,CTLA4,,−,protective,"Methods 2.5 formula; Results 3.2; Fig 3D,E",medium,"No coefficient: equal-weight score = scale(sum(HR>1 genes) - sum(HR<1 genes)). High expression of this gene = better OS in TCGA and IMvigor210 KM (Fig 3D,E; read from figure), so gene sits in HR<1 set, implied weight -1 (equal weight)."
+36978709,FAM3B,,−,protective,"Methods 2.5 formula; Results 3.2; Fig 3D,E",medium,"No coefficient: equal-weight score = scale(sum(HR>1 genes) - sum(HR<1 genes)). High expression of this gene = better OS in TCGA and IMvigor210 KM (Fig 3D,E; read from figure), so gene sits in HR<1 set, implied weight -1 (equal weight)."
+36978709,GNLY,,−,protective,"Methods 2.5 formula; Results 3.2; Fig 3D,E",medium,"No coefficient: equal-weight score = scale(sum(HR>1 genes) - sum(HR<1 genes)). High expression of this gene = better OS in TCGA and IMvigor210 KM (Fig 3D,E; read from figure), so gene sits in HR<1 set, implied weight -1 (equal weight)."
+37244876,LGALS1,0.246,+,,"Results, TCMGrisk formula (multivariate Cox)",high,Formula printed with spaced en-dash/minus before negative coefficients; ANXA1 line-broken in text
+37244876,CTSS,-0.178,−,,"Results, TCMGrisk formula (multivariate Cox)",high,Formula printed with spaced en-dash/minus before negative coefficients; ANXA1 line-broken in text
+37244876,GZMA,-0.315,−,,"Results, TCMGrisk formula (multivariate Cox)",high,Formula printed with spaced en-dash/minus before negative coefficients; ANXA1 line-broken in text
+37244876,CDK2AP2,-0.345,−,,"Results, TCMGrisk formula (multivariate Cox)",high,Formula printed with spaced en-dash/minus before negative coefficients; ANXA1 line-broken in text
+37244876,TALDO1,0.411,+,,"Results, TCMGrisk formula (multivariate Cox)",high,Formula printed with spaced en-dash/minus before negative coefficients; ANXA1 line-broken in text
+37244876,ANXA1,0.168,+,,"Results, TCMGrisk formula (multivariate Cox)",high,Formula printed with spaced en-dash/minus before negative coefficients; ANXA1 line-broken in text
+37244876,TSPO,-0.319,−,,"Results, TCMGrisk formula (multivariate Cox)",high,Formula printed with spaced en-dash/minus before negative coefficients; ANXA1 line-broken in text
+37301098,ANXA1,0.36800,+,,"Results, FIPS formula (multivariate Cox)",high,Expression normalized before scoring per Methods
+37301098,CLSTN2,0.21774,+,,"Results, FIPS formula (multivariate Cox)",high,Expression normalized before scoring per Methods
+37301098,PLEKHG4B,0.22940,+,,"Results, FIPS formula (multivariate Cox)",high,Expression normalized before scoring per Methods
+37379131,ANXA1|BTG1,0.548,+,,"Results, BCRS formula (Fig 4E multivariate Cox stepwise)",high,Pair=1 if geneA expression > geneB else 0
+37379131,ANXA1|MDK,0.294,+,,"Results, BCRS formula (Fig 4E multivariate Cox stepwise)",high,Pair=1 if geneA expression > geneB else 0
+37379131,CALD1|IL32,0.645,+,,"Results, BCRS formula (Fig 4E multivariate Cox stepwise)",high,Pair=1 if geneA expression > geneB else 0
+37379131,EMP1|ARPC5,0.461,+,,"Results, BCRS formula (Fig 4E multivariate Cox stepwise)",high,Pair=1 if geneA expression > geneB else 0
+37379131,ABRACL|PSMD2,-0.334,−,,"Results, BCRS formula (Fig 4E multivariate Cox stepwise)",high,Pair=1 if geneA expression > geneB else 0
+37423913,TGFB1I1,0.0068,+,,"Results, MSR Score formula (LASSO lambda 0.02)",high,"Minus is ASCII hyphen between terms in formula ""0.0068*(TGFB1I1)- 0.00023*(ID1) + 0.00092*(AKR1B1)""; Methods formula itself not rendered in text"
+37423913,ID1,-0.00023,−,,"Results, MSR Score formula (LASSO lambda 0.02)",high,"Minus is ASCII hyphen between terms in formula ""0.0068*(TGFB1I1)- 0.00023*(ID1) + 0.00092*(AKR1B1)""; Methods formula itself not rendered in text"
+37423913,AKR1B1,0.00092,+,,"Results, MSR Score formula (LASSO lambda 0.02)",high,"Minus is ASCII hyphen between terms in formula ""0.0068*(TGFB1I1)- 0.00023*(ID1) + 0.00092*(AKR1B1)""; Methods formula itself not rendered in text"
+37578544,APOL6,-0.130609631967094,−,,"Results, Risk score formula (LASSO)",high,All four coefficients negative as printed (Unicode minus)
+37578544,ETV7,-0.129505990332011,−,,"Results, Risk score formula (LASSO)",high,All four coefficients negative as printed (Unicode minus)
+37578544,SH2D2A,-0.343916176876858,−,,"Results, Risk score formula (LASSO)",high,All four coefficients negative as printed (Unicode minus)
+37578544,CIITA,-0.00307068560350745,−,,"Results, Risk score formula (LASSO)",high,All four coefficients negative as printed (Unicode minus)
+37740848,NR2F1-AS1,0.26999,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,DEFB133,1.900706,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,RBP7,0.02581,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,PDGFRA,0.044236,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,CGB3,0.014592,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,PDGFD,0.032424,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,SCG2,0.017401,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,ADCYAP1R1,0.137766,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,OPRL1,0.037382,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,PGR,0.785886,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,PSMD1,0.112375,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,TANK,-0.30601,−,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,PRDX1,0.078298,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,ADIPOR2,0.115854,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,S100A8,0.000223,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,AHNAK,0.100081,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37740848,EGFR,0.065154,+,,Fig 4C (coefficient table image; text says coef values shown in Fig 4C),high,"Read from rendered PDF figure image (fulltext_fig had no file for this PMID); LASSO Cox, 17 genes = 1 lncRNA + 16 mRNA; digits clearly legible"
+37954600,NAMPT,,+,risk,Results Fig 2F text; Methods formula Riskscore=sum(Coef*x),low,"No numeric coefficients in text, supp tables or R script (r-4-7.riskmodel.R only computes them at run time). Direction inferred from text: with increasing risk score IDO1 downregulated, NAMPT and ACAT1 upregulated. LASSO lambda=0.001919658."
+37954600,ACAT1,,+,risk,Results Fig 2F text; Methods formula Riskscore=sum(Coef*x),low,"No numeric coefficients in text, supp tables or R script (r-4-7.riskmodel.R only computes them at run time). Direction inferred from text: with increasing risk score IDO1 downregulated, NAMPT and ACAT1 upregulated. LASSO lambda=0.001919658."
+37954600,IDO1,,−,protective,Results Fig 2F text; Methods formula Riskscore=sum(Coef*x),low,"No numeric coefficients in text, supp tables or R script (r-4-7.riskmodel.R only computes them at run time). Direction inferred from text: with increasing risk score IDO1 downregulated, NAMPT and ACAT1 upregulated. LASSO lambda=0.001919658."
+37965307,C3orf62,-0.099662222260127,−,,"Results (Fig 5A,B) Risk score formula",high,LASSO + multivariate Cox
+37965307,DPYSL2,0.106039015724471,+,,"Results (Fig 5A,B) Risk score formula",high,LASSO + multivariate Cox
+37965307,GZMA,-0.25538986534307,−,,"Results (Fig 5A,B) Risk score formula",high,LASSO + multivariate Cox
+37965307,SERPINB3,0.085706581025753,+,,"Results (Fig 5A,B) Risk score formula",high,LASSO + multivariate Cox
+37965307,RHCG,0.0782409611222662,+,,"Results (Fig 5A,B) Risk score formula",high,LASSO + multivariate Cox
+37965307,PTPRR,-0.081618821104433,−,,"Results (Fig 5A,B) Risk score formula",high,LASSO + multivariate Cox
+37965307,STMN3,0.102457210158663,+,,"Results (Fig 5A,B) Risk score formula",high,LASSO + multivariate Cox
+37965307,TMPRSS4,-0.1019226467793,−,,"Results (Fig 5A,B) Risk score formula",high,LASSO + multivariate Cox
+37965307,COMP,0.0712031406107373,+,,"Results (Fig 5A,B) Risk score formula",high,LASSO + multivariate Cox
+38073378,PSMC1,0.793,+,,"Results, Risk score formula (LASSO Cox)",high,
+38073378,RAC3,0.514,+,,"Results, Risk score formula (LASSO Cox)",high,
+38073378,ROBO2,0.456,+,,"Results, Risk score formula (LASSO Cox)",high,
+38073378,ITGB3,0.397,+,,"Results, Risk score formula (LASSO Cox)",high,
+38216619,TNFRSF12A,,+,risk,Results 3.2 text; coefficients in Fig 2F only,low,"Numeric LASSO coefficients shown only in Fig 2F, which is not available locally (no figure file or PDF; supp PDF has only univariate/DE tables, not used). Direction as stated in text (unfavorable vs protective)."
+38216619,IL1R1,,+,risk,Results 3.2 text; coefficients in Fig 2F only,low,"Numeric LASSO coefficients shown only in Fig 2F, which is not available locally (no figure file or PDF; supp PDF has only univariate/DE tables, not used). Direction as stated in text (unfavorable vs protective)."
+38216619,ELN,,+,risk,Results 3.2 text; coefficients in Fig 2F only,low,"Numeric LASSO coefficients shown only in Fig 2F, which is not available locally (no figure file or PDF; supp PDF has only univariate/DE tables, not used). Direction as stated in text (unfavorable vs protective)."
+38216619,CYP26B1,,+,risk,Results 3.2 text; coefficients in Fig 2F only,low,"Numeric LASSO coefficients shown only in Fig 2F, which is not available locally (no figure file or PDF; supp PDF has only univariate/DE tables, not used). Direction as stated in text (unfavorable vs protective)."
+38216619,NR1H3,,−,protective,Results 3.2 text; coefficients in Fig 2F only,low,"Numeric LASSO coefficients shown only in Fig 2F, which is not available locally (no figure file or PDF; supp PDF has only univariate/DE tables, not used). Direction as stated in text (unfavorable vs protective)."
+38216619,ITIH4,,−,protective,Results 3.2 text; coefficients in Fig 2F only,low,"Numeric LASSO coefficients shown only in Fig 2F, which is not available locally (no figure file or PDF; supp PDF has only univariate/DE tables, not used). Direction as stated in text (unfavorable vs protective)."
+38229504,GPR171,-0.3654,−,,Results 3.5 risk score formula (LASSO Cox),medium,"Chinese full text. Printed HOXB3 and HOXB5 coefficients are identical (-0.2885); possible typo in original, extracted as printed. Fullwidth minus signs used."
+38229504,HOXB3,-0.2885,−,,Results 3.5 risk score formula (LASSO Cox),medium,"Chinese full text. Printed HOXB3 and HOXB5 coefficients are identical (-0.2885); possible typo in original, extracted as printed. Fullwidth minus signs used."
+38229504,HOXB5,-0.2885,−,,Results 3.5 risk score formula (LASSO Cox),medium,"Chinese full text. Printed HOXB3 and HOXB5 coefficients are identical (-0.2885); possible typo in original, extracted as printed. Fullwidth minus signs used."
+38229504,HOXB6,0.3087,+,,Results 3.5 risk score formula (LASSO Cox),medium,"Chinese full text. Printed HOXB3 and HOXB5 coefficients are identical (-0.2885); possible typo in original, extracted as printed. Fullwidth minus signs used."
+38789872,ME1,0.01229,+,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38789872,DCXR,0.00553,+,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38789872,SRPX,0.00566,+,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38789872,CALML3,0.01490,+,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38789872,EMP1,0.00086,+,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38789872,CASP1,-0.01667,−,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38789872,SETMAR,-0.02404,−,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38789872,DOK7,-0.07671,−,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38789872,VPS18,0.02321,+,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38789872,SLC29A2,0.02329,+,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38789872,NBR2,-0.04907,−,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38789872,PAPPA,0.05954,+,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38789872,PAQR6,-0.02077,−,,"Results, risk score formula (Fig 3C multivariate Cox stepwise)",high,Printed as ExprME1 etc.
+38848880,CD52|TUBB6,-0.461,−,,"Results, BEXRS formula (Fig 4D)",high,Pair=1 if geneA expression > geneB else 0
+38848880,TGFBI|TINAGL1,0.381,+,,"Results, BEXRS formula (Fig 4D)",high,Pair=1 if geneA expression > geneB else 0
+38848880,UBE2L6|CAV1,-0.239,−,,"Results, BEXRS formula (Fig 4D)",high,Pair=1 if geneA expression > geneB else 0
+38848880,TGFBI|IL32,0.340,+,,"Results, BEXRS formula (Fig 4D)",high,Pair=1 if geneA expression > geneB else 0
+38910160,ITK,-0.41,−,,Fig 6H (bar chart of multivariate Cox coefficients),low,"No numeric values printed anywhere; values estimated from bar lengths (about +/-0.02). Sign and order reliable, magnitude approximate."
+38910160,GNLY,-0.22,−,,Fig 6H (bar chart of multivariate Cox coefficients),low,"No numeric values printed anywhere; values estimated from bar lengths (about +/-0.02). Sign and order reliable, magnitude approximate."
+38910160,HLA-G,-0.17,−,,Fig 6H (bar chart of multivariate Cox coefficients),low,"No numeric values printed anywhere; values estimated from bar lengths (about +/-0.02). Sign and order reliable, magnitude approximate."
+38910160,CTSE,-0.11,−,,Fig 6H (bar chart of multivariate Cox coefficients),low,"No numeric values printed anywhere; values estimated from bar lengths (about +/-0.02). Sign and order reliable, magnitude approximate."
+38910160,FABP6,-0.09,−,,Fig 6H (bar chart of multivariate Cox coefficients),low,"No numeric values printed anywhere; values estimated from bar lengths (about +/-0.02). Sign and order reliable, magnitude approximate."
+38910160,PI3,0.10,+,,Fig 6H (bar chart of multivariate Cox coefficients),low,"No numeric values printed anywhere; values estimated from bar lengths (about +/-0.02). Sign and order reliable, magnitude approximate."
+38910160,PDGFRA,0.19,+,,Fig 6H (bar chart of multivariate Cox coefficients),low,"No numeric values printed anywhere; values estimated from bar lengths (about +/-0.02). Sign and order reliable, magnitude approximate."
+38910160,CGB5,0.21,+,,Fig 6H (bar chart of multivariate Cox coefficients),low,"No numeric values printed anywhere; values estimated from bar lengths (about +/-0.02). Sign and order reliable, magnitude approximate."
+38910160,NFATC1,0.51,+,,Fig 6H (bar chart of multivariate Cox coefficients),low,"No numeric values printed anywhere; values estimated from bar lengths (about +/-0.02). Sign and order reliable, magnitude approximate."
+39160525,TNFAIP6,0.113,+,,Table 1,high,Multivariate Cox on LASSO genes
+39160525,CPVL,0.097,+,,Table 1,high,Multivariate Cox on LASSO genes
+39160525,CD3D,-0.278,−,,Table 1,high,Multivariate Cox on LASSO genes
+39160525,SLFN11,0.110,+,,Table 1,high,Multivariate Cox on LASSO genes
+39160525,GBP4,-0.110,−,,Table 1,high,Multivariate Cox on LASSO genes
+39160525,PLEKHA6,-0.166,−,,Table 1,high,Multivariate Cox on LASSO genes
+39160525,KRT23,0.063,+,,Table 1,high,Multivariate Cox on LASSO genes
+39160525,PPP1R3C,-0.106,−,,Table 1,high,Multivariate Cox on LASSO genes
+39160525,SPRR3,0.058,+,,Table 1,high,Multivariate Cox on LASSO genes
+39816541,CXCL12,-0.4595,−,,"Results, risk score formula",high,
+39816541,LCN1,1.5529,+,,"Results, risk score formula",high,
+39816541,FGF10,-2.6484,−,,"Results, risk score formula",high,
+39816541,SEMA6D,0.8514,+,,"Results, risk score formula",high,
+39816541,CORT,-0.8561,−,,"Results, risk score formula",high,
+39816541,NTF3,-1.4912,−,,"Results, risk score formula",high,
+39816541,PGR,0.7531,+,,"Results, risk score formula",high,
+39816541,PTGER3,0.5880,+,,"Results, risk score formula",high,
+39816541,USP2,0.5979,+,,"Results, risk score formula",high,
+39816541,JAM3,0.4599,+,,"Results, risk score formula",high,
+39816541,C7,0.4272,+,,"Results, risk score formula",high,
+40057601,ACKR3,0.28286,+,,"Results, risk score equation",high,"Printed as ""- (PSMB8 x 0.35380)"" i.e. subtraction; recorded as negative coefficient (Lasso-Cox then multivariable Cox per Methods)"
+40057601,MMP9,0.15249,+,,"Results, risk score equation",high,"Printed as ""- (PSMB8 x 0.35380)"" i.e. subtraction; recorded as negative coefficient (Lasso-Cox then multivariable Cox per Methods)"
+40057601,PDGFD,0.25586,+,,"Results, risk score equation",high,"Printed as ""- (PSMB8 x 0.35380)"" i.e. subtraction; recorded as negative coefficient (Lasso-Cox then multivariable Cox per Methods)"
+40057601,PSMB8,-0.35380,−,,"Results, risk score equation",high,"Printed as ""- (PSMB8 x 0.35380)"" i.e. subtraction; recorded as negative coefficient (Lasso-Cox then multivariable Cox per Methods)"
+40057601,PTPN6,-0.34240,−,,"Results, risk score equation",high,"Printed as ""- (PSMB8 x 0.35380)"" i.e. subtraction; recorded as negative coefficient (Lasso-Cox then multivariable Cox per Methods)"
+40057601,SDC2,-0.20622,−,,"Results, risk score equation",high,"Printed as ""- (PSMB8 x 0.35380)"" i.e. subtraction; recorded as negative coefficient (Lasso-Cox then multivariable Cox per Methods)"
+40057601,SRC,-0.28076,−,,"Results, risk score equation",high,"Printed as ""- (PSMB8 x 0.35380)"" i.e. subtraction; recorded as negative coefficient (Lasso-Cox then multivariable Cox per Methods)"
+40057601,TNFRSF12A,0.15415,+,,"Results, risk score equation",high,"Printed as ""- (PSMB8 x 0.35380)"" i.e. subtraction; recorded as negative coefficient (Lasso-Cox then multivariable Cox per Methods)"
+40249571,PIK3R5,-0.0136,−,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,ROBO1,0.1318,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,IL1RAP,0.0073,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,LTB4R,0.0814,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,RSAD2,0.1807,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,NLRX1,0.1567,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,RBP4,0.1638,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,MASP1,0.1452,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,APOBEC3F,-0.0666,−,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,SRC,-0.0009,−,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,ACO1,0.0063,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,LBP,0.1420,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,CALCRL,-0.0355,−,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,CBLC,-0.0994,−,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,CD22,0.1323,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,BID,-0.0300,−,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,LTBP4,0.0204,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,VIM,0.0741,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,FGF13,0.0633,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+40249571,HFG,0.0549,+,,"Results, IES score formula (RSF + Enet alpha=0.2)",high,"""HFG"" as printed in formula and Discussion; presumably HGF (text elsewhere says HGF contributed most). Elastic-net component of RSF+Enet model."
+41337795,IFNB1,-1.102,−,,"Results, signature risk score formula (LASSO then multivariate Cox)",high,
+41337795,KLRK1,-0.900,−,,"Results, signature risk score formula (LASSO then multivariate Cox)",high,
+41337795,CLEC12B,-0.587,−,,"Results, signature risk score formula (LASSO then multivariate Cox)",high,
+41337795,IL21,-1.737,−,,"Results, signature risk score formula (LASSO then multivariate Cox)",high,
+41337795,WIPF1,0.277,+,,"Results, signature risk score formula (LASSO then multivariate Cox)",high,
+41337795,RAC3,0.222,+,,"Results, signature risk score formula (LASSO then multivariate Cox)",high,
+41337795,MAP2K1,0.319,+,,"Results, signature risk score formula (LASSO then multivariate Cox)",high,
+41337795,NFATC2,0.330,+,,"Results, signature risk score formula (LASSO then multivariate Cox)",high,

@@ -1,0 +1,1 @@
+signature_id,first_author,year,pmid,doi,journal,IF_at_publication,theme,training_cohort,n_training,validation_cohorts,n_genes,genes_with_coefficients,coefficient_scale,risk_score_formula_reported,cutoff_method,reported_metrics,ICI_cohort_tested,code_available,extraction_status,notes

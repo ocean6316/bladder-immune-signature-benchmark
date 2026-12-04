@@ -1,0 +1,10 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note,gene_set_name
+38910160,FABP6,FABP6,,-0.09,protective,Figure 6H (圖上讀值，高解析度tileshop重讀，像素量測估值),9基因multiCox模型之一；係數為Fig 6H bar plot圖上讀值(高解析度重讀，像素位置換算為Coef軸數值)，估讀至小數第二位,
+38910160,ITK,ITK,,-0.41,protective,Figure 6H (圖上讀值，高解析度tileshop重讀，像素量測估值),9基因multiCox模型之一；係數為Fig 6H bar plot圖上讀值(高解析度重讀，像素位置換算為Coef軸數值)，估讀至小數第二位,
+38910160,PDGFRA,PDGFRA,,0.19,risk,Figure 6H (圖上讀值，高解析度tileshop重讀，像素量測估值),9基因multiCox模型之一；係數為Fig 6H bar plot圖上讀值(高解析度重讀，像素位置換算為Coef軸數值)，估讀至小數第二位,
+38910160,NFATC,NFATC1,,0.51,risk,Figure 6H (圖上讀值，高解析度tileshop重讀，像素量測估值),9基因multiCox模型之一；係數為Fig 6H bar plot圖上讀值(高解析度重讀，像素位置換算為Coef軸數值)，估讀至小數第二位,
+38910160,CTSE,CTSE,,-0.10,protective,Figure 6H (圖上讀值，高解析度tileshop重讀，像素量測估值),9基因multiCox模型之一；係數為Fig 6H bar plot圖上讀值(高解析度重讀，像素位置換算為Coef軸數值)，估讀至小數第二位,
+38910160,GNLY,GNLY,,-0.22,protective,Figure 6H (圖上讀值，高解析度tileshop重讀，像素量測估值),9基因multiCox模型之一；原抽取遺漏之4基因，係數為Fig 6H bar plot圖上讀值(高解析度重讀，像素位置換算為Coef軸數值)，估讀至小數第二位,
+38910160,HLA-G,HLA-G,,-0.17,protective,Figure 6H (圖上讀值，高解析度tileshop重讀，像素量測估值),9基因multiCox模型之一；原抽取遺漏之4基因，係數為Fig 6H bar plot圖上讀值(高解析度重讀，像素位置換算為Coef軸數值)，估讀至小數第二位,
+38910160,PI3,PI3,,0.09,risk,Figure 6H (圖上讀值，高解析度tileshop重讀，像素量測估值),9基因multiCox模型之一；原抽取遺漏之4基因，係數為Fig 6H bar plot圖上讀值(高解析度重讀，像素位置換算為Coef軸數值)，估讀至小數第二位,
+38910160,CGB5,CGB5,,0.21,risk,Figure 6H (圖上讀值，高解析度tileshop重讀，像素量測估值),9基因multiCox模型之一；原抽取遺漏之4基因，係數為Fig 6H bar plot圖上讀值(高解析度重讀，像素位置換算為Coef軸數值)，估讀至小數第二位,

@@ -1,0 +1,5 @@
+chance_count,N,prop,observed_n_reproduced,p_chance_ge_observed,chance_expected,n_null_sets,n_signatures_judged
+0,862,0.862,2,0.008,0.146,1000,51
+1,130,0.13,2,0.008,0.146,1000,51
+2,8,0.008,2,0.008,0.146,1000,51
+3,0,0,2,0.008,0.146,1000,51

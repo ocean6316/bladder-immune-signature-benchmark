@@ -1,0 +1,10 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note,gene_set_name
+39160525,TNFAIP6,TNFAIP6,,0.113,risk,Table 1,,
+39160525,CPVL,CPVL,,0.097,risk,Table 1,,
+39160525,CD3D,CD3D,,-0.278,protective,Table 1,,
+39160525,SLFN11,SLFN11,,0.11,risk,Table 1,,
+39160525,GBP4,GBP4,,-0.11,protective,Table 1,,
+39160525,PLEKHA6,PLEKHA6,,-0.166,protective,Table 1,,
+39160525,KRT23,KRT23,,0.063,risk,Table 1,,
+39160525,PPP1R3C,PPP1R3C,,-0.106,protective,Table 1,,
+39160525,SPRR3,SPRR3,,0.058,risk,Table 1,,

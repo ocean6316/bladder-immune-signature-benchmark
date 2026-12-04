@@ -1,0 +1,3 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note,gene_set_name
+33456631,AHNAK,AHNAK,,0.0009,risk,"text (Results 3.2, risk score formula)",,
+33456631,NR2F6,NR2F6,,-0.006,protective,"text (Results 3.2, risk score formula)",,

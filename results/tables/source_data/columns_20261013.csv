@@ -1,0 +1,264 @@
+sheet,column,description
+Fig1,note,No numerical data are plotted in this schematic
+Fig2,box,Box identifier (main_k = central flow box k from top; side_k = side box k from top)
+Fig2,box_text,Text printed in the box
+Fig2,item,Item name in the source file or the arithmetic used
+Fig2,value,Number printed
+Fig2,source,Source file
+Fig3,row_order,Row position from top of the heatmap
+Fig3,signature_id,Signature identifier (FirstAuthor_Year_PMID)
+Fig3,row_label,Row label as printed
+Fig3,tier,complete or approx
+Fig3,cohort,Cohort identifier
+Fig3,cohort_label,Column label as printed
+Fig3,heatmap_block,training (purple scale) or evaluation (red-blue scale)
+Fig3,uno_c,Uno C plotted (colour of the cell)
+Fig3,independent,TRUE if the cohort was not used in the original paper (evaluation cells only)
+Fig3,primary_layer_cell,TRUE if scope-consistent primary-layer cell (dark outline)
+Fig3,cell_display,"How the cell is drawn: value, NE, or hatched"
+Fig3,cell_mark,Symbol printed in the cell
+Fig3,row_median_independent_C,Median Uno C over independent evaluation cells (row ordering key)
+Fig3,signature_reproduced_all_eligible,TRUE = dagger in row label (reproduced in all eligible cohorts)
+Fig3,no_scope_consistent_cohort,TRUE = degree sign in row label (not in H1/H2 denominator)
+Fig3_bottom,cohort,Cohort identifier
+Fig3_bottom,cohort_label,Column label
+Fig3_bottom,clinical_baseline_uno_c,Uno C of the prespecified clinical baseline model
+Fig3_bottom,t_effector_uno_c,Uno C of the 8-gene T-effector score
+Fig3_bottom,median_signature_uno_c_complete_tier,Median Uno C over independent complete-tier cells in that column
+Fig3_bottom,n_cells_in_median,Number of cells in that median
+Fig3_bottom,printed_clinical,Value as printed (2 decimals)
+Fig3_bottom,printed_teff,Value as printed
+Fig3_bottom,printed_median,Median as printed (2 decimals)
+Fig4A,chance_count,Number reproduced in a null draw (x axis)
+Fig4A,N,Number of null draws with that count
+Fig4A,prop,Proportion of draws (bar height)
+Fig4A,observed_n_reproduced,Observed number reproduced (arrow position)
+Fig4A,p_chance_ge_observed,"P(chance count >= observed), printed"
+Fig4A,chance_expected,Mean of the null distribution
+Fig4A,n_null_sets,Number of null draws
+Fig4A,n_signatures_judged,Signatures judged in the main analysis
+Fig4B,grid_row,Row in step4_summary_grid
+Fig4B,setting,Setting label
+Fig4B,scoring_variant,zscore or center (point shape)
+Fig4B,uno_c_threshold,Uno C threshold (point colour)
+Fig4B,null_percentile,Null percentile used
+Fig4B,duplicate_handling,merge = duplicate counted once (prespecified); keep = counted twice
+Fig4B,tiers,Tiers included
+Fig4B,main_analysis,TRUE for the circled main-analysis point
+Fig4B,prespecified,TRUE if the setting was prespecified
+Fig4B,n_signatures_judged,Signatures judged
+Fig4B,chance_expected,x: expected number reproduced by chance
+Fig4B,n_reproduced,y: observed number reproduced
+Fig4B,n_partial,Partially reproduced
+Fig4B,p_chance_ge_obs,P(chance >= observed)
+Fig4B,n_combo,Signature-cohort combinations judged
+Fig4B,n_combo_reproduced,Combinations reproduced
+Fig4B,combo_chance_expected,Combinations expected by chance
+Fig5,layer,"primary, MIBC or NMIBC_UROMOL (facet)"
+Fig5,panel_label,Facet title
+Fig5,y_position_from_bottom,Row position shared across facets (1 = bottom)
+Fig5,signature_id,Signature identifier
+Fig5,signature_label,Y-axis label
+Fig5,cohorts,Cohorts pooled
+Fig5,k,Number of cohorts
+Fig5,n,Patients
+Fig5,events,Events
+Fig5,hr,Pooled adjusted HR per SD (point; log x axis)
+Fig5,hr_lo,Lower 95% CI
+Fig5,hr_hi,Upper 95% CI
+Fig5,p,Wald p
+Fig5,null_hr_p95,95th percentile of HR in random gene sets (black tick)
+Fig5,null_hr_p50,Median of the null HR
+Fig5,null_emp_p,Empirical p against the null
+Fig5,sig_pos,TRUE if HR lower bound > 1
+Fig5,beats_null95,TRUE if HR > null 95th percentile
+Fig5,colour_category,Colour legend category
+Fig5,bh_emp,BH-adjusted empirical p (Table 2)
+Fig5,bh_wald,BH-adjusted Wald p (Table 2)
+Fig5,scope_claim,Claimed scope
+Fig6A,cohort,IMvigor210 or GSE176307 (facet)
+Fig6A,y_position_from_bottom,Row position shared across facets and panels (1 = bottom; ordered by the signature's maximum AUC)
+Fig6A,signature_id,Signature identifier
+Fig6A,signature_label,Y-axis label; (dagger) marks the boundary case
+Fig6A,boundary_case,TRUE for the dagger signature
+Fig6A,n_resp,Patients with response data
+Fig6A,n_responders,CR/PR
+Fig6A,auc,Response AUC (point)
+Fig6A,auc_lo,Lower DeLong 95% CI
+Fig6A,auc_hi,Upper DeLong 95% CI
+Fig6A,auc_p,AUC p value
+Fig6A,auc_p_bh,BH-adjusted p
+Fig6A,resp_assoc,TRUE if lower bound > 0.5
+Fig6A,reverse,TRUE if upper bound < 0.5
+Fig6A,colour_category,Colour legend category
+Fig6A,better_teff,TRUE if better than T-effector
+Fig6A,teff_auc,T-effector AUC in that cohort (red line)
+Fig6A,teff_lo,T-effector lower 95% CI (band)
+Fig6A,teff_hi,T-effector upper 95% CI (band)
+Fig6A,teff_n_resp,T-effector: patients with response data
+Fig6A,teff_n_responders,T-effector: responders
+Fig6B,cohort,Facet
+Fig6B,y_position_from_bottom,Row position (same as Fig6A)
+Fig6B,signature_id,Signature identifier
+Fig6B,signature_label,Row label (axis text hidden in panel B)
+Fig6B,dauc_vs_teff,"AUC difference, signature minus T-effector (point)"
+Fig6B,dauc_lo,Lower 95% CI
+Fig6B,dauc_hi,Upper 95% CI
+Fig6B,dauc_p,Paired DeLong p
+Fig6B,cor_teff,Spearman correlation of the score with T-effector
+Fig6B,n_teff_genes,Number of T-effector genes contained in the signature
+Fig6B,teff_genes_in_sig,Those genes
+Fig7,facet_label,Facet title (A: same cohort; B: new cohort)
+Fig7,group,A_same_cohort or B_new_cohort
+Fig7,source,Which reported value is compared
+Fig7,signature_id,Signature identifier
+Fig7,signature_label,Signature label
+Fig7,cohort,Cohort in which the value was re-evaluated
+Fig7,endpoint,Survival endpoint
+Fig7,metric,Metric code
+Fig7,metric_label,Metric (point colour)
+Fig7,reported,x: value reported in the original paper
+Fig7,reeval,y: value re-evaluated in this study
+Fig7,diff,reported minus re-evaluated
+Fig7,nomogram,TRUE if the reported value was for a nomogram
+Fig7,fidelity_flagged,TRUE if the signature carries a fidelity flag
+Fig7_annot,facet_label,Facet title
+Fig7_annot,n_pairs,Points in the facet
+Fig7_annot,n_signatures,Distinct signatures
+Fig7_annot,median_diff,Median of (reported - re-evaluated)
+Fig7_annot,prop_reeval_lower,Proportion of points with reported > re-evaluated
+Fig7_annot,printed,Annotation as printed
+Fig8A,signature_id,Signature identifier
+Fig8A,signature_label,Signature label
+Fig8A,n_cohorts,Eligible cohorts
+Fig8A,n_reproduced,y: reproduced cohorts
+Fig8A,q2,Expression unit reported (1 = yes)
+Fig8A,q3,Cut-off prespecified
+Fig8A,q4,External validation
+Fig8A,q5,Multivariable analysis
+Fig8A,q6,Code public
+Fig8A,q7,ICI cohort tested
+Fig8A,total,x: q2 + ... + q7
+Fig8A,n_at_same_xy,"Point size: signatures sharing the same (x, y)"
+Fig8A,spearman_rho,Printed Spearman rho (all rows identical)
+Fig8A,spearman_p,Printed p
+Fig8A,n,Printed n
+Fig8B,item,Item code
+Fig8B,item_label,Y-axis label
+Fig8B,n_yes,Signatures meeting the item
+Fig8B,rho,Bar length: Spearman rho
+Fig8B,p,Unadjusted p
+Fig8B,p_bh,BH-adjusted p
+Fig8B,mean_rep_yes,Mean reproduced cohorts among yes
+Fig8B,mean_rep_no,Mean among no
+Fig8B,printed,Text printed
+SuppFig1,cohort,Facet
+SuppFig1,signature_id,Signature identifier
+SuppFig1,signature_label,Label
+SuppFig1,null,"Primary null used (N2, or N1 for the gene-set signature)"
+SuppFig1,pct_rank,Percentile rank of observed Uno C within the null (x; binned)
+SuppFig1,histogram_bin,Bin of width 0.1 the cell falls in
+SuppFig1,fill_category,Bar fill category
+SuppFig1,eligible_main,TRUE if scope-consistent main-analysis cell
+SuppFig1,layer,Cohort layer
+SuppFig1,obs_uno_c,Observed Uno C
+SuppFig1,null_p05,Null 5th percentile
+SuppFig1,null_p50,Null median
+SuppFig1,null_p95,Null 95th percentile
+SuppFig1,obs_gt_p95,TRUE if observed > null 95th
+SuppFig1,emp_p,Empirical p
+SuppFig1,n_cells_in_cohort,Cells in the facet
+SuppFig1,expected_per_bin_if_no_signal,Dashed line: cells / 10
+SuppFig2,cohort,Facet
+SuppFig2,signature_id,Signature identifier
+SuppFig2,signature_label,Label
+SuppFig2,layer_role,primary or NMIBC_transportability
+SuppFig2,obs_dC,y: observed delta Uno C over the clinical baseline
+SuppFig2,obs_p,Likelihood-ratio p
+SuppFig2,increment,TRUE if delta C >= 0.02 and BH p < 0.05 (red)
+SuppFig2,null_n,Random gene sets
+SuppFig2,null_dC_p50,Null median delta C
+SuppFig2,null_dC_p95,x: null 95th percentile of delta C
+SuppFig2,pct_rank,Percentile of observed delta C within the null
+SuppFig2,emp_p_dC,Empirical p
+SuppFig2,null_rate_dC002_raw05,Proportion of random sets meeting delta C >= 0.02 and raw p < 0.05
+SuppFig3A,y_position_from_top,Row from top
+SuppFig3A,gene,Gene symbol
+SuppFig3A,n_sig,Bar length: signatures containing the gene
+SuppFig3A,n_risk,Signatures assigning a risk direction
+SuppFig3A,n_prot,Protective direction
+SuppFig3A,direction_original,Direction in step9 file
+SuppFig3A,fill_direction,"Bar fill: risk, protective or mixed"
+SuppFig3A,expected,Tick: expected count from the starting gene pools
+SuppFig3A,ratio_obs_exp,Observed / expected
+SuppFig3A,p_chance,Chance p
+SuppFig3A,p_bh,BH-adjusted p
+SuppFig3A,in_universe,Gene in the common gene universe
+SuppFig3A,signatures,Signatures containing the gene
+SuppFig3B,x_position,Column position (clustering order)
+SuppFig3B,y_position,Row position
+SuppFig3B,signature_a,Signature on x
+SuppFig3B,signature_b,Signature on y
+SuppFig3B,rho,Spearman rho of patient-level scores in GSE31684 (fill)
+SuppFig3C,series,individual signature or consensus score
+SuppFig3C,cohort,x axis
+SuppFig3C,signature_id,Signature identifier or consensus_36_core_genes
+SuppFig3C,uno_c,y: Uno C
+SuppFig3C,uno_lo,Lower bootstrap 95% CI
+SuppFig3C,uno_hi,Upper 95% CI
+SuppFig3C,hr_sd,Adjusted HR per SD
+SuppFig3C,hr_lo,HR lower 95%
+SuppFig3C,hr_hi,HR upper 95%
+SuppFig3C,k_genes,Consensus only: genes used
+SuppFig3C,consensus_status,Consensus only: diamond colour
+SuppFig4,series,signature or T-effector reference
+SuppFig4,y_position_from_bottom,"Panel A row (1 = bottom, ascending epsilon-squared)"
+SuppFig4,signature_id,Signature identifier
+SuppFig4,signature_label,Label
+SuppFig4,n,Tumours
+SuppFig4,kw_H,Kruskal-Wallis H
+SuppFig4,kw_p,Kruskal-Wallis p
+SuppFig4,kw_p_bh,BH-adjusted (main set)
+SuppFig4,epsilon2,Panel A bar length
+SuppFig4,subtype_bh_significant,Panel A: full colour if TRUE
+SuppFig4,highest_subtype,Panel A fill
+SuppFig4,lowest_subtype,Subtype with lowest median
+SuppFig4,n_cT,Tumours with clinical T stage
+SuppFig4,jt_stat,Jonckheere statistic
+SuppFig4,jt_p,Jonckheere p
+SuppFig4,jt_p_bh,BH-adjusted
+SuppFig4,cT_trend_bh_significant,Panel B colour
+SuppFig4,rho_cT,Panel B x
+SuppFig4,rho_cT_p,Spearman p
+SuppFig4,rho_teff,Panel B y
+SuppFig5A,y_position_from_top,Row from top
+SuppFig5A,version,Version code
+SuppFig5A,version_label,Y-axis label
+SuppFig5A,n_sig,Signatures judged
+SuppFig5A,n_combo,Combinations
+SuppFig5A,n_reproduced,Reproduced
+SuppFig5A,prop_reproduced_H1,x: proportion reproduced (dark)
+SuppFig5A,n_beat_null_all,Above null in all cohorts
+SuppFig5A,prop_beat_null_all_H2,x: proportion above null (light)
+SuppFig5A,H1_holds,H1 direction unchanged
+SuppFig5A,H2_holds,H2 direction unchanged
+SuppFig5A,reproduced_signatures,Reproduced signatures
+SuppFig5B,version,Version code
+SuppFig5B,version_label,Row label (shared with panel A)
+SuppFig5B,y_position_from_top,Row from top
+SuppFig5B,signature_id,Signature identifier
+SuppFig5B,signature_label,X-axis label
+SuppFig5B,x_position,Column from left
+SuppFig5B,n_coh,Eligible cohorts in that version
+SuppFig5B,n_rep,Reproduced cohorts
+SuppFig5B,all_rep,Reproduced in all eligible cohorts
+SuppFig5B,all_beat,Above null in all eligible cohorts
+SuppFig5B,tile_status,Tile fill
+SuppFig6,cohort,Facet
+SuppFig6,signature_id,Signature identifier
+SuppFig6,signature_label,Label
+SuppFig6,tier,complete or approx
+SuppFig6,uno_c_zscore,x
+SuppFig6,uno_c_center,y
+SuppFig6,diff_center_minus_zscore,center minus z-score
+SuppFig6,abs_diff_gt_0.03,Point colour (TRUE = red)

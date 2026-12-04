@@ -1,0 +1,10 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+32096345,CCDC80,CCDC80,,0.07911684,risk,text,
+32096345,CD3D,CD3D,,-0.053773696,protective,text,
+32096345,CIITA,CIITA,,-0.088629069,protective,text,
+32096345,FN1,FN1,,0.069291126,risk,text,
+32096345,GBP4,GBP4,,-0.024126876,protective,text,
+32096345,GNLY,GNLY,,-0.085878795,protective,text,
+32096345,SPINK1,SPINK1,,-0.04982701,protective,text,
+32096345,UBD,UBD,,-0.030284238,protective,text,
+32096345,VIM,VIM,,0.030476199,risk,text,

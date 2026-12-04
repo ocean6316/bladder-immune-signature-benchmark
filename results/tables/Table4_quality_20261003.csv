@@ -1,0 +1,9 @@
+Item,"Yes, n/N (%)","Fleiss κ (3 raters, 12 papers)",κ rater 1 vs 3 (55 papers),κ rater 1 vs 2 (12),κ rater 2 vs 3 (12),Spearman ρ with reproduced cohorts,BH p
+q1. Coefficients reported,46/51 (90%),0.77,0.44,0.62,0.62,"",""
+q2. Expression unit stated,26/51 (51%),0.55,0.82,0.38,0.38,0.13,0.715
+q3. Cut-off prespecified,30/51 (59%),0.61,0.69,0.44,0.82,0.10,0.736
+q4. External validation,43/51 (84%),1.00,1.00,1.00,1.00,-0.07,0.746
+q5. Multivariable analysis,42/51 (82%),0.47,0.57,0.00,1.00,-0.25,0.426
+q6. Code public,5/51 (10%),1.00,0.81,1.00,1.00,0.14,0.715
+q7. Tested in ICI cohort,26/51 (51%),1.00,0.93,1.00,1.00,-0.01,0.937
+Total score (q2–q7),median 3 (IQR 3–4),"","","","",0.02,""

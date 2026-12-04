@@ -1,0 +1,2 @@
+Upstream preprocessing from the frozen route B analysis (same authors).
+00_prepare_data_from_routeB.R (identical to route B 01_prepare_data.R) writes cohorts.rds; vst_excerpt_from_routeB_02_build_signature.R applies DESeq2 VST (blind = TRUE, genes with total count >= 10) to TCGA-BLCA tumours and IMvigor210 and writes cohorts_norm.rds, which 00c_prepare_new_cohorts.R extends to cohorts_norm_v3.rds. Both use the route B root C:/專案/PDL1_manuscript/analysis.

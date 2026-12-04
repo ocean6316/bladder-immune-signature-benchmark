@@ -1,0 +1,33 @@
+box,box_text,item,value,source
+main_1,Records identified in PubMed (from 1 Jan 2018; searched 19 Sep 2026),records_identified_pubmed,597,literature/prisma_counts_20260920.csv
+side_1,Excluded by rule-based filter,round1_excluded_total,71,literature/prisma_counts_20260920.csv
+side_1,Excluded by rule-based filter: not bladder,round1_excluded_title_not_bladder,49,literature/prisma_counts_20260920.csv
+side_1,Excluded by rule-based filter: pan-cancer,round1_excluded_pan-cancer_title,1,literature/prisma_counts_20260920.csv
+side_1,Excluded by rule-based filter: publication type,round1_excluded_pubtype,3,literature/prisma_counts_20260920.csv
+side_1,Excluded by rule-based filter: no signature term,round1_excluded_no_signature_term,5,literature/prisma_counts_20260920.csv
+side_1,Excluded by rule-based filter: single-cell focus,round1_excluded_scRNA_focus,8,literature/prisma_counts_20260920.csv
+side_1,Excluded by rule-based filter: no immune term,round1_excluded_no_immune_term,5,literature/prisma_counts_20260920.csv
+main_2,Records after rule-based screening,round1_remaining,526,literature/prisma_counts_20260920.csv
+side_2,Set aside (non-mRNA): lncRNA,round1_remaining_lncRNA,88,literature/prisma_counts_20260920.csv
+side_2,Set aside (non-mRNA): methylation,round1_remaining_methylation,5,literature/prisma_counts_20260920.csv
+side_2,Set aside (non-mRNA): miRNA,round1_remaining_miRNA,2,literature/prisma_counts_20260920.csv
+main_3,mRNA signature records,round1_remaining_mRNA,431,literature/prisma_counts_20260920.csv
+side_3,Excluded: title without immune and model terms,round1_remaining_mRNA - strictA_mRNA_immune_title_model_title,272,literature/prisma_counts_20260920.csv
+main_4,Immune and model terms in title (strict set),strictA_mRNA_immune_title_model_title,159,literature/prisma_counts_20260920.csv
+main_5a,Core set,coreB_explicit_immune_signature_title,65,literature/prisma_counts_20260920.csv
+main_5b,Recovery set,round2_pool_screened,94,literature/prisma_counts_20260920.csv
+side_4,Excluded on title/abstract: core,round2_coreB_exclude,33,literature/prisma_counts_20260920.csv
+side_4,Excluded on title/abstract: recovery,round2_pool_exclude,62,literature/prisma_counts_20260920.csv
+side_4,Conditional records adjudicated (all retained),round3_user_decisions_applied,14,literature/prisma_counts_20260920.csv
+main_6,Signatures included for extraction,final_include_total,64,literature/prisma_counts_20260920.csv
+main_6,Signatures included for extraction: core,final_include_from_coreB,32,literature/prisma_counts_20260920.csv
+main_6,Signatures included for extraction: recovery,final_include_from_pool,32,literature/prisma_counts_20260920.csv
+side_5,Full text unavailable,tier == not_evaluable,2,results/signature_scope_20260929.csv
+main_7,Gene list available (scorable),final_include_total - not_evaluable,62,literature/prisma_counts_20260920.csv; results/signature_scope_20260929.csv
+side_6,Not reproducible,tier == not_reproducible,2,results/signature_scope_20260929.csv
+main_8,Evaluable signatures,complete + approx,60,results/signature_scope_20260929.csv
+side_7,"Approximate tier (no coefficients, equal-weight scoring); sensitivity only",tier == approx,5,results/signature_scope_20260929.csv
+main_9,Complete-coefficient tier,tier == complete,55,results/signature_scope_20260929.csv
+main_9,Complete-coefficient tier after removing 1 duplicate,complete - 1,54,results/signature_scope_20260929.csv
+side_8,No scope-consistent independent cohort,complete - 1 - n_judged,3,results/signature_scope_20260929.csv; results/step4_signature_calls_20260929.csv
+main_10,"Main analysis (H1, H2 denominator): >= 1 scope-consistent independent cohort","n_judged (rows of step4_signature_calls, zscore, duplicate removed)",51,results/step4_signature_calls_20260929.csv

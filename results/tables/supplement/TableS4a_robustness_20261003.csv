@@ -1,0 +1,18 @@
+Version,Signatures,Combinations,Reproduced,Above null in all cohorts,H1 holds,H2 holds,Reproduced signatures
+Main analysis,51,129,2 (3.9%),3 (5.9%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)
+Uno C threshold 0.55,51,129,3 (5.9%),3 (5.9%),Yes,Yes,Chen 2024 (39160525); Zhou 2023 (37379131); Zhou 2024 (38848880)
+Uno C threshold 0.65,51,129,1 (2.0%),3 (5.9%),Yes,Yes,Chen 2024 (39160525)
+Null 97.5th percentile,51,129,2 (3.9%),2 (3.9%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)
+Null N1 (equal weights),51,129,2 (3.9%),3 (5.9%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)
+"Null N3 (immune pool, univariable Cox; N2 where not applicable)",51,129,2 (3.9%),3 (5.9%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)
+meta-PCNA residualisation,51,129,2 (3.9%),5 (9.8%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)
+All cohorts incl. those used in the original paper,54,196,0 (0.0%),1 (1.9%),Yes,Yes,""
+Missing-gene threshold 10%,50,113,2 (4.0%),3 (6.0%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)
+Missing-gene threshold 30%,51,131,2 (3.9%),3 (5.9%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)
+Including approximate tier,56,142,2 (3.6%),3 (5.4%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)
+Centring-only scoring,51,129,2 (3.9%),4 (7.8%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)
+GSE13507 with OS,51,129,2 (3.9%),3 (5.9%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)
+Excluding fidelity-flagged signatures,33,80,2 (6.1%),3 (9.1%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)
+Harrell C instead of Uno C,51,129,3 (5.9%),3 (5.9%),Yes,Yes,Chen 2024 (39160525); Zhou 2023 (37379131); Zhou 2024 (38848880)
+Duplicate signature counted twice (not prespecified),52,133,2 (3.8%),3 (5.8%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)
+Excluding figure-read coefficients (not prespecified),48,120,2 (4.2%),3 (6.2%),Yes,Yes,Chen 2024 (39160525); Zhou 2024 (38848880)

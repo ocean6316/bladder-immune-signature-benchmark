@@ -1,0 +1,16 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+34530089,CALR,CALR,,0.329631485,risk,Table 1,
+34530089,KLRC1,KLRC1,,-0.569716267,protective,Table 1,sign reconstructed from HR=0.56568592 (coefficient sign lost in PDF text extraction); coef = ln(HR)
+34530089,SFTPA2,SFTPA2,,-0.263670357,protective,Table 1,sign reconstructed from HR=0.768226739 (coefficient sign lost in PDF text extraction)
+34530089,PDGFRA,PDGFRA,,0.177557767,risk,Table 1,
+34530089,AHNAK,AHNAK,,0.309276507,risk,Table 1,
+34530089,RAC3,RAC3,,0.168578508,risk,Table 1,
+34530089,NFATC1,NFATC1,,0.302833652,risk,Table 1,
+34530089,CGA,CGA,,0.139489395,risk,Table 1,
+34530089,FGF11,FGF11,,0.263645374,risk,Table 1,
+34530089,VEGFD,VEGFD,,-0.315131929,protective,Table 1,sign reconstructed from HR=0.7296926 (coefficient sign lost in PDF text extraction)
+34530089,NTF3,NTF3,,-0.671153127,protective,Table 1,sign reconstructed from HR=0.511118853 (coefficient sign lost in PDF text extraction)
+34530089,PPY,PPY,,0.449850996,risk,Table 1,
+34530089,IL22RA1,IL22RA1,,0.139223742,risk,Table 1,
+34530089,NR2F1,NR2F1,,0.170423102,risk,Table 1,
+34530089,SH3BP2,SH3BP2,,-0.374340222,protective,Table 1,sign reconstructed from HR=0.687742887 (coefficient sign lost in PDF text extraction)

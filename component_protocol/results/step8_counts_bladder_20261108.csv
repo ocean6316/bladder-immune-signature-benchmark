@@ -1,0 +1,19 @@
+cohort,endpoint,model,subset,n_signatures,n_tests,n_nominal,expected_null,n_nominal_hr_gt1,n_nominal_hr_lt1
+IMvigor210,OS,M0,all applicable,28,28,12,1.4,12,0
+IMvigor210,OS,M0,6.19 excluding signatures whose paper used this cohort,14,14,4,0.7,4,0
+IMvigor210,OS,M1,all applicable,28,76,17,3.8,15,2
+IMvigor210,OS,M1,6.19 excluding signatures whose paper used this cohort,14,35,4,1.75,4,0
+IMvigor210,OS,M2,all applicable,28,76,20,3.8,17,3
+IMvigor210,OS,M2,6.19 excluding signatures whose paper used this cohort,14,35,6,1.75,5,1
+GSE176307,OS,M0,all applicable,28,28,6,1.4,5,1
+GSE176307,OS,M0,6.19 excluding signatures whose paper used this cohort,26,26,5,1.3,4,1
+GSE176307,OS,M1,all applicable,28,76,12,3.8,10,2
+GSE176307,OS,M1,6.19 excluding signatures whose paper used this cohort,26,72,10,3.6,8,2
+GSE176307,OS,M2,all applicable,28,76,11,3.8,9,2
+GSE176307,OS,M2,6.19 excluding signatures whose paper used this cohort,26,72,9,3.6,7,2
+IMvigor210,response (CR/PR),M0,all applicable,28,28,10,1.4,1,9
+IMvigor210,response (CR/PR),M0,6.19 excluding signatures whose paper used this cohort,14,14,3,0.7,0,3
+IMvigor210,response (CR/PR),M1,all applicable,28,76,21,3.8,4,17
+IMvigor210,response (CR/PR),M1,6.19 excluding signatures whose paper used this cohort,14,35,9,1.75,2,7
+IMvigor210,response (CR/PR),M2,all applicable,28,76,25,3.8,4,21
+IMvigor210,response (CR/PR),M2,6.19 excluding signatures whose paper used this cohort,14,35,10,1.75,2,8

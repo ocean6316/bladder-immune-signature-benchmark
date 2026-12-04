@@ -1,0 +1,7 @@
+file,in_freeze_manifest,md5
+C:/專案/PDL1_manuscript/路線F_成分抵銷_20261103/data/processed/cohorts_norm_bladder_frozen_20261103.rds,TRUE,a6ad41745db7622c4181d8f2f2e16ea5
+C:/專案/PDL1_manuscript/路線F_成分抵銷_20261103/results/step1_eligible_cohorts_20261103.csv,TRUE,e91ea4f09d1b4ab4778de928ec32f1d3
+C:/專案/PDL1_manuscript/路線F_成分抵銷_20261103/data/processed/step2_component_scores_bladder_20261103.rds,FALSE,37ac7c3a4656ca7af3b9b509408fbea8
+C:/專案/PDL1_manuscript/路線F_成分抵銷_20261103/results/step2_scoring_log_bladder_20261103.csv,FALSE,fcc4afafd66205c4c4e4adafa30426a4
+C:/專案/PDL1_manuscript/路線F_成分抵銷_20261103/results/step4_summary_bladder_20261104.csv,FALSE,3fac444ae3df3279e5d0f010b898c077
+C:/專案/PDL1_manuscript/路線C_benchmark_20260919/signatures/cohort_overlap_flags_20260929.csv,FALSE,fceb92b7873a1370df1abd690a4eca93

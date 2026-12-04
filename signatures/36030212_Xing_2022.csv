@@ -1,0 +1,5 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+36030212,RBP1,RBP1,,0.1601,risk,text,
+36030212,OAS1,OAS1,,-0.2471,protective,text,
+36030212,LRP1,LRP1,,0.2570,risk,text,
+36030212,AGER,AGER,,-0.4403,protective,text,

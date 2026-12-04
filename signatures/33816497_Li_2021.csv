@@ -1,0 +1,9 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+33816497,ANXA1,ANXA1,,0.1444935,risk,Table 1,主文公式另給較多小數位版本(0.144493498)，本列採 Table 1 精度
+33816497,IL22,IL22,,-0.3872357,protective,Table 1,主文公式另給較多小數位版本(-0.387235675)，本列採 Table 1 精度
+33816497,IL9R,IL9R,,-0.1038636,protective,Table 1,主文公式另給較多小數位版本(-0.103863619)，本列採 Table 1 精度
+33816497,KLRK1,KLRK1,,-0.2910349,protective,Table 1,主文公式另給較多小數位版本(-0.291034924)，本列採 Table 1 精度
+33816497,LRP1,LRP1,,0.13726797,risk,Table 1,
+33816497,NRG3,NRG3,,0.09008937,risk,Table 1,
+33816497,SEMA6D,SEMA6D,,0.0918811,risk,Table 1,
+33816497,STAP2,STAP2,,-0.1380731,protective,Table 1,

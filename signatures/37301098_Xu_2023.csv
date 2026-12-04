@@ -1,0 +1,4 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+37301098,ANXA1,ANXA1,,0.36800,risk,text (Results 3.3 FIPS formula),
+37301098,CLSTN2,CLSTN2,,0.21774,risk,text (Results 3.3 FIPS formula),
+37301098,PLEKHG4B,PLEKHG4B,,0.22940,risk,text (Results 3.3 FIPS formula),

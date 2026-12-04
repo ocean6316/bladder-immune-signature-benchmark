@@ -1,0 +1,6 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+35251120,AHNAK,AHNAK,,0.3784,risk,log_HR,"paper gives multivariate Cox HR=1.46 (Table 2, main text) but never writes an explicit risk-score formula/LASSO coefficients; coefficient = ln(HR) per protocol"
+35251120,OAS1,OAS1,,-0.1508,protective,log_HR,"paper gives multivariate Cox HR=0.86 (Table 2, main text) but never writes an explicit risk-score formula/LASSO coefficients; coefficient = ln(HR) per protocol"
+35251120,NGF,NGF,,0.207,risk,log_HR,"paper gives multivariate Cox HR=1.23 (Table 2, main text) but never writes an explicit risk-score formula/LASSO coefficients; coefficient = ln(HR) per protocol"
+35251120,PPY,PPY,,0.5988,risk,log_HR,"paper gives multivariate Cox HR=1.82 (Table 2, main text) but never writes an explicit risk-score formula/LASSO coefficients; coefficient = ln(HR) per protocol"
+35251120,SCG2,SCG2,,0.1906,risk,log_HR,"paper gives multivariate Cox HR=1.21 (Table 2, main text) but never writes an explicit risk-score formula/LASSO coefficients; coefficient = ln(HR) per protocol"

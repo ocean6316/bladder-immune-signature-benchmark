@@ -1,0 +1,9 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+35280438,EGFR,EGFR,MAPK1,0.599,risk,"text (Results 3.2, formula)",
+35280438,TFRC,TFRC,IRF1,0.579,risk,"text (Results 3.2, formula)",
+35280438,ADIPOR2,ADIPOR2,GBP2,0.376,risk,"text (Results 3.2, formula)",
+35280438,CTSS,CTSS,THBS1,-0.305,protective,"text (Results 3.2, formula)",
+35280438,GBP2,GBP2,CCN2,-0.472,protective,"text (Results 3.2, formula)",
+35280438,PSMD11,PSMD11,SRC,0.469,risk,"text (Results 3.2, formula)",
+35280438,KIR2DL4,KIR2DL4,NOX4,-0.645,protective,"text (Results 3.2, formula)",
+35280438,MAP2K1,MAP2K1,ELAVL1,0.495,risk,"text (Results 3.2, formula)",

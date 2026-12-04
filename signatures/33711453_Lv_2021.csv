@@ -1,0 +1,9 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+33711453,TAP2,TAP2,,-0.0426,protective,text (Results 3.4 formula),
+33711453,ADIPOQ,ADIPOQ,,0.0915,risk,text (Results 3.4 formula),
+33711453,AHNAK,AHNAK,,0.0219,risk,text (Results 3.4 formula),
+33711453,RAC3,RAC3,,0.0273,risk,text (Results 3.4 formula),
+33711453,CORT,CORT,,-0.9262,protective,text (Results 3.4 formula),
+33711453,KITLG,KITLG,,0.0300,risk,text (Results 3.4 formula),
+33711453,ADRB2,ADRB2,,-0.2138,protective,text (Results 3.4 formula),
+33711453,AGTR1,AGTR1,,0.1153,risk,text (Results 3.4 formula),

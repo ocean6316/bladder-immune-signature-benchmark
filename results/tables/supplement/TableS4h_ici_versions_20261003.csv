@@ -1,0 +1,5 @@
+Scoring,Tiers,Independent in both cohorts,Associated in both,Associated in any,Better than T-effector in any,H3 (strict reading),Independent in one cohort only,Associated (one-cohort set)
+zscore,complete,24,1,5,0,"",26,8
+zscore,complete+approx,27,1,6,0,"",28,8
+center,complete,24,0,6,0,Yes,26,7
+center,complete+approx,27,0,7,0,Yes,28,7

@@ -1,0 +1,4 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+36685901,TNFAIP2,TNFAIP2,,-0.000789,protective,Figure 2C (圖上讀值，高解析度tileshop重讀，像素量測估值),"係數為圖 2C (LASSO/multivariate Cox coefficient bar plot)圖上讀值；因原始解析度過低改用PMC tileshop深縮放取得約2倍解析度圖重新精確量測像素位置對應x軸(LASSO Coeficient, 1e-4量級)刻度換算，估讀值(非文字/表格原文數值)；量級較小(~1e-4)故估讀精度取3位有效數字而非小數點第二位"
+36685901,CXCL10,CXCL10,,-0.000562,protective,Figure 2C (圖上讀值，高解析度tileshop重讀，像素量測估值),"係數為圖 2C (LASSO/multivariate Cox coefficient bar plot)圖上讀值；因原始解析度過低改用PMC tileshop深縮放取得約2倍解析度圖重新精確量測像素位置對應x軸(LASSO Coeficient, 1e-4量級)刻度換算，估讀值(非文字/表格原文數值)；量級較小(~1e-4)故估讀精度取3位有效數字而非小數點第二位"
+36685901,TAP1,TAP1,,-0.000341,protective,Figure 2C (圖上讀值，高解析度tileshop重讀，像素量測估值),"係數為圖 2C (LASSO/multivariate Cox coefficient bar plot)圖上讀值；因原始解析度過低改用PMC tileshop深縮放取得約2倍解析度圖重新精確量測像素位置對應x軸(LASSO Coeficient, 1e-4量級)刻度換算，估讀值(非文字/表格原文數值)；量級較小(~1e-4)故估讀精度取3位有效數字而非小數點第二位"

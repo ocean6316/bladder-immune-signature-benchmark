@@ -1,0 +1,8 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+37244876,LGALS1,LGALS1,,0.246,risk,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+37244876,CTSS,CTSS,,-0.178,protective,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+37244876,GZMA,GZMA,,-0.315,protective,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+37244876,CDK2AP2,CDK2AP2,,-0.345,protective,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+37244876,TALDO1,TALDO1,,0.411,risk,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+37244876,ANXA1,ANXA1,,0.168,risk,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",
+37244876,TSPO,TSPO,,-0.319,protective,"text (Results p.9735-9736, TCMGrisk formula); coefficients also in Supplementary Fig. 1C",

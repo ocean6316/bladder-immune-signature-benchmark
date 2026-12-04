@@ -1,0 +1,11 @@
+pmid,gene_symbol_reported,gene_symbol,gene_symbol_2,coefficient,direction,coef_source,note
+32763782,MMP9,MMP9,,0.00036,risk,Table 1,
+32763782,RBP7,RBP7,,0.00963,risk,Table 1,
+32763782,PDGFRA,PDGFRA,,0.03991,risk,Table 1,
+32763782,AHNAK,AHNAK,,0.01403,risk,Table 1,
+32763782,OAS1,OAS1,,-0.00812,protective,Table 1,text formula in Results 3.6 gives -0.008112 (likely OCR/typo artifact); Table 1 value -0.00812 used
+32763782,OLR1,OLR1,,0.00727,risk,Table 1,
+32763782,RAC3,RAC3,,0.02973,risk,Table 1,
+32763782,SLIT2,SLIT2,,-0.20944,protective,Table 1,
+32763782,IGF1,IGF1,,0.26848,risk,Table 1,
+32763782,AGTR1,AGTR1,,0.14162,risk,Table 1,
